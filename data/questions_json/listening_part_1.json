@@ -172,12 +172,12 @@
       "8 o'clock",
       "9 o'clock"
     ],
-    "correct_answer": "2",
+    "correct_answer": "9 o'clock",
     "has_audio": true,
     "audio_file": "RWVcS5y9TVxPsvg6o12dD4xLJBTVuctQ0OkmKEbZ.mp3",
-    "description": "<p>Tom: Do you know what time Sarah is going home today?</p><p>Anna: I think she is leaving work a little later than usual.</p><p>Tom: Is she going home at 8 p.m.?</p><p>Anna: No, she has to finish some important work first.</p><p>Tom: So, is she leaving at 10 p.m.?</p><p>Anna: No, she told me that she would finish everything and go home at 9 p.m.</p>",
+    "description": "<p><strong>9 o'clock</strong></p><p>Tom: Do you know what time Sarah is going home today?</p><p>Anna: I think she is leaving work a little later than usual.</p><p>Tom: Is she going home at 8 p.m.?</p><p>Anna: No, she has to finish some important work first.</p><p>Tom: So, is she leaving at 10 p.m.?</p><p>Anna: No, she told me that she would finish everything and go home at 9 p.m.</p>",
     "raw_metadata": {
-      "description": "<p>Tom: Do you know what time Sarah is going home today?</p><p>Anna: I think she is leaving work a little later than usual.</p><p>Tom: Is she going home at 8 p.m.?</p><p>Anna: No, she has to finish some important work first.</p><p>Tom: So, is she leaving at 10 p.m.?</p><p>Anna: No, she told me that she would finish everything and go home at 9 p.m.</p>",
+      "description": "<p><strong>9 o'clock</strong></p><p>Tom: Do you know what time Sarah is going home today?</p><p>Anna: I think she is leaving work a little later than usual.</p><p>Tom: Is she going home at 8 p.m.?</p><p>Anna: No, she has to finish some important work first.</p><p>Tom: So, is she leaving at 10 p.m.?</p><p>Anna: No, she told me that she would finish everything and go home at 9 p.m.</p>",
       "correct_answer": "2",
       "choices": [
         "10 o'clock",
@@ -651,13 +651,13 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "When will she need a computer?",
+    "stem": "When will he need a computer?",
     "choices": [
       "Tuesday",
       "On Friday",
       "Saturday"
     ],
-    "correct_answer": "1",
+    "correct_answer": "On Friday",
     "has_audio": true,
     "audio_file": "oTW9AcBMGxG0qK1V0t44E7UxgjKj3sMLO1TdzFGG.mp3",
     "description": "<p><strong>On Friday</strong></p><p>Hey James, it's Adam! I just wanted to give you a quick call. I know you need a computer for your project, so I'm happy to let you borrow mine on Tuesday. Just make sure to take good care of it! But I need it back by Friday because I have a group presentation on Saturday. I really appreciate it, and I'm sure you'll get a lot done with it. Let me know if that works for you. See you soon!</p>",
@@ -1431,23 +1431,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "A man is talking about his family trip. What does the man’s wife enjoy? (thiếu audio)",
+    "stem": "A man is talking about his family trip. What does the man’s wife enjoy?",
     "choices": [
       "photography",
-      "shopping",
-      "drawing"
+      "Hiking",
+      "Swimming"
     ],
-    "correct_answer": "0",
+    "correct_answer": "photography",
     "has_audio": true,
-    "audio_file": "j9InBVRE8S37BCMOonNMualwY9keaEg0oTJuA3Mj.mp3",
-    "description": "<p><br><strong>photography</strong></p>",
+    "audio_file": "tfzQs1bbjPUFSXJLFPIvGAvZ8IoCvNmCIZAD9IUj.mp3",
+    "description": "<p><br><strong>photography</strong></p><p>A: How was your family trip last weekend?</p><p>B: It was wonderful! We visited several beautiful places and tried some local food.</p><p>A: Did your wife enjoy the outdoor activities?</p><p>B: Yes, although she isn't really interested in hiking or swimming.</p><p>A: What does she enjoy doing most during family trips?</p><p>B: She absolutely loves <strong>photography</strong>, especially taking pictures of beautiful landscapes and interesting places.</p><p>A: That sounds lovely! Did she take many pictures?</p>",
     "raw_metadata": {
-      "description": "<p><br><strong>photography</strong></p>",
+      "description": "<p><br><strong>photography</strong></p><p>A: How was your family trip last weekend?</p><p>B: It was wonderful! We visited several beautiful places and tried some local food.</p><p>A: Did your wife enjoy the outdoor activities?</p><p>B: Yes, although she isn't really interested in hiking or swimming.</p><p>A: What does she enjoy doing most during family trips?</p><p>B: She absolutely loves <strong>photography</strong>, especially taking pictures of beautiful landscapes and interesting places.</p><p>A: That sounds lovely! Did she take many pictures?</p>",
       "correct_answer": "0",
       "choices": [
         "photography",
-        "shopping",
-        "drawing"
+        "Hiking",
+        "Swimming"
       ]
     }
   },
@@ -1457,18 +1457,18 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "When is the best time for her to get up ? (thiếu audio)",
+    "stem": "When is the best time for her to get up ?",
     "choices": [
       "At 6 o'clock",
       "At 8 o'clock",
       "At 7 o'clock"
     ],
-    "correct_answer": "2",
+    "correct_answer": "At 7 o'clock",
     "has_audio": true,
-    "audio_file": "6BTqJo9eWFFGQE2H0zZjEWN2r422HBOAryQISAEm.mp3",
-    "description": "<p><strong>At 7 o'clock</strong></p>",
+    "audio_file": "mkWRMQmwhFJUWXNmOacUqYMjiigV49lcBw0Uk62G.mp3",
+    "description": "<p><strong>At 7 o'clock</strong></p><p>&nbsp;</p><p>A: My wife wants to start exercising regularly. What time do you think she should get up?</p><p>B: She could try getting up at 6 o'clock, especially if she wants to go jogging.</p><p>A: That might be a little too early for her. How about 8 o'clock?</p><p>B: Well, I think <strong>7 o'clock</strong> would be the best time because she would have enough time to exercise and enjoy breakfast.</p><p>A: That sounds reasonable. She doesn't want to feel rushed in the morning.</p><p>B: Exactly! Getting up at 7 would be a good balance.</p>",
     "raw_metadata": {
-      "description": "<p><strong>At 7 o'clock</strong></p>",
+      "description": "<p><strong>At 7 o'clock</strong></p><p>&nbsp;</p><p>A: My wife wants to start exercising regularly. What time do you think she should get up?</p><p>B: She could try getting up at 6 o'clock, especially if she wants to go jogging.</p><p>A: That might be a little too early for her. How about 8 o'clock?</p><p>B: Well, I think <strong>7 o'clock</strong> would be the best time because she would have enough time to exercise and enjoy breakfast.</p><p>A: That sounds reasonable. She doesn't want to feel rushed in the morning.</p><p>B: Exactly! Getting up at 7 would be a good balance.</p>",
       "correct_answer": "2",
       "choices": [
         "At 6 o'clock",
@@ -1750,20 +1750,20 @@
     "type": "listening_mcq",
     "stem": "What do these birds do in winter?",
     "choices": [
-      "immigrate",
-      "sleep",
+      "They spend the whole winter sleeping.",
+      "They build nests in trees to keep warm.",
       "They stay in groups for protection"
     ],
-    "correct_answer": "immigrate",
-    "has_audio": false,
-    "audio_file": null,
-    "description": "",
+    "correct_answer": "They stay in groups for protection",
+    "has_audio": true,
+    "audio_file": "GPv9WE3uN9hmdT075ZgTcHtEAZeJj4RpsxnEXtt0.mp3",
+    "description": "<p><strong>They stay in groups for protection</strong></p><p>&nbsp;</p><p>A: What do these birds usually do when winter comes?</p><p>B: I heard they sometimes move to warmer areas to find better weather.</p><p>A: Do they build nests in trees to keep warm?</p><p>B: Not really. They usually <strong>stay in groups for protection</strong>, which helps them stay safe from predators.</p><p>A: Do they spend the whole winter sleeping?</p><p>B: No, they remain active and look for food together.</p>",
     "raw_metadata": {
-      "description": null,
-      "correct_answer": null,
+      "description": "<p><strong>They stay in groups for protection</strong></p><p>&nbsp;</p><p>A: What do these birds usually do when winter comes?</p><p>B: I heard they sometimes move to warmer areas to find better weather.</p><p>A: Do they build nests in trees to keep warm?</p><p>B: Not really. They usually <strong>stay in groups for protection</strong>, which helps them stay safe from predators.</p><p>A: Do they spend the whole winter sleeping?</p><p>B: No, they remain active and look for food together.</p>",
+      "correct_answer": "2",
       "choices": [
-        "immigrate",
-        "sleep",
+        "They spend the whole winter sleeping.",
+        "They build nests in trees to keep warm.",
         "They stay in groups for protection"
       ],
       "correct_option": "immigrate"
@@ -1908,19 +1908,19 @@
     "stem": "When do the students play football?",
     "choices": [
       "Monday morning",
-      "Wednesday Morning",
+      "Thursday afternoon",
       "Wednesday afternoon"
     ],
     "correct_answer": "Wednesday afternoon",
     "has_audio": true,
-    "audio_file": "51Ngs6ZFW41eyBoBiCLhObzuXAoqrTlaiQMj2L7j.mp3",
-    "description": "<p><strong>Wednesday afternoon</strong></p>",
+    "audio_file": "udNQgKUkui63EqhB1UgCDiPJZ5lHqowG7Crvijtd.mp3",
+    "description": "<p><strong>Wednesday afternoon</strong></p><p>A: Do you know when the students usually play football?</p><p>B: I heard they have a training session on Monday morning.</p><p>A: Yes, but that's for basketball, not football.</p><p>B: Oh, I see. Do they play on Thursday afternoon?</p><p>A: No, they usually play football on <strong>Wednesday afternoon</strong>, after their lessons finish.</p><p>B: That sounds great! Do many students join the game?</p><p>A: Yes, quite a lot of them enjoy playing together.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Wednesday afternoon</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Wednesday afternoon</strong></p><p>A: Do you know when the students usually play football?</p><p>B: I heard they have a training session on Monday morning.</p><p>A: Yes, but that's for basketball, not football.</p><p>B: Oh, I see. Do they play on Thursday afternoon?</p><p>A: No, they usually play football on <strong>Wednesday afternoon</strong>, after their lessons finish.</p><p>B: That sounds great! Do many students join the game?</p><p>A: Yes, quite a lot of them enjoy playing together.</p>",
+      "correct_answer": "2",
       "choices": [
         "Monday morning",
-        "Wednesday Morning",
+        "Thursday afternoon",
         "Wednesday afternoon"
       ]
     }
@@ -2009,23 +2009,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "Two friends are discussing a movie they recently watched. What elements of the film do they agree on? (thiếu audio)",
+    "stem": "Two friends are discussing a movie they recently watched. What elements of the film do they agree on?",
     "choices": [
       "The ending",
-      "the song",
-      "the theme"
+      "The acting",
+      "The music"
     ],
     "correct_answer": "The ending",
     "has_audio": true,
-    "audio_file": "o3Rs10GjoFXGV1jhTIEbI2yLBG0dN8kvWKLlEQ81.mp3",
-    "description": "<p><strong>The ending</strong></p>",
+    "audio_file": "rluTtPlaMGvyjMkCx8In5JvOl4Wyl9WVNTXn36zE.mp3",
+    "description": "<p><strong>The ending</strong></p><p>A: What did you think of the movie we watched last night?</p><p>B:I loved the acting, especially the main actress. However, I found the music quite annoying.</p><p>A: Really? I didn't like the acting very much, but I thought the soundtrack was fantastic.</p><p>B: Well, at least we both agree that <strong>the ending</strong> was excellent. It was completely unexpected!</p><p>A: Absolutely! It was emotional and brought the whole story together perfectly.</p><p>B: Yes, that was definitely the best part of the film.</p>",
     "raw_metadata": {
-      "description": "<p><strong>The ending</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>The ending</strong></p><p>A: What did you think of the movie we watched last night?</p><p>B:I loved the acting, especially the main actress. However, I found the music quite annoying.</p><p>A: Really? I didn't like the acting very much, but I thought the soundtrack was fantastic.</p><p>B: Well, at least we both agree that <strong>the ending</strong> was excellent. It was completely unexpected!</p><p>A: Absolutely! It was emotional and brought the whole story together perfectly.</p><p>B: Yes, that was definitely the best part of the film.</p>",
+      "correct_answer": "0",
       "choices": [
         "The ending",
-        "the song",
-        "the theme"
+        "The acting",
+        "The music"
       ]
     }
   },
@@ -2139,22 +2139,22 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "When is the best time for her to get up ? (thiếu audio)",
+    "stem": "When is the best time for her to get up ?",
     "choices": [
-      "7.40",
-      "7.15",
+      "At 8 o'clock",
+      "At 6 o'clock",
       "At 7 o'clock"
     ],
     "correct_answer": "At 7 o'clock",
     "has_audio": true,
-    "audio_file": "Z1JoVEyX1VmqaEHApcQu48g7teKCU9ITLjVqJbWm.mp3",
-    "description": "<p><strong>At 7 o'clock</strong></p>",
+    "audio_file": "MGCZg6p7chRUH9rByXb8f1sWDaXUYdAoszwXbAO0.mp3",
+    "description": "<p><strong>At 7 o'clock</strong></p><p>A: My sister has been feeling tired recently. She wants to develop a healthier daily routine.</p><p>B: Perhaps she should get up at 6 o'clock and do some exercise before breakfast.</p><p>A: That sounds a bit too early for her. She usually goes to bed quite late.</p><p>B: In that case, <strong>7 o'clock</strong> might be a better choice. She would still have enough time to prepare for the day.</p><p>A: What about getting up at 8 o'clock instead?</p><p>B: That's possible, but she might feel rushed in the morning if she gets up that late.</p>",
     "raw_metadata": {
-      "description": "<p><strong>At 7 o'clock</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>At 7 o'clock</strong></p><p>A: My sister has been feeling tired recently. She wants to develop a healthier daily routine.</p><p>B: Perhaps she should get up at 6 o'clock and do some exercise before breakfast.</p><p>A: That sounds a bit too early for her. She usually goes to bed quite late.</p><p>B: In that case, <strong>7 o'clock</strong> might be a better choice. She would still have enough time to prepare for the day.</p><p>A: What about getting up at 8 o'clock instead?</p><p>B: That's possible, but she might feel rushed in the morning if she gets up that late.</p>",
+      "correct_answer": "2",
       "choices": [
-        "7.40",
-        "7.15",
+        "At 8 o'clock",
+        "At 6 o'clock",
         "At 7 o'clock"
       ]
     }
@@ -2347,23 +2347,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What are they happy about the business trip? (thiếu audio)",
+    "stem": "What are they happy about the business trip?",
     "choices": [
-      "stay in a luxury hotel.",
+      "Meeting new clients",
       "Learning new areas",
-      "have a lot of free time"
+      "Visiting famous places"
     ],
     "correct_answer": "Learning new areas",
     "has_audio": true,
-    "audio_file": "Vb5axFH3Pcg24pGJELzPpua2s8ktBAdJqike3285.mp3",
-    "description": "<p><strong>Learning new areas</strong></p><p>&nbsp;</p>",
+    "audio_file": "qcibVganYCD3h3SXyTBkC6WvgsrDrx6UwA5aUDCk.mp3",
+    "description": "<p><strong>Learning new areas</strong></p><p>A: Are you looking forward to our business trip next week?</p><p>B: Absolutely! I'm excited about meeting new clients and discussing possible partnerships.</p><p>A: Me too. I also hope we can visit some famous places during our free time.</p><p>B: That sounds great, but what I'm most excited about is <strong>learning about new areas</strong>, especially markets and industries we haven't worked in before.</p><p>A: I agree. It will be a valuable opportunity to gain more knowledge and experience.</p><p>B: Exactly! I think we'll both learn a lot from this trip.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Learning new areas</strong></p><p>&nbsp;</p>",
-      "correct_answer": null,
+      "description": "<p><strong>Learning new areas</strong></p><p>A: Are you looking forward to our business trip next week?</p><p>B: Absolutely! I'm excited about meeting new clients and discussing possible partnerships.</p><p>A: Me too. I also hope we can visit some famous places during our free time.</p><p>B: That sounds great, but what I'm most excited about is <strong>learning about new areas</strong>, especially markets and industries we haven't worked in before.</p><p>A: I agree. It will be a valuable opportunity to gain more knowledge and experience.</p><p>B: Exactly! I think we'll both learn a lot from this trip.</p>",
+      "correct_answer": "1",
       "choices": [
-        "stay in a luxury hotel.",
+        "Meeting new clients",
         "Learning new areas",
-        "have a lot of free time"
+        "Visiting famous places"
       ]
     }
   },
@@ -3283,23 +3283,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "Which button should the man press to buy a new computer? (thiếu audio)",
+    "stem": "Which button should the man press to buy a new computer?",
     "choices": [
       "three",
-      "six",
-      "four"
+      "two",
+      "one"
     ],
     "correct_answer": "three",
     "has_audio": true,
-    "audio_file": "WvS4jzyRVafMtDqDns6GoIuUtuep0axDd2lqv673.mp3",
-    "description": "<p><strong>Three</strong></p>",
+    "audio_file": "DH8il3pAEbGr0UARl9XfMlVFt0J9liB7bCUrq2Hi.mp3",
+    "description": "<p><strong>Three</strong></p><p>A: I'm trying to buy a new computer online, but I'm not sure which button to press.</p><p>B: You should press button <strong>three</strong> to continue with your purchase.</p><p>A: I thought button two was for buying the computer.</p><p>B: No, button two is just for checking the product details.</p><p>A: What about button one?</p><p>B: That's for adding the computer to your wish list, not purchasing it.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Three</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Three</strong></p><p>A: I'm trying to buy a new computer online, but I'm not sure which button to press.</p><p>B: You should press button <strong>three</strong> to continue with your purchase.</p><p>A: I thought button two was for buying the computer.</p><p>B: No, button two is just for checking the product details.</p><p>A: What about button one?</p><p>B: That's for adding the computer to your wish list, not purchasing it.</p>",
+      "correct_answer": "0",
       "choices": [
         "three",
-        "six",
-        "four"
+        "two",
+        "one"
       ]
     }
   },
@@ -4199,22 +4199,22 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "Why did he buy this jacket? (thiếu audio)",
+    "stem": "Why did he buy this jacket?",
     "choices": [
-      "because it fits him well",
-      "because it is cheap",
+      "Because it is inexpensive.",
+      "Because it looks stylish.",
       "because it will keep him warm"
     ],
     "correct_answer": "because it will keep him warm",
     "has_audio": true,
-    "audio_file": "1C5XfCTisCDg2q8yjPqsJ1m3dUbCVC7F6pIe5Rc0.mp3",
-    "description": "<p><strong>because it will keep him warm</strong></p>",
+    "audio_file": "mZpXg1IFhlP2GriFpcylgks04bRrxu0vX79U9BuL.mp3",
+    "description": "<p><strong>because it will keep him warm</strong></p><p>A: That's a nice jacket! Why did you decide to buy it?</p><p>B: I actually wanted a stylish jacket to wear to parties.</p><p>A: It does look fashionable. Was it expensive?</p><p>B: Not really. But the main reason I bought it was <strong>because it will keep me warm</strong>, especially during the winter.</p><p>A: That makes sense. Does it feel comfortable?</p><p>B: Yes, it's both comfortable and practical.</p>",
     "raw_metadata": {
-      "description": "<p><strong>because it will keep him warm</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>because it will keep him warm</strong></p><p>A: That's a nice jacket! Why did you decide to buy it?</p><p>B: I actually wanted a stylish jacket to wear to parties.</p><p>A: It does look fashionable. Was it expensive?</p><p>B: Not really. But the main reason I bought it was <strong>because it will keep me warm</strong>, especially during the winter.</p><p>A: That makes sense. Does it feel comfortable?</p><p>B: Yes, it's both comfortable and practical.</p>",
+      "correct_answer": "2",
       "choices": [
-        "because it fits him well",
-        "because it is cheap",
+        "Because it is inexpensive.",
+        "Because it looks stylish.",
         "because it will keep him warm"
       ]
     }
@@ -4381,7 +4381,7 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "On which floor is the French class? (thiếu audio)",
+    "stem": "On which floor is the French class?",
     "choices": [
       "Second",
       "Third",
@@ -4389,11 +4389,11 @@
     ],
     "correct_answer": "Second",
     "has_audio": true,
-    "audio_file": "PQph9jw29zdWH1OYwWLPQ0JcGI7r8UHXVPMaV5Q7.mp3",
-    "description": "<p><strong>Second</strong></p>",
+    "audio_file": "9uJHosoXxBLNVmvFNueLcnp3wDsLye4bijmRH2DL.mp3",
+    "description": "<p><strong>Second</strong></p><p>A: Excuse me, could you tell me where the French class is?</p><p>B: Certainly. It's on the <strong>second floor</strong>, next to the computer room.</p><p>A: Oh, I thought it was on the first floor.</p><p>B: No, the first floor is where the English classes are held.</p><p>A: I see. What about the third floor?</p><p>B: That's where the Spanish classes take place.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Second</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Second</strong></p><p>A: Excuse me, could you tell me where the French class is?</p><p>B: Certainly. It's on the <strong>second floor</strong>, next to the computer room.</p><p>A: Oh, I thought it was on the first floor.</p><p>B: No, the first floor is where the English classes are held.</p><p>A: I see. What about the third floor?</p><p>B: That's where the Spanish classes take place.</p>",
+      "correct_answer": "0",
       "choices": [
         "Second",
         "Third",
@@ -4460,7 +4460,7 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What can the staff use? (thiếu audio)",
+    "stem": "What can the staff use?",
     "choices": [
       "The printers",
       "The projectors",
@@ -4468,11 +4468,11 @@
     ],
     "correct_answer": "The computers",
     "has_audio": true,
-    "audio_file": "oVRCgqAm4SQsmRpcE97Dm8wxwqhaWBl8JKw5ULTi.mp3",
-    "description": "<p><strong>The computers</strong></p>",
+    "audio_file": "S38BZ5I2zpFGY59zvgttcOBFbufHFtfzYwEnn43W.mp3",
+    "description": "<p><strong>The computers</strong></p><p>A: We need to prepare some materials for the upcoming training session. What equipment can the staff use?</p><p>B: They can use the <strong>computers</strong> in the main office to prepare their presentations.</p><p>A: That's good. Can they also use the printers?</p><p>B: Yes, but the printers are currently being repaired.</p><p>A: What about the projectors in the meeting room?</p><p>B: Those are reserved for another department this week.</p>",
     "raw_metadata": {
-      "description": "<p><strong>The computers</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>The computers</strong></p><p>A: We need to prepare some materials for the upcoming training session. What equipment can the staff use?</p><p>B: They can use the <strong>computers</strong> in the main office to prepare their presentations.</p><p>A: That's good. Can they also use the printers?</p><p>B: Yes, but the printers are currently being repaired.</p><p>A: What about the projectors in the meeting room?</p><p>B: Those are reserved for another department this week.</p>",
+      "correct_answer": "2",
       "choices": [
         "The printers",
         "The projectors",
@@ -4616,23 +4616,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What advice she gives to save money? (thiếu audio)",
+    "stem": "What advice she gives to save money?",
     "choices": [
-      "Get loans from the bank",
-      "invest on stocks",
-      "cook for yourself"
+      "Make a shopping list",
+      "Eat out with friends",
+      "Cook for yourself"
     ],
-    "correct_answer": "cook for yourself",
+    "correct_answer": "Cook for yourself",
     "has_audio": true,
-    "audio_file": "rmjsZZ5h0RfftJ0KdyGGcD3mBqHAJdiz0KKFctV9.mp3",
-    "description": "<p><strong>Cook for yourself</strong></p>",
+    "audio_file": "dfGaYovtysUSU18eXoiNp3mXDnxd61hIOtQKHWPg.mp3",
+    "description": "<p><strong>Cook for yourself</strong></p><p>A: I'm trying to save money, but I always seem to spend too much on food.</p><p>B: You should try making a shopping list before going to the supermarket.</p><p>A: That's a good idea. I also spend quite a lot of money eating out with friends.</p><p>B: Why don't you <strong>cook for yourself</strong> instead? Preparing meals at home is usually much cheaper.</p><p>A: That's true. I could also take homemade lunch to work.</p><p>B: Exactly! It will help you save a lot of money over time.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Cook for yourself</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Cook for yourself</strong></p><p>A: I'm trying to save money, but I always seem to spend too much on food.</p><p>B: You should try making a shopping list before going to the supermarket.</p><p>A: That's a good idea. I also spend quite a lot of money eating out with friends.</p><p>B: Why don't you <strong>cook for yourself</strong> instead? Preparing meals at home is usually much cheaper.</p><p>A: That's true. I could also take homemade lunch to work.</p><p>B: Exactly! It will help you save a lot of money over time.</p>",
+      "correct_answer": "2",
       "choices": [
-        "Get loans from the bank",
-        "invest on stocks",
-        "cook for yourself"
+        "Make a shopping list",
+        "Eat out with friends",
+        "Cook for yourself"
       ]
     }
   },
@@ -4642,23 +4642,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What color is her dress? (thiếu audio)",
+    "stem": "What color is her dress?",
     "choices": [
-      "white",
-      "green",
-      "black"
+      "black",
+      "red",
+      "white"
     ],
     "correct_answer": "black",
     "has_audio": true,
-    "audio_file": "h2dyRxPI3PjXYaCPIwFzngZetis0CErjItYdfD1P.mp3",
-    "description": "<p><strong>Black</strong></p>",
+    "audio_file": "EezI9wcQX2sxe21IyO5EwuFKkHyO7OZFfdNchkCw.mp3",
+    "description": "<p><strong>Black</strong></p><p>A: I really like your dress! Is it new?</p><p>B: Yes, I bought it last weekend. I was actually looking for a red dress at first.</p><p>A: Oh, I thought you preferred white. Don't you have a white one already?</p><p>B: I do, but this time I decided to buy a <strong>black</strong> dress because it matches almost everything.</p><p>A: That's a great choice! It looks very elegant.</p><p>B: Thanks! I'm glad you like it.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Black</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Black</strong></p><p>A: I really like your dress! Is it new?</p><p>B: Yes, I bought it last weekend. I was actually looking for a red dress at first.</p><p>A: Oh, I thought you preferred white. Don't you have a white one already?</p><p>B: I do, but this time I decided to buy a <strong>black</strong> dress because it matches almost everything.</p><p>A: That's a great choice! It looks very elegant.</p><p>B: Thanks! I'm glad you like it.</p>",
+      "correct_answer": "0",
       "choices": [
-        "white",
-        "green",
-        "black"
+        "black",
+        "red",
+        "white"
       ]
     }
   },
@@ -4668,23 +4668,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What time does the shop open on monday? (thiếu audio)",
+    "stem": "What time does the shop open on Monday?",
     "choices": [
-      "8.20 a.m",
+      "8:00 a.m.",
       "8.30 a.m",
-      "8.40 a.m"
+      "9:00 a.m."
     ],
     "correct_answer": "8.30 a.m",
     "has_audio": true,
-    "audio_file": "xYDnUnZBFXIzheFS9j4ysIXi0xJrW5X3iaD9pWVF.mp3",
-    "description": "<p><strong>8.30 a.m</strong></p>",
+    "audio_file": "3ho5fsmTpH2BWrorRCz8Nv8wN9GUsIUzUYiAvUQb.mp3",
+    "description": "<p><strong>8.30 a.m.</strong></p><p>A: Excuse me, I'm planning to visit your shop on Monday. What time do you open?</p><p>B: We normally open at 9 a.m. from Tuesday to Friday.</p><p>A: Oh, I thought you opened at 8 a.m. every day.</p><p>B: That's our opening time on Saturday, but on Monday we open at <strong>8:30 a.m.</strong></p><p>A: I see. And do you close at 5 p.m.?</p><p>B: Yes, that's correct. You're welcome to visit us!</p>",
     "raw_metadata": {
-      "description": "<p><strong>8.30 a.m</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>8.30 a.m.</strong></p><p>A: Excuse me, I'm planning to visit your shop on Monday. What time do you open?</p><p>B: We normally open at 9 a.m. from Tuesday to Friday.</p><p>A: Oh, I thought you opened at 8 a.m. every day.</p><p>B: That's our opening time on Saturday, but on Monday we open at <strong>8:30 a.m.</strong></p><p>A: I see. And do you close at 5 p.m.?</p><p>B: Yes, that's correct. You're welcome to visit us!</p>",
+      "correct_answer": "1",
       "choices": [
-        "8.20 a.m",
+        "8:00 a.m.",
         "8.30 a.m",
-        "8.40 a.m"
+        "9:00 a.m."
       ]
     }
   },
@@ -4694,23 +4694,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "When is the shop going to open again? (thiếu audio)",
+    "stem": "When is the shop going to open again?",
     "choices": [
       "Thursday",
       "Tuesday",
-      "Saturday"
+      "Wednesday"
     ],
     "correct_answer": "Thursday",
     "has_audio": true,
-    "audio_file": "C10nXOL0QKeMsV59XMjHiibDDLlPLr2LbtoSOyhg.mp3",
-    "description": "<p><strong>Thursday</strong></p>",
+    "audio_file": "GDqF53gg3fFEsa83X2DdVrASVYTKWpR5CWVbdZ7T.mp3",
+    "description": "<p><strong>Thursday</strong></p><p>&nbsp;</p><p>A: Excuse me, I noticed that your shop is closed today. Is it being renovated?</p><p>B: Yes, we're making some improvements to the shop.</p><p>A: How long will the renovation take? Will you reopen on Tuesday?</p><p>B: Unfortunately, we need a little more time. We're hoping to finish everything by Wednesday.</p><p>A: So, when can customers visit the shop again?</p><p>B: The shop is going to open again on <strong>Thursday</strong>.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Thursday</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Thursday</strong></p><p>&nbsp;</p><p>A: Excuse me, I noticed that your shop is closed today. Is it being renovated?</p><p>B: Yes, we're making some improvements to the shop.</p><p>A: How long will the renovation take? Will you reopen on Tuesday?</p><p>B: Unfortunately, we need a little more time. We're hoping to finish everything by Wednesday.</p><p>A: So, when can customers visit the shop again?</p><p>B: The shop is going to open again on <strong>Thursday</strong>.</p>",
+      "correct_answer": "0",
       "choices": [
         "Thursday",
         "Tuesday",
-        "Saturday"
+        "Wednesday"
       ]
     }
   },
@@ -4720,22 +4720,22 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What is he going to buy? (thiếu audio)",
+    "stem": "What is he going to buy?",
     "choices": [
-      "soda",
-      "coke",
+      "Coffee",
+      "Orange juice",
       "tea"
     ],
     "correct_answer": "tea",
     "has_audio": true,
-    "audio_file": "hmE8QOaliXVWCGmJfqjjO9sSUHR27lccbvgopvDO.mp3",
-    "description": "<p><strong>Tea</strong></p>",
+    "audio_file": "nF1Nd3WHwEEUWbfb1IOfjRisQBkXfpPZ1R4exV3O.mp3",
+    "description": "<p><strong>Tea</strong></p><p>I'm going to the supermarket this afternoon because we have run out of a few things at home. I need to buy some coffee for my parents and a bottle of orange juice for breakfast. I also thought about buying some milk, but we still have plenty in the fridge. The most important thing on my shopping list is <strong>tea</strong>, because my family drinks it every evening. I'll probably buy some biscuits as well.</p>",
     "raw_metadata": {
-      "description": "<p><strong>Tea</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>Tea</strong></p><p>I'm going to the supermarket this afternoon because we have run out of a few things at home. I need to buy some coffee for my parents and a bottle of orange juice for breakfast. I also thought about buying some milk, but we still have plenty in the fridge. The most important thing on my shopping list is <strong>tea</strong>, because my family drinks it every evening. I'll probably buy some biscuits as well.</p>",
+      "correct_answer": "2",
       "choices": [
-        "soda",
-        "coke",
+        "Coffee",
+        "Orange juice",
         "tea"
       ]
     }
@@ -4746,23 +4746,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "What are they opening next week? (thiếu audio)",
+    "stem": "What are they opening next week?",
     "choices": [
-      "The playground",
+      "The coffee shop",
       "The resaturant",
-      "The coffee shop"
+      "The bakery"
     ],
     "correct_answer": "The coffee shop",
     "has_audio": true,
-    "audio_file": "xlrOcnUPTXvREI3akAxIfRdA04RLW2t9RepSls5A.mp3",
-    "description": "<p><strong>The coffee shop</strong></p>",
+    "audio_file": "nLyNR0mIvFwr5v1Az5jq4CfAI9zPXHIWDzEP6NUc.mp3",
+    "description": "<p><strong>The coffee shop</strong></p><p>&nbsp;</p><p>We're excited because we're opening <strong>a new coffee shop</strong> next week in the town centre. We've spent several months preparing everything, including decorating the place and buying comfortable furniture. At first, we considered opening a small bakery or a restaurant, but we decided that a coffee shop would be a better idea. We'll serve different kinds of coffee, tea and homemade cakes. We hope many local people will come and enjoy our new place.</p>",
     "raw_metadata": {
-      "description": "<p><strong>The coffee shop</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>The coffee shop</strong></p><p>&nbsp;</p><p>We're excited because we're opening <strong>a new coffee shop</strong> next week in the town centre. We've spent several months preparing everything, including decorating the place and buying comfortable furniture. At first, we considered opening a small bakery or a restaurant, but we decided that a coffee shop would be a better idea. We'll serve different kinds of coffee, tea and homemade cakes. We hope many local people will come and enjoy our new place.</p>",
+      "correct_answer": "0",
       "choices": [
-        "The playground",
+        "The coffee shop",
         "The resaturant",
-        "The coffee shop"
+        "The bakery"
       ]
     }
   },
@@ -4772,23 +4772,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "Listen a message about a book club, where is the meeting? (thiếu audio)",
+    "stem": "Listen a message about a book club, where is the meeting?",
     "choices": [
       "The art center",
-      "The yoga class",
-      "The fitness center"
+      "The town library",
+      "The community hall"
     ],
     "correct_answer": "The art center",
     "has_audio": true,
-    "audio_file": "nTiQ8IrNrOmYtynvPYQOWKYN3azbEMaQUmLx8xf2.mp3",
-    "description": "<p><strong>The art center</strong></p>",
+    "audio_file": "xU3a977U9Gf5L4qKNaVAlDcOr7NqykkciT3BFsVe.mp3",
+    "description": "<p><strong>The art center</strong></p><p>&nbsp;</p><p>Hello everyone! This is a reminder about our book club meeting next week. We originally planned to meet at the town library, but it is currently being renovated. Instead, the meeting will take place at <strong>the art center</strong>, which is near the city park. Please don't go to the community hall, as another group will be using it that evening. The meeting will start at 6 p.m. on Friday. We look forward to seeing you there!</p>",
     "raw_metadata": {
-      "description": "<p><strong>The art center</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>The art center</strong></p><p>&nbsp;</p><p>Hello everyone! This is a reminder about our book club meeting next week. We originally planned to meet at the town library, but it is currently being renovated. Instead, the meeting will take place at <strong>the art center</strong>, which is near the city park. Please don't go to the community hall, as another group will be using it that evening. The meeting will start at 6 p.m. on Friday. We look forward to seeing you there!</p>",
+      "correct_answer": "0",
       "choices": [
         "The art center",
-        "The yoga class",
-        "The fitness center"
+        "The town library",
+        "The community hall"
       ]
     }
   },
@@ -4798,23 +4798,23 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "Which club is the student going to choose? (thiếu audio)",
+    "stem": "Which club is the student going to choose?",
     "choices": [
-      "The museum",
+      "The music club",
       "The art club",
-      "The shopping mall"
+      "The photography club"
     ],
     "correct_answer": "The art club",
     "has_audio": true,
-    "audio_file": "37GaZNLgGkZ4vbwgIE2b79qkqNIxNp9i6J2n6CVg.mp3",
-    "description": "<p><strong>The art club</strong></p>",
+    "audio_file": "tJcNLVmvwAocHMBmP0i4cFxD9kjjXxPMwW3Qmfwx.mp3",
+    "description": "<p><strong>The art club</strong></p><p>A: Have you decided which club you're going to join this semester?</p><p>B: I'm still thinking about it. I was interested in the music club because I enjoy singing.</p><p>A: What about the photography club? You always take pictures when we go out.</p><p>B: That's true, but I think <strong>the art club</strong> would be a better choice because I really enjoy drawing and painting.</p><p>A: That sounds interesting! Are you going to register this week?</p><p>B: Yes, I've already decided to join it.</p>",
     "raw_metadata": {
-      "description": "<p><strong>The art club</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>The art club</strong></p><p>A: Have you decided which club you're going to join this semester?</p><p>B: I'm still thinking about it. I was interested in the music club because I enjoy singing.</p><p>A: What about the photography club? You always take pictures when we go out.</p><p>B: That's true, but I think <strong>the art club</strong> would be a better choice because I really enjoy drawing and painting.</p><p>A: That sounds interesting! Are you going to register this week?</p><p>B: Yes, I've already decided to join it.</p>",
+      "correct_answer": "1",
       "choices": [
-        "The museum",
+        "The music club",
         "The art club",
-        "The shopping mall"
+        "The photography club"
       ]
     }
   },
@@ -4850,22 +4850,22 @@
     "skill": "listening",
     "part": 1,
     "type": "listening_mcq",
-    "stem": "Why does he like his new job? (thiếu audio)",
+    "stem": "Why does he like his new job?",
     "choices": [
-      "He has more choices",
-      "He has flexible schedule",
+      "He has a higher salary.",
+      "He has helpful colleagues.",
       "He has a shorter travel time"
     ],
     "correct_answer": "He has a shorter travel time",
     "has_audio": true,
-    "audio_file": "7TFFepCHav9AvCTZeZCBgnYHA1Rw0zKXdv0XfceJ.mp3",
-    "description": "<p><strong>He has a shorter travel time</strong></p>",
+    "audio_file": "fSKYy5GbjPW2o8QwZKayyrbC7OFCmZgs101WTEqu.mp3",
+    "description": "<p><strong>He has a shorter travel time</strong></p><p>&nbsp;</p><p>I've been working at my new company for two months, and I really enjoy my job. The working environment is friendly, and my colleagues are very helpful. The salary is also slightly higher than my previous job, which is a nice advantage. However, the biggest reason I'm happy is that <strong>I have a much shorter travel time</strong>. My old office was quite far from home, and I often spent more than an hour commuting every day. Now, I can get to work in just 15 minutes, so I have more time to relax.</p>",
     "raw_metadata": {
-      "description": "<p><strong>He has a shorter travel time</strong></p>",
-      "correct_answer": null,
+      "description": "<p><strong>He has a shorter travel time</strong></p><p>&nbsp;</p><p>I've been working at my new company for two months, and I really enjoy my job. The working environment is friendly, and my colleagues are very helpful. The salary is also slightly higher than my previous job, which is a nice advantage. However, the biggest reason I'm happy is that <strong>I have a much shorter travel time</strong>. My old office was quite far from home, and I often spent more than an hour commuting every day. Now, I can get to work in just 15 minutes, so I have more time to relax.</p>",
+      "correct_answer": "2",
       "choices": [
-        "He has more choices",
-        "He has flexible schedule",
+        "He has a higher salary.",
+        "He has helpful colleagues.",
         "He has a shorter travel time"
       ]
     }

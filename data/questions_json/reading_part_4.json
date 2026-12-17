@@ -1,11 +1,11 @@
 [
   {
-    "id": 57,
+    "id": 843,
     "number": 1,
     "skill": "reading",
     "part": 4,
     "type": "matching_headings",
-    "stem": "The Arrival of the Four-Day Work Week : Linh (Life) - Buộc (Benefits) - Phải (finance ) -Có (Challenges) - Được ( Difficult) - Phúc (People) - Sao ( Solution)",
+    "stem": "So, You want to learn how to cook",
     "choices": [],
     "correct_answer": null,
     "has_audio": false,
@@ -13,44 +13,44 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "For many decades, working five or even six days a week was seen as the norm. However, with modern technology, changing values, and a greater focus on work-life balance, that lifestyle is becoming less relevant. Employees and companies alike are beginning to question whether spending most of one’s week at work is still necessary or productive.",
-        "Supporters of the four-day work week argue that it offers numerous advantages for workers. With an extra day off, employees have more time to rest, spend with family, or pursue hobbies. Studies show that many people become more focused and productive when working fewer hours, leading to better performance and increased job satisfaction.",
-        "Despite its appeal, a shorter work week can also lead to financial strain. Businesses may face higher costs due to hiring additional staff or adjusting pay structures. Some industries—especially those that rely on hourly workers—might struggle to maintain profit margins, potentially resulting in reduced services or even layoffs.",
-        "Not all employees adjust easily to a new schedule. Some may find it difficult to complete the same amount of work in fewer days, which can increase pressure and stress. In fast-paced industries, unexpected challenges may arise, such as scheduling conflicts or missed deadlines, making the transition more complicated than expected.",
-        "For those who have followed a traditional work schedule for years, switching to a four-day week can be uncomfortable. Old habits and routines are hard to break, and some individuals may resist change even if it’s beneficial. It often takes time and support to help people adapt to a new way of working.",
-        "Although the four-day week sounds ideal for many, it might not be fair to everyone. For example, essential workers, healthcare staff, or those in hospitality may not have the option to reduce their hours. This could create inequality between different groups of employees and cause tension in the workplace.",
-        "Rather than applying a four-day week to all companies, experts suggest looking at flexible solutions. Some propose allowing employees to choose their working days, while others support shorter daily hours. These alternatives can offer similar benefits without disrupting businesses that rely on traditional schedules."
+        "In the past, preparing meals at home was considered an essential part of everyday life. However, with the increasing availability of ready-made meals and fast food, many people gradually lost interest in preparing their own meals. Recently, this trend has begun to reverse. People are becoming more conscious of what they eat and are starting to see cooking as an enjoyable activity rather than an unpleasant household duty.",
+        "For beginners, the thought of preparing a meal from scratch may seem overwhelming. However, there is no need to start with complicated dishes. It is advisable to begin with simple recipes that require only a few ingredients. Mastering basic techniques, such as chopping vegetables and boiling rice, will gradually build your confidence. As with any other ability, regular practice is the key to improvement.",
+        "Although following recipes is useful, particularly for beginners, you should not feel that every instruction must be followed exactly. Some of the most delicious dishes have been created by accident or through experimentation. Try replacing familiar ingredients with different ones or combining unusual flavours. Even if the results are not always successful, making mistakes is a natural part of the creative process.",
+        "Preparing meals involves much more than simply combining ingredients. It provides opportunities to discover the traditions and customs of different countries. For example, exploring Indian or Italian cuisine can reveal a great deal about the history and culture of these nations. Furthermore, understanding how ingredients react to heat and how different foods affect our bodies can broaden our knowledge of science and nutrition.",
+        "Cooking does not have to be a solitary activity. Joining a cooking class or participating in an online food group allows you to interact with individuals who share similar interests. These connections provide opportunities to exchange recipes, discuss difficulties and learn from one another's experiences. In many cases, a shared enthusiasm for food can lead to lasting friendships and a strong sense of belonging.",
+        "The advantages of preparing meals at home extend beyond individual households. When people purchase fresh ingredients from local producers, they contribute to the local economy. Home-prepared meals can also reduce the amount of plastic packaging and food waste produced. Moreover, healthier eating habits may reduce pressure on public healthcare services, ultimately contributing to the well-being of the population as a whole.",
+        "Once you become comfortable in the kitchen, you will discover numerous personal advantages. Being able to prepare your own meals gives you greater independence and helps you save money. There is also a considerable sense of achievement in creating something delicious from ordinary ingredients. Perhaps most satisfying of all is the pleasure of sharing a meal you have prepared with the people you care about."
       ],
       "headings": [
-        "Unfair for some people",
-        "A way of life now out of date",
-        "Alternative solutions worth considering",
-        "Undesirable financial consequences",
-        "Difficult to give up old habits",
-        "Benefits for employees",
-        "Unforeseen challenges for employees"
+        "Don't be afraid to use your imagination",
+        "The wider benefits of home cooking to society",
+        "Becoming part of a community",
+        "First steps in acquiring a new skill",
+        "Changes in attitude to food and cooking",
+        "The rewards of knowing how to cook",
+        "Learning to cook can be an education"
       ],
       "correct_answers": [
-        "1",
-        "5",
-        "3",
-        "6",
         "4",
+        "3",
         "0",
-        "2"
+        "6",
+        "2",
+        "1",
+        "5"
       ],
-      "explanation": "<p>Linh (Life) - Buộc (Benefits) - Phải (finance ) - Có ( Challenges) - Được ( Difficult) - Phúc (People) - &nbsp;Sao ( Solution)</p>"
+      "explanation": "<p>Anh (<strong>attitude) </strong>Sẽ <strong>(skill) </strong>Ăn<strong> (afraid) </strong>Lẩu<strong> (Learning) </strong>Cùng<strong> (Community) </strong>Bạn<strong> (Benefits) </strong>Re<strong> (Rewards)</strong></p><p>&nbsp;</p><p>Changes in <strong>attitude</strong> to food and cooking</p><p>&nbsp;</p><p>First steps in acquiring a new <strong>skill</strong></p><p>Don't be <strong>afraid</strong> to use your imagination</p><p>&nbsp;</p><p><strong>Learning</strong> to cook can be an education</p><p>&nbsp;</p><p>Becoming part of a <strong>community</strong></p><p>&nbsp;</p><p>The wider <strong>benefits</strong> of home cooking to society</p><p>&nbsp;</p><p>The <strong>rewards</strong> of knowing how to cook</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>"
     },
-    "title": "The Arrival of the Four-Day Work Week",
-    "mnemonic_tip": "Linh (Life) - Buộc (Benefits) - Phải (Finance) - Có (Challenges) - Được (Difficult) - Phúc (People) - Sao (Solution)"
+    "title": "So, You want to learn how to cook",
+    "mnemonic_tip": "Anh (attitude) Sẽ (skill) Ăn (afraid) Lẩu (Learning) Cùng (Community) Bạn (Benefits) Re (Rewards)"
   },
   {
-    "id": 58,
+    "id": 834,
     "number": 2,
     "skill": "reading",
     "part": 4,
     "type": "matching_headings",
-    "stem": "Mountain Summits : Mai (mountains) - Anh ( achievement) - Phải (Publicizing) - Wa ( wrong) - Đó ( disturbing) - Sớm ( sustainability) - Rồi ( Relationship)",
+    "stem": "Renting a Hotel as a Home",
     "choices": [],
     "correct_answer": null,
     "has_audio": false,
@@ -58,43 +58,44 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "Even before the nineteenth century, mountains had always exerted a powerful attraction on travelers. They captivated visitors largely because of their natural beauty and the sense of awe inspired by dramatic landscapes. For early explorers, climbing to the summit was primarily about enjoyment and wonder, rather than proving personal strength. In contrast, today the peak is no longer seen merely as a scenic viewpoint but as a highly symbolic destination. Reaching the top has increasingly come to represent success, endurance, and a once-in-a-lifetime accomplishment that many people aspire to achieve.",
-        "For a large number of climbers, conquering a mountain summit embodies profound personal significance. The \"summit\" is often interpreted as a metaphor for success in life, a clear representation of overcoming barriers and pushing human limits. The physical obstacles encountered on the climb mirror psychological struggles, which makes the achievement deeply rewarding. Over time, mountaineering has evolved into a cultural practice where people challenge themselves for adventure, resilience, and self-affirmation. Consequently, the scenery or encounters along the trail have become secondary to the psychological triumph of standing at the very top.",
-        "Mountaineering as a celebrated \"achievement\" has been amplified by the phenomenon of the \"summit selfie.\" Even in the pre-digital era, photographs at the summit were considered valuable mementos, proof of the effort invested. What began as a way to preserve memories gradually turned into an opportunity to broadcast one's success to others. The rise of social media has intensified this trend, as climbers are often more concerned with curating a perfect image than immersing themselves in the experience. In many cases, the journey itself becomes overshadowed by the simple desire to showcase the fact of having reached the summit.",
-        "From this picture, critics conclude that the summit has become an end in itself, often detached from the original spirit of exploration. Many people now seem to disregard the multifaceted nature of mountaineering, treating it simply as a fashionable objective. For some, neither the genuine process of climbing nor the authentic arrival at the peak matters, as their motivation is largely external. Furthermore, the preparation that should accompany such an endeavor—rigorous physical training, budgeting, and logistical planning—is frequently underestimated. As a result, the experience risks being superficial, emphasizing prestige rather than true engagement with the mountain.",
-        "The photograph captured by Thomas in 1993 exposed the unsettling reality of contemporary mountaineering. It depicted hundreds of people queuing in a single file line to reach the summit-an image that contrasts starkly with the solitude once associated with genuine exploration. The climbers' expressions reflected exhaustion and frustration rather than determination or joy, suggesting that the climb had lost its authenticity. Once published online, the image provoked widespread debate about whether the meaning of summiting had been reduced to mere spectacle. For many critics, it illustrated how the essence of mountaineering has been compromised by mass participation and social validation.",
-        "One of the most urgent debates surrounding contemporary mountaineering concerns sustainability. Popular climbing destinations often suffer from waste accumulation, environmental degradation, and disrespect for local ecosystems. Many activists argue that this trend-driven approach to climbing must be reconsidered in order to preserve fragile landscapes. Responsibility, they emphasize, should be integral to every stage of the climbing journey, from preparation to leaving the site clean. Ultimately, they believe that the summit can only be considered \"worthwhile\" if the path toward it contributes positively to both the environment and the climber's personal growth.",
-        "Perhaps the time has come to reassess our perspective on climbing and return to its more authentic roots. Instead of pursuing mountains solely for recognition, individuals could rediscover the joy of walking, observing, and slowing down. In her autobiography, Cherke described how hiking offered her moments of reflection and a deeper connection with the natural world. Such experiences remind us that mountains provide not only physical challenges but also opportunities for serenity and contemplation. By cultivating a more intimate relationship with nature, climbing may once again regain its balance between personal fulfillment and environmental respect."
+        "In today's world, many individuals are opting to live in hotels because it is more affordable than renting a house. The cost of renting a hotel covers all expenses, including water, electricity, and even meals, often surpassing what traditional homes offer. Moreover, residents have the opportunity to negotiate long-term stays with hotel managers, making hotel living more cost-effective compared to renting a house.",
+        "While it may seem convenient to have meals readily available with private chefs in hotel restaurants, there are potential downsides to consider. Reliance on outside food options can impact health. Hotel meals often prioritize convenience over nutrition, which can lead to an unhealthy diet. This, in turn, may result in weight gain and nutrient deficiencies, leading to various health issues. As a result, you can suffer from medical bills in the long term - if you use the food in the restaurant cooked by the chef.",
+        "Moving to a hotel for an extended period requires careful planning and preparation. It's not a decision that can be made overnight. Individuals need to consider what belongings to bring, how to transport them, and how to organize their new living space. It's important to prioritize essential items and leave behind what is not necessary. By planning ahead, individuals can ensure a smooth transition to hotel living, avoiding unnecessary stress and disruptions.",
+        "Living in a hotel comes with certain rules and regulations that residents must follow. They have to adapt to the hotel's policies and accommodate the different lifestyles of fellow residents. This can sometimes mean compromising personal preferences to maintain harmony within the hotel environment. While there may be a loss of certain freedoms compared to living in a house, the trade-off is the convenience and services provided by the hotel.",
+        "Choosing to live in a hotel instead of renting a house often means downsizing and living with fewer possessions. This can bring various benefits, such as reduced clutter, easier maintenance, and a simplified lifestyle. Living with less can also lead to greater flexibility and mobility, as individuals are not tied down to a specific location or burdened with extensive belongings. Embracing a minimalist approach can enhance a sense of freedom and offer a more streamlined living experience.",
+        "Adjusting to hotel living can be tough, but it brings fresh outlooks. Living with less in a smaller space allows residents to focus on experiences instead of stuff, leading to a simpler and more flexible lifestyle. Plus, being in a hotel exposes people to different cultures and diverse individuals, broadening their minds and promoting openness. This change in perspective encourages personal growth, adaptability, and a deeper appreciation for the transient nature of life.",
+        "As the trend of living in hotels becomes increasingly popular, the hotel industry faces growing competition. Hotels must continually enhance their offerings and services to attract guests and secure their position in the market. The future of hotel living is predicted to be a competitive arena, as establishments strive to captivate customers and meet their evolving needs and preferences. This competition benefits consumers, as it fosters innovation and ensures a diverse range of hotel options to choose from."
       ],
       "headings": [
-        "A focus on sustainability",
-        "A unique sense of achievement",
-        "Our changing the definition of mountains",
-        "Publicizing one's achievements",
-        "A more intimate relationship",
-        "A disturbing revelation",
-        "The wrong priority"
+        "The Benefits of Living Less",
+        "The Challenges that Come with a New Perspective",
+        "The Price of Convenience is High",
+        "A Financial Viable Solution",
+        "Competitive Business",
+        "The Importance of Planning in Advance",
+        "The Impact of Losing Freedom"
       ],
       "correct_answers": [
-        "2",
-        "1",
         "3",
-        "6",
+        "2",
         "5",
+        "6",
         "0",
+        "1",
         "4"
       ],
-      "explanation": "<p>Mountain Summits : Mai (mountains) - Anh ( achievement) - Phải (Publicizing) - Wa ( wrong) - Đó ( disturbing) - Sớm ( sustainability) - Rồi ( Relationship)</p>"
+      "explanation": "<p>A sensible <strong>financial </strong>solution</p><p>&nbsp;</p><p>The Price of <strong>Convenience</strong> is High</p><p>&nbsp;</p><p>The Importance of Planning in <strong>Advance</strong></p><p>&nbsp;</p><p>The Impact of Losing<strong> Freedom</strong></p><p>&nbsp;</p><p>The<strong> Benefits </strong>of Using Less</p><p>&nbsp;</p><p>The <strong>Challenges</strong> that Come with a New Perspective</p><p>&nbsp;</p><p>Competitive <strong>Business</strong></p><p>&nbsp;</p><p><strong>Gợi ý cách nhớ&nbsp;</strong></p><p>&nbsp;</p><p>Phải (<strong>financial</strong>), cưới (<strong>convenience</strong>), anh (<strong>advance</strong>), Free (<strong>Freedom</strong>) bên (<strong>benefits</strong>) Cạnh (<strong>Challenges</strong>) Biển (<strong>Business</strong>)</p>"
     },
-    "title": "Mountain Summits"
+    "title": "Renting a Hotel as a Home",
+    "mnemonic_tip": "Phải (financial), cưới (convenience), anh (advance), Free (Freedom) bên (benefits ) Cạnh (Challenges) Biển (Business)"
   },
   {
-    "id": 59,
+    "id": 820,
     "number": 3,
     "skill": "reading",
     "part": 4,
     "type": "matching_headings",
-    "stem": "Famous Female Mathematician – Emmy Noether : Ông ( obscures) - Pio (pioneer) - Muốn (men) - có ( career) - Lon (labels) - Bia (balance) - Uống ( Uniformity)",
+    "stem": "Charles Dickens",
     "choices": [],
     "correct_answer": null,
     "has_audio": false,
@@ -102,33 +103,394 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "In 2014, Maryam Mirzakhani achieved something unexpected-she won the Fields Medal, becoming the first woman ever to receive it. \r\nIt was a landmark moment in the history of mathematics, yet public reaction was mixed. \r\nMuch of the media attention focused more on her being a woman than on the substance of her mathematical work. \r\nComparisons with male predecessors sometimes implied her success was less significant. \r\nThis raised the question: do science and math still implicitly belong to men?",
-        "Even before Maryam, women have made noteworthy contributions to mathematics. \r\nMaria Gaetana Agnesi, an 18th-century Italian scholar, was the first to author a complete calculus text and to receive a university professorship in mathematics. \r\nHer work laid foundations in algebra, calculus, and analytical methods. \r\nAgnesi's institutionally sanctioned success showed that precedent for women's excellence existed far earlier than modern discourse often acknowledges.",
-        "Philippa Garrett Fawcett is another such example. In 1890, she scored highest in the Cambridge Mathematical Tripos-more than 13% above the next-highest student-but was denied the formal title of Senior Wrangler because that distinction was reserved only for men. Although she was widely praised and her result was publicly known, she did not receive the official honour. Her case illustrates how institutional practices sidelined women, even when they clearly surpassed the norms. Society applauded her, but did not grant her equal status.",
-        "Mary Cartwright had a mathematical career spanning over six decades. Her work in nonlinear differential equations laid the groundwork for chaos theory, influencing both mathematics and engineering. Despite the challenges faced by women in academia during her time, she maintained a consistent output of high-quality research throughout her life.",
-        "When female mathematicians are described as “women geniuses” or “female prodigies,” the gender label, while well-intended, often implies that excellence is rare among women. Such terms, though celebratory, can unintentionally reinforce the idea that women’s success in mathematics is unusual, rather than simply the result of talent and hard work.",
-        "Recognition from awards and institutions has only recently begun to address the imbalance. \r\nHistorically, major scientific prizes were almost exclusively awarded to men. \r\nBut as awareness of gender bias has grown, some institutions have introduced policies to ensure women are given fair consideration - for example by selecting women for award shortlists or imposing minimum numbers. \r\nThese steps have had effects, though critics ask whether they might lead to \"tokenism\" or whether merit is being compromised. \r\nStill, many argue that without these interventions, equality cannot be realized.",
-        "In efforts to level the playing field, some institutions have implemented standardized criteria for admissions or research evaluation. \r\nHowever, such uniform methods can sometimes ignore the diverse paths and challenges faced by individuals, particularly women balancing academic and societal expectations. \r\nA one-size-fits-all approach may not always foster true equity.\r\nTraditions of male dominance continue to influence science and education. \r\nStudies confirm that having diverse voices brings more creativity, more robust ideas, better science. \r\nWhen women are excluded or under- recognised, we lose potential breakthroughs. \r\nDeep-seated cultural assumptions slow change. \r\nFor progress, society must act-through education, policy, and cultural change to value ability over gender."
+        "The popularity of Dickens's works in our time remains a global phenomenon. Although he wrote his novels in the 19th century, his works have had a global impact. In addition, these masterpieces helped connect Renaissance drama to the multimedia revolution. Many readers find the characters and themes surprisingly modern.",
+        "Shakespeare's plays are difficult to understand and sometimes require the reader to struggle or think twice to figure out the character's thoughts. Sometimes the dialogue tends to be emotional without any connection to the context of the story. There are many passages that are a confusing mess of single words and old classical vocabulary.",
+        "Hamlet is a Renaissance tragedy written by Shakespeare. The play is very long and has plot twists that keep the reader guessing. Dickens had a special interest in the work. He told his daughter to keep an eye on Hamlet. For Dickens' novels, he sometimes created serial editions, with new chapters released monthly, keeping readers eagerly awaiting the next issue.",
+        "Dickens's legacy is undeniable. His works have been translated and used in over 100 countries and are studied by most schoolchildren in the world. It has even been said that Dickens’ legacy belongs not to one era but to all times. It is easy to see that Dickens lives on in society and culture through his language and through his enduring influence on education and the media.",
+        "Dickens achieved success at a young age. His first novel, The Pickwick Papers, was published when he was only 24 and became a bestseller. His success increased throughout the 1590s. He was honored as a member of the Lord Chamber Men - those lucky enough to perform for the Queen of England on many occasions. Alongside his novels and plays, he also published many poems in his own style.",
+        "As Dickens's reputation grew, the question arose whether to preserve his legacy and make it live on. Dickens himself was always keen to make his mark and to maintain his uniqueness. He even attempted to break the dominance of the popular comedies of the time with a series of dramatic plays.",
+        "To mark the 400th anniversary of Dickens's death, there will be a number of events to help readers, and especially students, better understand his works. There will be videos detailing the content of each of his works to help people excitedly explore the pinnacle of language and the meaning his works bring to our daily lives."
       ],
       "headings": [
-        "Attempting to create a gender balance",
-        "A long career showing exceptional ability",
-        "Acknowledging achievement of a pioneer",
-        "Gender obscures achievements",
-        "Men unfairly credited",
-        "Uniformity is as a disadvantage",
-        "Labels can change perspective"
+        "The influence of the media",
+        "Keeping the reader guessing",
+        "Difficulties for modern readers",
+        "Dickens for our time",
+        "Bring the books to life",
+        "Trying to protect his property",
+        "Dickens’ early success"
       ],
       "correct_answers": [
         "3",
         "2",
-        "4",
         "1",
+        "0",
+        "6",
+        "5",
+        "4"
+      ],
+      "explanation": "<p><strong>Mẹo:</strong></p><p>Thơ &nbsp;(<strong>Time</strong>), Dài (<strong>Difficulties</strong>), Giải &nbsp;(<strong>Guessing</strong>), Mã (<strong>Media</strong>), Em (<strong>Early</strong>), Phải (<strong>Property</strong>), Bỏ (<strong>Books</strong>).</p><p>&nbsp;</p><p><strong>Đáp án</strong></p><p>1. <strong>Dickens for our time</strong> – Dickens trong thời đại chúng ta.</p><p>2. <strong>Difficulties for modern readers</strong> – Những khó khăn đối với độc giả hiện đại.</p><p>3. <strong>Keeping the reader guessing</strong> – Khiến độc giả luôn tò mò, không đoán trước được diễn biến.</p><p>4. <strong>The influence of the media</strong> – Ảnh hưởng của truyền thông.</p><p>5. <strong>Dickens’ early success</strong> – Thành công ban đầu của Dickens.</p><p>6. <strong>Trying to protect his property</strong> – Cố gắng bảo vệ tài sản của ông.</p><p>7. <strong>Bring the books to life</strong> –&nbsp;Đưa những câu chuyện trong sách đến gần hơn với cuộc sống</p><p>&nbsp;</p><p>Gợi ý cách nhớ theo từ in đậm</p><p>Thời gian (<strong>time)</strong> khó khăn (<strong>Difficulties</strong> ) gây (<strong>guessing)</strong> ảnh hưởng (<strong>influence</strong> ) lên thành công (<strong>success) </strong>và cố gắng (<strong>Trying)</strong> viết sách (<strong>books</strong>)</p>"
+    },
+    "title": "Charles Dickens",
+    "mnemonic_tip": "Thơ  (Time), Dài (Difficulties), Giải  (Guessing), Mã (Media), Em (Early), Phải (Property), Bỏ (Books)."
+  },
+  {
+    "id": 830,
+    "number": 4,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "The Importance of Responsible Travelling ̣",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "For decades, holidays have largely been regarded as opportunities to escape the pressures of everyday life and enjoy personal comfort. Visitors typically select destinations according to the quality of accommodation, entertainment facilities and famous attractions. Success is often measured by the number of landmarks visited or photographs taken during a trip. Travel companies have traditionally responded to these expectations by offering standardized packages that require little independent planning. Within this familiar model, relatively little attention is paid to how visitors influence the communities they enter or the environments in which they spend their holidays.",
+        "Rather than treating destinations simply as places of entertainment, some travelers have begun to reconsider the purpose of their journeys. They make conscious decisions about where to stay, how to get around and which businesses to support. Choosing locally owned accommodation, using public transport and purchasing regional products are practical examples of this philosophy. The intention is not to discourage people from exploring the world but to ensure that their journeys bring advantages to host communities while minimizing harmful consequences. This perspective places greater emphasis on the responsibilities of visitors alongside their personal enjoyment.",
+        "Travellers who follow a rigid schedule may overlook opportunities that could make their journeys particularly memorable. Leaving room for unexpected discoveries allows individuals to engage with aspects of a destination that are rarely included in commercial itineraries. Participating in a traditional craft workshop, observing local customs or exploring a place of historical significance can provide insights that ordinary sightseeing cannot offer. Such opportunities require curiosity and a willingness to move beyond familiar routines. By remaining receptive to unfamiliar situations, visitors can return home with a deeper appreciation of the places they have explored rather than merely a collection of photographs.",
+        "Experiencing natural landscapes first-hand can transform the way individuals think about environmental protection. One limitation of organised holidays is that visitors sometimes spend most of their time surrounded by people from their own country. Their contact with residents may be restricted to brief exchanges involving purchases or services. However, staying in family-run accommodation, attending community events or sharing meals with local people can create opportunities for more authentic relationships. Conversations that extend beyond commercial transactions allow individuals from different backgrounds to exchange perspectives and challenge existing assumptions. These encounters can encourage mutual respect and help reduce cultural misunderstandings, making tourism a valuable means of bringing people closer together.",
+        "Experiencing natural landscapes first-hand can transform the way individuals think about environmental protection. Visitors who observe wildlife in its natural habitat or learn about the difficulties faced by fragile ecosystems may develop a greater appreciation of their ecological significance. For instance, seeing the consequences of pollution in coastal areas can make environmental issues feel more immediate than simply reading about them. Carefully managed visits can also generate financial support for habitat restoration and wildlife protection programmes. Such experiences help travelers recognize that preserving natural resources is essential not only for local communities but also for future generations.",
+        "Human beings have a natural desire to break away from familiar surroundings and encounter things they have never experienced before. Travelling offers an opportunity to fulfil this curiosity through unfamiliar landscapes, distinctive cuisines and different ways of life. However, discovering something unusual does not necessarily require travelling enormous distances or visiting increasingly remote destinations. Exploring a lesser-known neighborhood, trying an unfamiliar activity or taking a different route through a familiar region can produce a similar sense of discovery. Responsible tourism can therefore satisfy people's desire for novelty without encouraging unnecessarily resource-intensive journeys.",
+        "Growing awareness of overcrowding, environmental degradation and pressure on local infrastructure has led many people to question whether existing tourism practices can continue indefinitely. Residents in popular destinations have expressed concerns about rising living costs, while environmental organisations have highlighted the consequences of excessive visitor numbers. Governments, travel companies and tourists are increasingly acknowledging that established practices must be reconsidered. Although transforming an entire industry requires considerable effort, adjustments in individual behavior and collective policies can make a significant difference. The future of tourism ultimately depends on a shared willingness to abandon unsustainable habits and adopt more considerate practices."
+      ],
+      "headings": [
+        "Being open to more meaningful experiences",
+        "Understanding Matters",
+        "A conventional view of tourism",
+        "A recognition of a need for change",
+        "Satisfying our need for something new",
+        "An alternative approach to travel",
+        "Promoting genuine social interactions"
+      ],
+      "correct_answers": [
+        "2",
+        "5",
+        "0",
+        "6",
+        "1",
+        "4",
+        "3"
+      ],
+      "explanation": "<p>1.A conventional <strong>view</strong> of tourism</p><p>2.An <strong>alternative</strong> approach to travel</p><p>3.Being<strong> open</strong> to more meaningful experiences</p><p>4.Promoting genuine<strong> social</strong> interactions</p><p>5.<strong>Understanding</strong> why conservation matters</p><p>6.Satisfying our need for something <strong>new</strong></p><p>7.A recognition of a need for <strong>change</strong></p><p>&nbsp;</p>"
+    },
+    "title": "The Importance of Responsible Travelling ̣",
+    "mnemonic_tip": "Về (view)  ăn (alternative) ở (open) Sapa (social) Uống (Understanding) nước (new) chè (change)"
+  },
+  {
+    "id": 831,
+    "number": 5,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "The Honey Bee Dance",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "For much of his scientific career, Austrian researcher Karl von Frisch devoted himself to investigating the remarkable behaviour of honeybees. He spent years conducting carefully controlled experiments, placing food at various locations and recording the movements of workers upon their return to the hive. Despite the difficulties involved in interpreting these movements, he continued to collect evidence and refine his methods. His patience and determination eventually enabled him to demonstrate that bees could communicate information about resources located beyond their immediate surroundings. His sustained efforts laid the foundation for subsequent investigations into the complex social behavior of insects.",
+        "The movements performed by a successful forager contain remarkably precise geographical information. During a particular part of the dance, the bee moves forward while rapidly shaking its body. The angle of this movement in relation to the vertical surface of the honeycomb corresponds to the position of the feeding site relative to the sun. Meanwhile, the duration of the shaking movement reflects how far the other workers need to travel. By interpreting these two features, members of the colony can establish both the approximate location of a food source and the route they should follow to reach it.",
+        "Not every successful journey results in an identical performance. When workers discover flowers within the immediate surroundings of the hive, their movements tend to involve repeated circular turns. This encourages other members of the colony to explore the local area. However, resources situated considerably further away are generally communicated through a more elaborate pattern involving a distinctive shaking movement. The transition between these patterns is gradual rather than absolute. Such variations enable bees to adjust their messages according to the proximity of available resources, allowing other workers to organize their search more effectively.",
+        "Physical movements are only one of the ways in which honeybees influence the behavior of other members of their colony. They also produce chemical substances that serve a variety of purposes. For instance, certain scents encourage workers to gather in a particular location, helping separated individuals reunite with the group. Other chemical messages are released when the colony faces a potential threat. These substances alert nearby workers and may encourage them to confront an approaching predator. Through these different forms of communication, honeybees can draw individuals together when necessary while also ensuring the protection of their shared home.",
+        "Following the movements of a returning worker may not provide all the details necessary to identify a particular feeding site. Bees visiting flowers often carry traces of their distinctive fragrance back to the colony. Other workers can detect these scents while gathering around the dancing individual. Once outside the hive, they can use the familiar fragrance to recognize the appropriate flowers, particularly when several plant species grow within the same area. Their ability to detect odors therefore provides additional clues that make the information conveyed through physical movements more useful and help them locate the intended resources.",
+        "Despite the sophistication of this communication system, the messages received by workers are not always straightforward. Several successful foragers may perform their movements simultaneously, each advertising a different feeding area. Moreover, a location that previously contained abundant nectar may offer considerably fewer resources by the time other workers arrive. The information communicated inside the hive may therefore no longer correspond to conditions outside it. Individual bees must evaluate the available signals alongside their own experiences and environmental observations. These circumstances illustrate why interpreting messages and deciding which resources to investigate can sometimes be a complicated process.",
+        "Early investigations into honeybee behavior concentrated primarily on the relationship between physical movements and the location of food. Later studies, however, revealed that this was merely one component of a far more sophisticated communication network. Chemical messages, floral fragrances, individual experiences and environmental conditions all contribute to the way information is exchanged and interpreted. By combining discoveries from these different areas, researchers have gradually developed a broader understanding of how individual workers cooperate to meet the needs of the colony. Although certain aspects of their behavior remain unexplained, these findings collectively offer a much more comprehensive view of honeybee communication."
+      ],
+      "headings": [
+        "Distinguishing between near and far",
+        "Supplementing the dance through another sense",
+        "Confusing information",
+        "Dedication to research",
+        "Indicating distance and direction",
+        "A complete picture",
+        "Attracting and defending"
+      ],
+      "correct_answers": [
+        "3",
+        "4",
+        "0",
+        "6",
+        "1",
+        "2",
+        "5"
+      ],
+      "explanation": "<p><strong>&nbsp;Research </strong>(Rừng), <strong>Distance</strong> (đầy), <strong>Near and far</strong> (nắng), <strong>attracting</strong> (anh) <strong>sense</strong> (săn) <strong>information</strong> (ít), <strong>complete</strong> (cọp)</p><p>&nbsp;</p><p>1.Dedication to <strong>research</strong></p><p>2.Indicating <strong>distance</strong> and direction</p><p>3.Distinguishing between n<strong>ear and far</strong></p><p>4.<strong>Attracting</strong> and defending</p><p>5.Supplementing the dance through another <strong>sense</strong></p><p>6.Confusing <strong>information</strong></p><p>7.A <strong>complete </strong>picture</p>"
+    },
+    "title": "The Honey Bee Dance",
+    "mnemonic_tip": "Research (Rừng), Distance (đầy), Near and far (nắng), attracting (anh) sense (săn) information (ít), complete (cọp)"
+  },
+  {
+    "id": 846,
+    "number": 6,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "Film Critics",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "Professional film reviewers do more than simply express whether they enjoyed a particular production. Their assessments are informed by an extensive understanding of filmmaking techniques, storytelling, cultural contexts and artistic traditions. For instance, a reviewer familiar with a director's previous work may recognize recurring themes that ordinary viewers overlook. By drawing on their expertise and supporting their observations with specific examples, critics can offer well-founded interpretations. This distinguishes professional criticism from personal reactions based purely on individual taste.",
+        "A film that receives considerable praise from professional reviewers does not necessarily enjoy commercial success. Similarly, productions dismissed by critics sometimes attract enormous audiences and become box-office hits. This difference may arise because specialists tend to focus on originality, artistic achievement and technical quality, whereas ordinary cinema-goers may be more interested in entertainment and emotional satisfaction. Such contrasting reactions demonstrate that professional judgements do not always reflect the preferences of the wider audience.",
+        "Many people leave the cinema with strong feelings about a film but struggle to explain precisely what produced those reactions. A well-written review can demonstrate how to examine character development, visual imagery, dialogue and the use of music. By observing how specialists organize their arguments and support their interpretations, viewers can develop a framework for expressing their own opinions. Film criticism therefore gives audiences the vocabulary and analytical tools necessary to engage in more meaningful conversations about cinematic works.",
+        "With hundreds of new productions competing for attention, audiences frequently consult reviews before deciding how to spend their time and money. A favourable assessment from a respected critic may persuade individuals to watch a film they would otherwise have ignored. Conversely, negative coverage can discourage potential customers from purchasing tickets. Independent productions with limited advertising budgets may particularly benefit from positive critical attention. In this respect, reviewers can play a significant role in shaping viewing habits and determining which films receive public attention.",
+        "Film reviewers frequently establish connections between contemporary productions and works created several decades earlier. They may explain how modern directors have borrowed techniques from pioneering filmmakers or adapted conventions associated with earlier artistic movements. Such observations can encourage readers to explore classic productions that they might never have considered watching. By placing recent releases within a broader historical context, critics help audiences recognize how filmmaking has developed over time and gain a deeper respect for the achievements of previous generations.",
+        "In the past, professional film reviews appeared primarily in newspapers, magazines and television programmes. The emergence of digital platforms, however, has fundamentally transformed the way cinematic opinions are produced and distributed. Blogs, podcasts and video-sharing websites allow individuals without formal qualifications to reach substantial audiences. Furthermore, viewers can now respond immediately to published assessments and exchange opinions with reviewers directly. These developments have weakened the traditional authority of established critics while creating new opportunities for participation in film criticism.",
+        "Despite the availability of countless professional reviews and online rating systems, many cinema-goers still place greater trust in the opinions of people they know personally. Friends, relatives and colleagues are often familiar with an individual's preferences and can suggest productions accordingly. A casual conversation with someone who shares similar interests may therefore be more persuasive than an assessment published by a respected journalist. Ultimately, personal endorsements remain one of the most effective ways of encouraging people to discover and enjoy films."
+      ],
+      "headings": [
+        "Word of mouth is the best recommendation",
+        "The ability to influence what people see",
+        "Providing a model for discussing films",
+        "A reliable analysis based on knowledge",
+        "The impact of technology on film criticism",
+        "Encouraging an appreciation of cinema history",
+        "Not always in agreement with the public"
+      ],
+      "correct_answers": [
+        "3",
+        "6",
+        "2",
+        "1",
+        "5",
+        "4",
+        "0"
+      ],
+      "explanation": "<p>Rạp<strong> (reliable)</strong>, anh <strong>(agreement)</strong>, Mơ <strong>(model) </strong>, in <strong>(influence)</strong>, hoa <strong>(history)</strong>, cỏ <strong>(criticism)</strong>, mùa xuân <strong>(mouth)</strong></p><p>1.A <strong>reliable</strong> analysis based on knowledge</p><p>&nbsp;</p><p>2.Not always in <strong>agreement</strong> with the public</p><p>&nbsp;</p><p>3. Providing a <strong>model </strong>for discussing films</p><p>&nbsp;</p><p>4.The ability to<strong> influence </strong>what people see</p><p>&nbsp;</p><p>5.Encouraging an appreciation of cinema <strong>history</strong></p><p>&nbsp;</p><p>6.The impact of technology on film <strong>criticism</strong></p><p>&nbsp;</p><p>7.Word of <strong>mouth</strong> is the best recommendation</p><p>&nbsp;</p><p>&nbsp;</p>"
+    },
+    "title": "Film Critics",
+    "mnemonic_tip": "Rạp (reliable),  anh (agreement), Mơ (model , in (influence), hoa  (history), cỏ (criticism),  mùa xuân (mouth)"
+  },
+  {
+    "id": 863,
+    "number": 7,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "The importance of public spaces",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "Traditionally, cities have been regarded as centers of business, employment and economic development. When people think of a city, they often imagine tall buildings, busy streets, shopping centers and modern transport systems. In the past, the success of a city was largely measured by its economic growth rather than the quality of life it offered its residents. Open areas were often considered less important than commercial buildings.",
+        "Living in a crowded city can be physically and mentally exhausting. People are constantly exposed to traffic noise, large crowds and the pressures of everyday life. Therefore, having somewhere peaceful to escape from these pressures is essential. Gardens and parks provide opportunities for individuals to sit, read or simply relax. Spending time in such surroundings can help people reduce stress and restore their mental energy.",
+        "Human beings naturally need to communicate and develop relationships with others. Public areas provide opportunities for people from different backgrounds to meet and spend time together. Children can play with their friends, elderly people can have conversations, and families can participate in community activities. These experiences help reduce feelings of loneliness and create a stronger sense of belonging among local residents.",
+        "Public spaces can significantly improve the appearance of a city. Colorful flowers, attractive fountains, sculptures and carefully arranged trees can transform ordinary streets into visually appealing places. Even a small garden can make a neighborhood more attractive. These features also give cities their own unique character, making them more pleasant for both residents and visitors.",
+        "The benefits of green spaces extend beyond their appearance. Trees absorb carbon dioxide, provide shade and help reduce air pollution. Vegetation can also lower temperatures during hot summer months, while natural surfaces absorb rainwater and reduce the risk of flooding. Furthermore, public gardens provide habitats for birds, insects and other wildlife, contributing to a healthier and more sustainable city.",
+        "Those involved in planning cities have an important duty to ensure that public spaces are available to everyone. They must consider the needs of children, older people and individuals with disabilities. Rather than focusing entirely on commercial development, they should protect existing green areas and create new ones. Careful planning is necessary to ensure that all residents have convenient access to these valuable facilities.",
+        "Nowadays, the way parks are created is changing considerably. Instead of simply providing grass, trees and benches, designers are introducing innovative features such as outdoor gyms, interactive playgrounds, solar-powered lighting and flexible areas for cultural events. Some parks even incorporate technology to improve visitors’ experiences. This new approach aims to make public spaces more functional, accessible and suitable for contemporary lifestyles."
+      ],
+      "headings": [
+        "Fulfilling the need for social interactions",
+        "Helping to make a better environment",
+        "The responsibility of urban planners",
+        "The conventional view of city",
+        "Making a modern approach to park design",
+        "The decorative value of public spaces",
+        "The need for quiet spaces in an urban environment"
+      ],
+      "correct_answers": [
+        "3",
         "6",
         "0",
-        "5"
-      ]
+        "5",
+        "1",
+        "2",
+        "4"
+      ],
+      "explanation": "<p>Về (<strong>view</strong>), Quê (<strong>quiet</strong>), Sống (<strong>social interactions</strong>), Đẹp (<strong>decorative</strong>), Hơn (<strong>helping</strong>), Ra (<strong>responsibility</strong>), phố (<strong>park</strong>)</p><p>&nbsp;</p><p>1.The conventional<strong> view</strong> of city</p><p>2.The need for <strong>quiet</strong> spaces in an urban environment</p><p>3.Fulfilling the need for <strong>social interactions</strong></p><p>4.The <strong>decorative</strong> value of public spaces</p><p>5.<strong>Helping</strong> to make a better environment</p><p>6.The <strong>responsibility </strong>of urban planners</p><p>7.Making a modern approach to<strong> park</strong> design</p>"
     },
-    "title": "Famous Female Mathematician – Emmy Noether"
+    "title": "The importance of public spaces",
+    "mnemonic_tip": "Về (view), Quê (quiet), Sống (social interactions), Đẹp (decorative), Hơn (helping), Ra (responsibility), phố (park)"
+  },
+  {
+    "id": 865,
+    "number": 8,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "Teamwork (working together works better)",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "Over the past few decades, organizations have become increasingly aware of the importance of effective teamwork. As a result, a whole industry has developed around helping employees work more efficiently together. Specialist companies now offer a wide range of training programmes, from outdoor activities to professional workshops. Employers are willing to spend considerable amounts of money on these services in the hope of improving productivity and creating stronger working relationships.",
+        "Simply bringing a group of talented people together does not necessarily guarantee good results. Psychologists have spent years examining the factors that contribute to effective collaboration. Their research suggests that groups tend to perform better when members have clearly defined roles, complementary abilities and mutual trust. Several theoretical models have also been developed to explain how groups progress through different stages before reaching their full potential.",
+        "One of the most important factors in effective teamwork is having a shared sense of purpose. When people genuinely feel that their collective efforts are worthwhile, they are more likely to remain motivated, even when faced with considerable challenges. Managers should therefore ensure that everyone understands not only what they are expected to do but also why their contribution matters. Without this conviction, enthusiasm can quickly disappear.",
+        "Although cooperation is essential, the contribution of each member should never be overlooked. Everyone brings a unique combination of experience, knowledge and abilities to a group. Organizations that provide opportunities for personal development and encourage employees to make use of their particular strengths are likely to achieve better collective results. Supporting the growth of each person is therefore an effective way of improving the performance of the entire group.",
+        "Even well-established groups can experience problems that prevent them from performing effectively. Poor communication, unclear responsibilities and personal disagreements are among the most common obstacles. Another frequent problem occurs when certain members dominate discussions while others remain silent. Recognizing these issues at an early stage and creating an atmosphere in which everyone feels comfortable expressing their opinions can prevent unnecessary difficulties.",
+        "The modern workplace has undergone significant transformations as a result of technological advances and changing employment practices. People can now collaborate with colleagues located thousands of kilometers away, and traditional office environments are becoming less common. Nevertheless, one fundamental principle has remained unchanged: human beings achieve more when they cooperate effectively. Regardless of how working environments evolve, the ability to build strong relationships continues to be essential.",
+        "Looking ahead, organisations face considerable uncertainty. It is almost impossible to predict which technologies will dominate the workplace or what skills employees will require in the coming decades. This makes it particularly challenging for managers to prepare their teams for tomorrow's demands. Rather than relying entirely on long-term plans, organizations may need to develop flexible groups capable of responding quickly to unexpected circumstances."
+      ],
+      "headings": [
+        "Believe in what you are trying to achieve",
+        "Avoid typical barriers to success",
+        "A constant in times of change",
+        "The business of teaching people about teams",
+        "Understanding the theory behind successful teams",
+        "The difficulty of not knowing what the future will bring",
+        "Invest in the power of individuals"
+      ],
+      "correct_answers": [
+        "3",
+        "4",
+        "0",
+        "6",
+        "1",
+        "2",
+        "5"
+      ],
+      "explanation": "<p>Bà (<strong>business) </strong>Theory<strong> (theory) </strong>Bảo<strong> (Believe) </strong>In<strong> (Invest) </strong>Ảnh<strong> (Avoid) </strong>Chang<strong> (Change) </strong>Đi<strong> ( Difficult)</strong></p><p>&nbsp;</p><p>The <strong>business </strong>of teaching people about teams</p><p>&nbsp;</p><p>Understanding the <strong>theory</strong> behind successful teams</p><p>&nbsp;</p><p><strong>Believe </strong>in what you are trying to achieve</p><p>&nbsp;</p><p><strong>Invest</strong> in the power of individuals</p><p>&nbsp;</p><p><strong>Avoid</strong> typical barriers to success</p><p>&nbsp;</p><p>A constant in times of <strong>change</strong></p><p>&nbsp;</p><p>The <strong>difficulty</strong> of not knowing what the future will bring</p>"
+    },
+    "title": "Teamwork (working together works better)",
+    "mnemonic_tip": "Bà (business) Theory (theory) Bảo (Believe) In (Invest) Ảnh (Avoid) Chang (Change) Đi ( Difficult)"
+  },
+  {
+    "id": 869,
+    "number": 9,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "Practice Makes Perfect",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "The popular expression \"practice makes perfect\" suggests that anyone can become highly skilled at something through repetition. However, scientists studying the relationship between the brain and sporting performance have discovered that the process is considerably more complex. There is a significant difference between simply repeating a movement and making conscious adjustments to improve it. For instance, two tennis players may spend an identical amount of time practicing, yet achieve remarkably different results. Researchers are now looking more closely at these subtle variations in training methods to establish why certain individuals progress more rapidly than others.",
+        "One common technique adopted by sports coaches involves getting athletes to concentrate on a particular movement until it becomes almost automatic. Rather than attempting to develop several skills simultaneously, beginners are encouraged to focus exclusively on one activity. A basketball player, for example, might spend an entire training session throwing the ball from the same position. Through constant repetition, the connections between the brain and the muscles become stronger, allowing the movement to be performed with increasing accuracy. Although this method may appear monotonous, it can provide a solid foundation upon which more complicated skills can subsequently be developed.",
+        "Training does not necessarily have to be an individual experience. When people participate in exercise together, they can develop a sense of collective responsibility. Coaches often encourage participants to work towards an objective that cannot be achieved by any one individual alone. This might involve completing a particular distance as a group or improving the overall performance of a team. Sharing exercise routines also allows participants to exchange feedback and encourage one another when difficulties arise. Consequently, individuals are often more motivated to continue practicing when they feel that their efforts contribute to something beyond their personal achievements.",
+        "Although sporting performance is frequently associated with muscular strength and physical endurance, the contribution of the brain should not be underestimated. Learning an unfamiliar movement requires a considerable amount of mental energy, as the brain must process information, coordinate muscles and correct mistakes almost simultaneously. As a particular action is repeated, the brain gradually becomes more efficient at controlling it, meaning that less conscious effort is required. This explains why experienced athletes can perform complicated movements that beginners find exhausting. Developing the ability to use the brain efficiently is, therefore, just as essential as improving the physical condition of the body.",
+        "The advantages of regular exercise extend well beyond improvements in physical fitness. Research suggests that engaging in sporting activities can have a positive influence on memory, concentration and the ability to solve problems. Physical movement increases the supply of blood to the brain and encourages biological processes associated with learning. Furthermore, people who exercise regularly often report lower levels of stress and greater emotional stability. These findings suggest that participation in sport should not be regarded merely as a means of developing stronger muscles or maintaining a healthy weight, but also as a valuable way of improving cognitive function and psychological well-being.",
+        "Educational institutions have traditionally placed considerable emphasis on examination results, while achievements outside the classroom have sometimes received less recognition. However, an increasing number of schools are introducing systems that acknowledge accomplishments in both areas. Students who demonstrate outstanding performance on the sports field may receive awards alongside those who excel in mathematics or science. Such recognition sends an important message that dedication and perseverance are equally valuable, regardless of the field in which they are demonstrated. By celebrating different forms of achievement, schools can encourage young people to pursue their interests without feeling that sporting ambitions are less worthwhile than intellectual ones.",
+        "Despite the considerable influence of repeated practice, individuals do not all possess the same initial potential. Some children demonstrate exceptional coordination, speed or physical awareness from a remarkably early age. Rather than expecting every young athlete to follow an identical training programme, coaches should identify these existing strengths and provide suitable opportunities for their development. An individual with an instinctive sense of balance, for example, might benefit from specialized gymnastics training. This does not mean that hard work is unnecessary. Instead, the most effective approach may involve combining consistent practice with the careful development of qualities that individuals already possess."
+      ],
+      "headings": [
+        "The importance of brain energy",
+        "Build a shared purpose",
+        "Examining subtle distinctions",
+        "Rewarding achievements in sports and education",
+        "The significance of nurturing natural talent",
+        "Depending exclusively on a single approach",
+        "Psychological benefits of physical activities"
+      ],
+      "correct_answers": [
+        "2",
+        "5",
+        "1",
+        "0",
+        "6",
+        "3",
+        "4"
+      ],
+      "explanation": "<p>Đức (<strong>distinctions)</strong> Anh (<strong>approach)</strong> Phải (<strong>purpose)</strong> Bỏ (<strong>brain)</strong> Áo (<strong>activities)</strong> Rồi (<strong>Rewarding</strong> ) Này (<strong>natural)</strong></p><p>&nbsp;</p><p>Examining subtle <strong>distinctions</strong></p><p>Depending exclusively on a single <strong>approach</strong></p><p>Build a shared <strong>purpose</strong></p><p>The importance of <strong>brain</strong> energy</p><p>Psychological benefits of physical <strong>activities</strong></p><p><strong>Rewarding</strong> achievements in sports and education</p><p>The significance of nurturing <strong>natural</strong> talent</p>"
+    },
+    "title": "Practice Makes Perfect",
+    "mnemonic_tip": "Đức (distinctions) Anh (approach) Phải (purpose) Bỏ (brain) Áo (activities) Rồi (Rewarding ) Này (natural)"
+  },
+  {
+    "id": 875,
+    "number": 10,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "Experiential Travelling",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "Many tourists spend their holidays visiting famous attractions, taking photographs and staying in comfortable hotels. However, when they return home, they often feel that something was missing. Although they have visited numerous destinations, they have gained little understanding of local life. As a result, their holidays can leave them feeling disappointed and unfulfilled.",
+        "Experiential travelling has emerged as an alternative to conventional tourism. Rather than simply visiting popular tourist attractions, travellers actively participate in everyday activities within local communities. This new way of exploring destinations encourages visitors to look beyond traditional sightseeing and enjoy more authentic experiences.",
+        "By spending time with local residents, sharing meals and participating in traditional celebrations, visitors can develop a deeper emotional bond with their destination. These meaningful interactions allow travelers to understand local customs and traditions, helping them feel like part of the community rather than outsiders.",
+        "Travelling can be highly educational when visitors actively engage in unfamiliar activities. For example, they may attend traditional cooking classes, practice a foreign language or discover ancient craft techniques. Such experiences enable them to acquire new knowledge, develop practical skills and broaden their understanding of different cultures.",
+        "Unlike organised package tours, experiential travelling allows individuals to explore destinations at their own pace. They are not required to follow fixed schedules or visit predetermined attractions. Instead, they can make their own decisions about where to go and what to do, depending on their personal interests.",
+        "Experiential travellers are often conscious of the impact their journeys have on the natural world. Many choose public transport, environmentally friendly accommodation and locally produced food. These choices demonstrate their commitment to reducing pollution, protecting natural resources and minimising their ecological footprint.",
+        "Instead of relying on travel agencies to organise every aspect of their holidays, travellers can make their own arrangements. By researching affordable accommodation, contacting local guides directly and planning their own transport, they can avoid unnecessary service charges. Being proactive in this way can significantly reduce overall travel expenses."
+      ],
+      "headings": [
+        "An opportunity to learn",
+        "Reflecting a concern for the environment",
+        "A greater sense of freedom",
+        "An experience that isn’t satisfying",
+        "A different approach to travelling",
+        "Save money by taking the initiative",
+        "Feeling connected to the place you visit"
+      ],
+      "correct_answers": [
+        "3",
+        "4",
+        "6",
+        "0",
+        "2",
+        "1",
+        "5"
+      ],
+      "explanation": "<p>Em (<strong>experience) </strong>Ánh<strong> (approach) </strong>Có<strong> (connected)</strong> Lấy <strong>(Learn)</strong> Gà<strong> (Greater) </strong>Rán<strong> (Reflecting ) </strong>Mới <strong>(Money)</strong></p><p>&nbsp;</p><p>1.An <strong>experience</strong> that isn’t satisfying</p><p>2.A different <strong>approach </strong>to travelling</p><p>3.Feeling <strong>connected</strong> to the place you visit</p><p>4.An opportunity to <strong>learn</strong></p><p>5.A<strong> greater </strong>sense of freedom</p><p>6.<strong>Reflecting</strong> a concern for the environment</p><p>7.Save <strong>money </strong>by taking the initiative</p>"
+    },
+    "title": "Experiential Travelling",
+    "mnemonic_tip": "Em (experience) Ánh (approach) Có (connected) Lấy (Learn) Gà (Greater) Rán (Reflecting ) Mới (Money)"
+  },
+  {
+    "id": 849,
+    "number": 11,
+    "skill": "reading",
+    "part": 4,
+    "type": "matching_headings",
+    "stem": "Flow State",
+    "choices": [],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "During the 1970s, psychologist Mihaly Csikszentmihalyi became interested in why people sometimes became completely absorbed in what they were doing. Through interviews with artists, musicians and other individuals, he discovered that many described a similar mental experience in which their actions seemed to occur naturally and effortlessly. He introduced the term “flow” to describe this particular state of mind. His findings laid the foundation for further investigations into the relationship between concentration, enjoyment and human behavior. What began as an attempt to understand creative engagement eventually developed into an influential theory in modern psychology.",
+        "Although flow was initially associated with creative pursuits, it is by no means restricted to artistic work. A surgeon performing an operation, a student solving a mathematical problem and an athlete participating in a competition may all enter this mental state. Even ordinary activities such as gardening, cooking or playing a musical instrument can produce a similar feeling of involvement. Despite the considerable differences between these tasks, individuals often describe remarkably similar experiences. This suggests that the phenomenon depends less on the nature of the activity itself than on the way a person engages with it.",
+        "One important factor determining whether someone enters this mental state is the relationship between personal ability and the demands of a task. When an activity requires considerably more skill than an individual possesses, it may lead to anxiety and frustration. Conversely, tasks that require very little effort can quickly become boring. The ideal situation occurs when individuals are sufficiently capable of dealing with a challenge but still need to make a considerable effort to succeed. As their abilities develop, increasingly demanding tasks may be necessary to maintain the same degree of engagement.",
+        "People who become deeply involved in an activity often report that their awareness of the surrounding world gradually fades. Concerns about personal responsibilities, unfinished work or other people's opinions temporarily lose their importance. Individuals may even fail to notice how much time has passed or become less aware of physical sensations such as hunger and tiredness. Rather than deliberately attempting to ignore these things, their attention becomes so completely directed towards the immediate task that unrelated thoughts receive little mental attention. The activity itself becomes the central focus of their experience.",
+        "People frequently continue activities that produce this state even when there is no obvious material advantage. A musician may spend hours practising a piece without expecting payment, while an amateur photographer might devote an entire afternoon to capturing the perfect image without seeking public recognition. In such situations, the satisfaction comes primarily from participating in the activity rather than achieving a separate outcome. Psychologists describe this as intrinsic motivation, in which the experience itself provides sufficient encouragement to continue. Financial incentives, prizes and approval from others are therefore not essential to maintaining engagement.",
+        "While this mental state is often associated with greater productivity and improved results, its advantages extend considerably further. Regular experiences of deep engagement may contribute to emotional well-being, personal satisfaction and a stronger sense of achievement. Individuals can also develop greater confidence as they overcome challenges and discover new abilities. Furthermore, becoming absorbed in meaningful activities may provide temporary relief from stressful thoughts and everyday pressures. The value of such experiences, therefore, should not be measured solely by the quality or quantity of the work completed, but also by their contribution to an individual's overall quality of life.",
+        "Although this experience cannot simply be produced on demand, individuals can take practical steps to increase the likelihood of achieving it. Establishing clear objectives helps direct attention, while receiving immediate feedback allows people to adjust their actions without unnecessary hesitation. Choosing a suitable environment, switching off electronic notifications and setting aside uninterrupted periods of time can also be beneficial. In addition, selecting activities that match personal interests and abilities may encourage deeper involvement. By making thoughtful adjustments to their surroundings and working habits, individuals can make it easier to become fully engaged in what they are doing."
+      ],
+      "headings": [
+        "The disappearance of everyday distractions",
+        "Motivation without external rewards",
+        "The benefits beyond performance",
+        "The origins of a psychological concept",
+        "Creating favorable conditions",
+        "Finding the right level of difficulty",
+        "A common experience across different activities"
+      ],
+      "correct_answers": [
+        "3",
+        "6",
+        "5",
+        "0",
+        "1",
+        "2",
+        "4"
+      ],
+      "explanation": "<p>1.The origins of a psychological concept</p><p>2.A common experience across different activities</p><p>3.Finding the right level of difficulty</p><p>4.The disappearance of everyday distractions</p><p>5.Motivation without external rewards</p><p>6.The benefits beyond performance</p><p>7.Creating favorable conditions</p>"
+    },
+    "title": "Flow State (học dịch hiểu)"
   }
 ]

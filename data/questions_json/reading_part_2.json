@@ -1,390 +1,720 @@
 [
   {
-    "id": 40,
+    "id": 840,
     "number": 1,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "Finding the Belvedere Hotel",
     "choices": [],
     "correct_answer": [
-      "It started early on Saturday morning with a ten- mile race for adults.",
-      "Sixty men and women ran in this, and Ms Kamur won with a very fast time",
-      "After receiving the prize, the children's activities and competitions began.",
-      "These activities included football, jumping, and swimming, and they had lots of fun.",
-      "They were all very hungry after all these, so they enjoyed tasty food and drinks with their parents"
+      "The best way to reach it is to take the third junction of the motorway.",
+      "After you leave the highway, follow the road signs to the Barny Public Park for three kilometers.",
+      "They are all blue with white writing and they will lead you directly to the ground’s entrance gate.",
+      "Go through the main gate and drive down the road until you see two small coffee shops.",
+      "Turn left between them and drive until you reach the hotel building."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "It started early on Saturday morning with a ten- mile race for adults.",
-        "Sixty men and women ran in this, and Ms Kamur won with a very fast time",
-        "After receiving the prize, the children's activities and competitions began.",
-        "These activities included football, jumping, and swimming, and they had lots of fun.",
-        "They were all very hungry after all these, so they enjoyed tasty food and drinks with their parents"
+        "Turn left between them and drive until you reach the hotel building.",
+        "The best way to reach it is to take the third junction of the motorway.",
+        "After you leave the highway, follow the road signs to the Barny Public Park for three kilometers.",
+        "Go through the main gate and drive down the road until you see two small coffee shops.",
+        "They are all blue with white writing and they will lead you directly to the ground’s entrance gate."
       ],
-      "explanation": "<p><strong>Weekend activities/ Sporty Day</strong> - Hoạt động cuối tuần&nbsp;</p><p>&nbsp;</p><p>It started early on <strong>Saturday morning</strong> with a ten- mile race for adults.</p><p>&nbsp;</p><p>1. Sự kiện được tổ chức vào sáng thứ Bảy, có cuộc đua 10 mét dành cho người lớn.</p><p>&nbsp;</p><p><strong>Sixty men and women </strong>ran in this, and Ms Kamur won with a very fast time</p><p>&nbsp;</p><p>&nbsp;2. Có 60 người tham gia, trong đó cô Kamus là người chạy nhanh nhất và giành chiến thắng.</p><p>&nbsp;</p><p>After receiving <strong>the prize</strong>, the children's activities and competitions began.</p><p>&nbsp;</p><p>3. Sau khi cô ấy nhận giải thưởng, thời gian tiếp theo là dành cho các hoạt động của trẻ em.</p><p>&nbsp;</p><p>These activities included <strong>football, jumping, and swimming</strong>, and they had lots of fun.</p><p>&nbsp;</p><p>&nbsp;4. Các hoạt động gồm đá bóng, bơi lội, nhảy dây… các em nhỏ chơi cùng nhau rất vui vẻ.&nbsp;</p><p>&nbsp;</p><p>5. They were all very hungry after all these, so they enjoyed tasty<strong> food and drinks</strong> with their parents</p><p>Sau khi chơi xong, các em rất đói và ăn cùng với cha mẹ của mình.</p>",
+      "explanation": "<p><strong>Finding the Belvedere Hotel</strong></p><p>&nbsp;</p><p><strong>The best way</strong> to reach it is to take the third junction of the motorway.</p><p><strong>Cách tốt nhất</strong> để đến đó là đi theo lối ra thứ ba trên đường cao tốc.</p><p>&nbsp;</p><p><strong>After </strong>you leave the highway, follow the road signs to the Barny Public Park for three kilometers.</p><p><strong>Sau khi</strong> rời khỏi đường cao tốc, hãy đi theo các biển chỉ dẫn đến Công viên Barny trong 3 km.</p><p>&nbsp;</p><p>They are all <strong>blue</strong> with white writing and they will lead you directly to the ground’s entrance gate.</p><p>Tất cả các biển chỉ dẫn đều có <strong>màu xanh dương</strong> với chữ màu trắng và chúng sẽ dẫn bạn thẳng đến cổng vào công viên.</p><p>&nbsp;</p><p>Go through the main gate and drive down the road until you see two small<strong> coffee shops.</strong></p><p>Đi qua cổng chính và lái xe dọc theo con đường cho đến khi bạn nhìn thấy hai <strong>quán cà phê</strong> nhỏ.</p><p>&nbsp;</p><p><strong>Turn left</strong> between them and drive until you reach the hotel building.</p><p><strong>Rẽ trái</strong> vào lối đi giữa hai quán cà phê và tiếp tục lái xe cho đến khi bạn đến khách sạn.</p><p>&nbsp;</p><p><strong>The best way → After → Blue → Coffee shops → Turn left</strong></p><p>Cách tốt nhất → Sau khi rời cao tốc → Biển màu xanh → Hai quán cà phê → Rẽ trái.</p>",
       "correct_order": [
-        "It started early on Saturday morning with a ten- mile race for adults.",
-        "Sixty men and women ran in this, and Ms Kamur won with a very fast time",
-        "After receiving the prize, the children's activities and competitions began.",
-        "These activities included football, jumping, and swimming, and they had lots of fun.",
-        "They were all very hungry after all these, so they enjoyed tasty food and drinks with their parents"
+        "The best way to reach it is to take the third junction of the motorway.",
+        "After you leave the highway, follow the road signs to the Barny Public Park for three kilometers.",
+        "They are all blue with white writing and they will lead you directly to the ground’s entrance gate.",
+        "Go through the main gate and drive down the road until you see two small coffee shops.",
+        "Turn left between them and drive until you reach the hotel building."
       ]
     },
-    "title": "Weekend activities/ Sporty Day"
+    "title": "Finding the Belvedere Hotel"
   },
   {
-    "id": 41,
+    "id": 829,
     "number": 2,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "How I Make My Special Fruit Juice",
     "choices": [],
     "correct_answer": [
-      "The films in that period were different from the films of today.",
-      "This is because they were black and white, and there was no sound.",
-      "In addition to these technical limitations, film producers also had a very low budget",
-      "This lack of money mostly affected actors, and they didn't earn much",
-      "Things have changed over time, and some of them have earned millions of dollars after appearing in films"
+      "To make it, get two fresh apples and chop them into small pieces.",
+      "Take an orange and cut it into pieces similar in size to the apples, and put all the fruit in the electric mixer.",
+      "Switch it on for about a minute until the juice becomes thick and nice.",
+      "If you prefer it thinner, you can add water, and you can also add ice.",
+      "Pour the strained juice into a glass and serve it, add some ice if it's too sweet for you."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "The films in that period were different from the films of today.",
-        "This is because they were black and white, and there was no sound.",
-        "In addition to these technical limitations, film producers also had a very low budget",
-        "This lack of money mostly affected actors, and they didn't earn much",
-        "Things have changed over time, and some of them have earned millions of dollars after appearing in films"
+        "Switch it on for about a minute until the juice becomes thick and nice.",
+        "Pour the strained juice into a glass and serve it, add some ice if it's too sweet for you.",
+        "To make it, get two fresh apples and chop them into small pieces.",
+        "If you prefer it thinner, you can add water, and you can also add ice.",
+        "Take an orange and cut it into pieces similar in size to the apples, and put all the fruit in the electric mixer."
       ],
-      "explanation": "<p>Phim ảnh&nbsp;</p><p>The films in that <strong>period were different </strong>from the films of today.</p><p>1. Những bộ phim cũ rất khác so với phim ngày nay.</p><p>&nbsp;</p><p>This is because they <strong>were black and white</strong>, and there was no <strong>sound.</strong></p><p>&nbsp;2. Đó là vì các bộ phim thời đó chỉ có màu đen trắng, và đôi khi còn không có âm thanh.</p><p>&nbsp;</p><p>In addition to these <strong>technical limitations,</strong> film producers also had a very <strong>low budget</strong></p><p>&nbsp;</p><p>&nbsp;3. Không chỉ có những hạn chế về công nghệ, mà các bộ phim còn có kinh phí thấp.&nbsp;</p><p>&nbsp;</p><p>This lack of money mostly affected actors, and they <strong>didn't earn much</strong></p><p>&nbsp;</p><p>4. Do thiếu tiền, các diễn viên cũng có ít cơ hội kiếm tiền từ việc diễn xuất.&nbsp;</p><p>&nbsp;</p><p>Things have changed over time, and some of them have <strong>earned millions of dollars</strong> after appearing in films</p><p>&nbsp;</p><p>5. Ngày nay mọi thứ đã thay đổi, diễn viên và nhà làm phim có thể kiếm được hàng triệu đô la từ việc sản xuất phim.</p>",
+      "explanation": "<p><strong>How I Make My Special Fruit Juice</strong></p><p>&nbsp;</p><p><strong>Fresh apples → Orange → Switch it on → Water → A glass</strong></p><p>Táo tươi → Cam → Bật máy → Thêm nước → Rót vào ly.</p><p>&nbsp;</p><p>To make it, get two <strong>fresh apples</strong> and chop them into small pieces.</p><p>Để làm nước ép, hãy lấy hai <strong>quả táo tươi</strong> và cắt chúng thành những miếng nhỏ.</p><p>&nbsp;</p><p>Take an <strong>orange</strong> and cut it into pieces similar in size to the apples, and put all the fruit in the electric mixer.</p><p>Lấy một <strong>quả cam</strong> và cắt thành những miếng có kích thước tương tự miếng táo, sau đó cho tất cả trái cây vào máy xay sinh tố.</p><p>&nbsp;</p><p><strong>Switch it on</strong> for about a minute until the juice becomes thick and nice.</p><p><strong>Bật máy</strong> trong khoảng một phút cho đến khi nước ép trở nên sánh mịn.</p><p>&nbsp;</p><p>If you prefer it thinner, you can add <strong>water</strong>, and you can also add ice.</p><p>Nếu bạn thích nước ép loãng hơn, bạn có thể thêm <strong>nước</strong> và cũng có thể thêm đá.</p><p>&nbsp;</p><p>Pour the strained juice into <strong>a glass</strong> and serve it, add some ice if it's too sweet for you.</p><p>Rót nước ép đã được lọc vào <strong>một chiếc ly</strong> và thưởng thức, thêm một chút đá nếu bạn thấy quá ngọt.</p>",
       "correct_order": [
-        "The films in that period were different from the films of today.",
-        "This is because they were black and white, and there was no sound.",
-        "In addition to these technical limitations, film producers also had a very low budget",
-        "This lack of money mostly affected actors, and they didn't earn much",
-        "Things have changed over time, and some of them have earned millions of dollars after appearing in films"
+        "To make it, get two fresh apples and chop them into small pieces.",
+        "Take an orange and cut it into pieces similar in size to the apples, and put all the fruit in the electric mixer.",
+        "Switch it on for about a minute until the juice becomes thick and nice.",
+        "If you prefer it thinner, you can add water, and you can also add ice.",
+        "Pour the strained juice into a glass and serve it, add some ice if it's too sweet for you."
       ]
     },
-    "title": "Making Films"
+    "title": "How to Make Fresh Fruit Juice"
   },
   {
-    "id": 42,
+    "id": 836,
     "number": 3,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "Submitting a Job Application Online",
     "choices": [],
     "correct_answer": [
-      "In the past, transportation was only available to the rich.",
-      "The invention of cars and trains had changed everything and made travelling cheaper.",
-      "After these two means of transport, travelling becomes even easier with airplanes",
-      "Because flying with them is so fast, more people now go abroad for holiday and business.",
-      "It is more convenient to travel to other part of the world due to the improvement in transports"
+      "The following steps explain how to submit a job application online.",
+      "This will include the section for personal and educational details.",
+      "Besides filling in this information, you also need to write about previous work experience.",
+      "When giving this information, start from your latest company and provide names of your employers.",
+      "Remember to provide their phone numbers and then press enter.",
+      "When hitting this button, you will receive our confirmation email."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "In the past, transportation was only available to the rich.",
-        "The invention of cars and trains had changed everything and made travelling cheaper.",
-        "After these two means of transport, travelling becomes even easier with airplanes",
-        "Because flying with them is so fast, more people now go abroad for holiday and business.",
-        "It is more convenient to travel to other part of the world due to the improvement in transports"
+        "The following steps explain how to submit a job application online.",
+        "When hitting this button, you will receive our confirmation email.",
+        "Besides filling in this information, you also need to write about previous work experience.",
+        "This will include the section for personal and educational details.",
+        "When giving this information, start from your latest company and provide names of your employers.",
+        "Remember to provide their phone numbers and then press enter."
       ],
-      "explanation": "<p>Lịch sử của việc đi lại</p><p>&nbsp;</p><p>In the past, transportation was only available <strong>to the rich.</strong></p><p>1. Trong quá khứ, phương tiện giao thông chỉ dành cho người giàu.&nbsp;</p><p>&nbsp;</p><p><strong>The invention of cars and trains </strong>had changed everything and made travelling cheaper.</p><p>&nbsp;</p><p>2. Sự ra đời của ô tô và tàu hỏa đã thay đổi mọi thứ và khiến việc đi lại trở nên rẻ hơn.&nbsp;</p><p>&nbsp;</p><p>After these two means of transport, travelling becomes even easier <strong>with airplanes</strong></p><p>&nbsp;</p><p>3. Sau hai phương tiện này, việc đi lại còn trở nên dễ dàng hơn với máy bay.</p><p>&nbsp;</p><p>Because <strong>flying with them is so fast</strong>, more people now go abroad for holiday and business.</p><p>&nbsp;</p><p>&nbsp;4. Vì máy bay rất nhanh, nên ngày nay nhiều người đi nước ngoài để du lịch và công tác hơn.&nbsp;</p><p>&nbsp;</p><p>It is more convenient to travel to other part of the world due to the <strong>improvement in transports</strong></p><p>&nbsp;</p><p>5. Việc di chuyển đến các khu vực khác trên thế giới trở nên thuận tiện hơn nhờ sự phát triển của giao thông vận tải.</p>",
+      "explanation": "<p>0. The following steps explain how to submit a job application online.&nbsp;</p><p>&nbsp;</p><p>This will include the section for <strong>personal</strong> and educational details.</p><p><i>Phần này sẽ bao gồm mục điền thông tin <strong>cá nhân</strong> và trình độ học vấn.</i></p><p>&nbsp;</p><p>Besides filling in this information, you also need to write about previous work <strong>experience</strong>.</p><p><i>Ngoài việc điền những thông tin này, bạn cũng cần viết về <strong>kinh nghiệm</strong> làm việc trước đây.</i></p><p>&nbsp;</p><p>When giving this information, start from your latest <strong>company</strong> and provide names of your employers.</p><p><i>Khi cung cấp những thông tin này, hãy bắt đầu từ <strong>công ty</strong> mà bạn làm việc gần đây nhất và cung cấp tên của những nhà tuyển dụng.</i></p><p>&nbsp;</p><p>Remember to provide their <strong>phone</strong> numbers and then press enter.</p><p><i>Hãy nhớ cung cấp số <strong>điện thoại</strong> của họ, sau đó nhấn phím Enter.</i></p><p>&nbsp;</p><p>When hitting this button, you will receive our confirmation <strong>email</strong>.<br><i>Khi nhấn nút này, bạn sẽ nhận được <strong>email</strong> xác nhận từ chúng tôi.</i></p><p>&nbsp;</p><p>&nbsp;</p><p>&nbsp;</p>",
       "correct_order": [
-        "In the past, transportation was only available to the rich.",
-        "The invention of cars and trains had changed everything and made travelling cheaper.",
-        "After these two means of transport, travelling becomes even easier with airplanes",
-        "Because flying with them is so fast, more people now go abroad for holiday and business.",
-        "It is more convenient to travel to other part of the world due to the improvement in transports"
+        "The following steps explain how to submit a job application online.",
+        "This will include the section for personal and educational details.",
+        "Besides filling in this information, you also need to write about previous work experience.",
+        "When giving this information, start from your latest company and provide names of your employers.",
+        "Remember to provide their phone numbers and then press enter.",
+        "When hitting this button, you will receive our confirmation email."
       ]
     },
-    "title": "History of travel"
+    "title": "Submitting a Job Application Online"
   },
   {
-    "id": 43,
+    "id": 822,
     "number": 4,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "Instructions for Visiting the Library",
     "choices": [],
     "correct_answer": [
-      "0. Last week I went to a new opening cafe on Corner Street",
-      "It was full of people, and the staff were working hard on their first day.",
-      "Despite the crowd, they found me a nice table and brought me a menu.",
-      "When I first looked at the menu, I was disappointed since I hoped to see a variety of dishes.",
-      "I had to choose one of those, so I decided to choose the most expensive sandwich.",
-      "It was really good with cheese topping, and I would definitely go back to this place."
+      "First, you need to write your name and address on a library card.",
+      "You must show this to a member of staff each time you borrow a book.",
+      "If the book has a red sticker on it, you have one day to read it.",
+      "You have to return such books on time to avoid a fine.",
+      "You have to pay any such fines before you can borrow another book."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "0. Last week I went to a new opening cafe on Corner Street",
-        "It was full of people, and the staff were working hard on their first day.",
-        "Despite the crowd, they found me a nice table and brought me a menu.",
-        "When I first looked at the menu, I was disappointed since I hoped to see a variety of dishes.",
-        "I had to choose one of those, so I decided to choose the most expensive sandwich.",
-        "It was really good with cheese topping, and I would definitely go back to this place."
+        "You must show this to a member of staff each time you borrow a book.",
+        "First, you need to write your name and address on a library card.",
+        "You have to pay any such fines before you can borrow another book.",
+        "If the book has a red sticker on it, you have one day to read it.",
+        "You have to return such books on time to avoid a fine."
       ],
-      "explanation": "<p><strong>&nbsp;</strong>New Café in Town - <strong>Quán cafe mới&nbsp;</strong></p><p>0. Last week I went to a new opening cafe on Corner Street</p><p>&nbsp;</p><p>1. 1. It was <strong>full of people</strong>, and the staff were working hard on their first day.</p><ul><li>Ở đó <strong>rất nhiều người</strong>, nhân viên thì làm việc chăm chỉ trong ngày đầu tiên</li></ul><p><br>2. Despite the crowd, they<strong> found me a nice table</strong> and brought me a menu.</p><p>Mặc dù rất đông nhưng nhân viên vẫn <strong>xếp cho tôi một bàn đẹp </strong>và mang thực đơn tới</p><p><br>3. When<strong> I first looked at the menu</strong>, I was disappointed since I hoped to<br>see a variety of dishes.<br><strong>Khi tôi xem thực đơn</strong>, tôi thấy thất vọng vì tôi mong có nhiều<br>món đa dạng hơn</p><p><br>4. I had to choose one of those, so I decided to<strong> choose the most expensive sandwich.</strong></p><p>Tôi buộc phải chọn một món trong đó, vì vậy tôi đã <strong>gọi món sandwich đắt nhất</strong><br>&nbsp;</p><p>5. It was really good with cheese topping, and <strong>I would definitely go back to this place.</strong></p><p>Nó có vị khá ngon với lớp phủ phô mai, và <strong>tôi chắc chắn sẽ quay lại chỗ này.</strong><br>&nbsp;</p>",
+      "explanation": "<p><strong>Instructions for Visiting the Library</strong></p><p>&nbsp;</p><p><strong>First</strong>, you need to write your name and address on a library card.</p><p><strong>Đầu tiên</strong>, bạn cần viết tên và địa chỉ của mình lên thẻ thư viện.</p><p>&nbsp;</p><p>You must show this to a <strong>member of staff</strong> each time you borrow a book.</p><p>Bạn phải xuất trình thẻ này cho <strong>nhân viên thư viện</strong> mỗi khi mượn sách.</p><p>&nbsp;</p><p>If the book has a <strong>red sticker</strong> on it, you have one day to read it.</p><p>Nếu cuốn sách có <strong>nhãn dán màu đỏ</strong>, bạn có một ngày để đọc nó.</p><p>&nbsp;</p><p>You have to <strong>return</strong> such books on time to avoid a fine.</p><p>Bạn phải <strong>trả lại</strong> những cuốn sách như vậy đúng hạn để tránh bị phạt.</p><p>&nbsp;</p><p>You have to <strong>pay</strong> any such fines before you can borrow another book.</p><p>Bạn phải <strong>thanh toán</strong> các khoản tiền phạt đó trước khi có thể mượn một cuốn sách khác.</p><p>&nbsp;</p><p><strong>First → Member of staff → Red sticker → Return → Pay</strong></p><p>Đầu tiên → Nhân viên → Nhãn dán đỏ → Trả sách → Nộp phạt.</p>",
       "correct_order": [
-        "0. Last week I went to a new opening cafe on Corner Street",
-        "It was full of people, and the staff were working hard on their first day.",
-        "Despite the crowd, they found me a nice table and brought me a menu.",
-        "When I first looked at the menu, I was disappointed since I hoped to see a variety of dishes.",
-        "I had to choose one of those, so I decided to choose the most expensive sandwich.",
-        "It was really good with cheese topping, and I would definitely go back to this place."
+        "First, you need to write your name and address on a library card.",
+        "You must show this to a member of staff each time you borrow a book.",
+        "If the book has a red sticker on it, you have one day to read it.",
+        "You have to return such books on time to avoid a fine.",
+        "You have to pay any such fines before you can borrow another book."
       ]
     },
-    "title": "New Café in Town"
+    "title": "Instructions for Visiting the Library"
   },
   {
-    "id": 44,
+    "id": 825,
     "number": 5,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "Main Road Open",
     "choices": [],
     "correct_answer": [
-      "Before starting writing, you should do research on many details of that place.",
-      "These must include data on its people, language, and history",
-      "While giving information about three areas, you will also compare it  with your own country",
-      "This comparison will understand the similarities between the two countries.",
-      "There may not be many of those, but still you will see some common areas."
+      "This work has lasted 6 weeks so drivers have had difficulty in reaching the town center.",
+      "During that time, drivers had to use the minor roads to access the town center.",
+      "The roads caused two problems for the drivers.",
+      "A lower speed limit on those roads was one issue and it led to delays for drivers.",
+      "The other problem was that big lorries could not enter the town, so lorry drivers suffered the most."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "Before starting writing, you should do research on many details of that place.",
-        "These must include data on its people, language, and history",
-        "While giving information about three areas, you will also compare it  with your own country",
-        "This comparison will understand the similarities between the two countries.",
-        "There may not be many of those, but still you will see some common areas."
+        "The other problem was that big lorries could not enter the town, so lorry drivers suffered the most.",
+        "A lower speed limit on those roads was one issue and it led to delays for drivers.",
+        "During that time, drivers had to use the minor roads to access the town center.",
+        "This work has lasted 6 weeks so drivers have had difficulty in reaching the town center.",
+        "The roads caused two problems for the drivers."
       ],
-      "explanation": "<p><strong>Writing about a place/ Homework next week</strong> - Viết về một địa điểm</p><p>&nbsp;</p><p>1.<strong> Before starting writing</strong>, you should do research on many details of that place.</p><p><strong>Trước khi bắt đầu viết,</strong> bạn cần nghiên cứu và tìm hiểu thêm chi tiết về địa điểm đó.</p><p>&nbsp;</p><p>2.These must include data on its <strong>people, language, and history</strong><br>Bài viết phải bao gồm các thông tin như<strong> con người, ngôn ngữ và lịch sử</strong></p><p>&nbsp;</p><p>3. While giving information about three areas, <strong>you will also compare</strong> it &nbsp;with your own country<br>Khi cung cấp thông tin về 3 lĩnh vực này,<strong> bạn cũng sẽ so sánh</strong> chúng với đất nước của bạn</p><p>&nbsp;</p><p>4. This comparison will <strong>understand the similarities</strong> between the two countries.&nbsp;<br>Sự so sánh này có thể giúp bạn <strong>tìm ra những điểm tương</strong> đồng giữa hai quốc gia.</p><p>&nbsp;</p><p>5. There may not be many of those, but still you will see <strong>some common areas.</strong><br>Có thể không thấy nhiều điểm tương đồng nhưng chắc chắn bạn sẽ nhận thấy <strong>một số điểm chung</strong></p>",
+      "explanation": "<p><strong>Main Road Open</strong></p><p>This work has lasted <strong>6 weeks</strong> so drivers have had difficulty in reaching the town center.</p><p><i>Công việc này đã kéo dài <strong>6 tuần</strong>, vì vậy các tài xế gặp khó khăn trong việc đi đến trung tâm thị trấn.</i></p><p>&nbsp;</p><p>During that <strong>time</strong>, drivers had to use the minor roads to access the town center.</p><p><i>Trong <strong>thời gian</strong> đó, các tài xế phải sử dụng những con đường nhỏ để đi vào trung tâm thị trấn.</i></p><p>&nbsp;</p><p>The roads caused <strong>two</strong> problems for the drivers.</p><p><i>Những con đường này đã gây ra <strong>hai</strong> vấn đề cho các tài xế.</i></p><p>&nbsp;</p><p>A <strong>lower</strong> speed limit on those roads was one issue and it led to delays for drivers.</p><p><i>Giới hạn tốc độ <strong>thấp hơn</strong> trên những con đường đó là một vấn đề, khiến các tài xế bị chậm trễ.</i></p><p>&nbsp;</p><p>The other problem was that big <strong>lorries</strong> could not enter the town, so lorry drivers suffered the most.</p><p><i>Vấn đề còn lại là những chiếc <strong>xe tải</strong> lớn không thể đi vào thị trấn, vì vậy các tài xế xe tải là những người chịu ảnh hưởng nặng nề nhất.</i></p>",
       "correct_order": [
-        "Before starting writing, you should do research on many details of that place.",
-        "These must include data on its people, language, and history",
-        "While giving information about three areas, you will also compare it  with your own country",
-        "This comparison will understand the similarities between the two countries.",
-        "There may not be many of those, but still you will see some common areas."
+        "This work has lasted 6 weeks so drivers have had difficulty in reaching the town center.",
+        "During that time, drivers had to use the minor roads to access the town center.",
+        "The roads caused two problems for the drivers.",
+        "A lower speed limit on those roads was one issue and it led to delays for drivers.",
+        "The other problem was that big lorries could not enter the town, so lorry drivers suffered the most."
       ]
     },
-    "title": "Writing about a place/ Homework next week"
+    "title": "Main Road Open"
   },
   {
-    "id": 45,
+    "id": 837,
     "number": 6,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "Visiting the Home of the Three Sisters",
     "choices": [],
     "correct_answer": [
-      "Jade Nobelston is a famous stage singer and performer.",
-      "Before becoming famous at a young age, he studied art and music at high school",
-      "During this education, he started to perform on stage",
-      "During his performances on stage, he likes to wear bright clothes and paint his face.",
-      "This strange ways of dressing and his songs attracted people's attention",
-      "They started to follow him on social media and he is now very famous."
+      "The Three Sisters’ House is a small museum located in Ashford village.",
+      "Those authors were Charlotte, Emily and Anne Brontë, living in a small house with a garden, in the 1890s.",
+      "Some rooms have been kept the same as when the sisters lived there, allowing visitors to learn about how the family lived.",
+      "If you want to see these rooms, you should visit on Wednesday or Sunday because the house is only open on those days.",
+      "When you visit on either of these days, follow the path through the old kitchen to the the room where the tour ends.",
+      "There is a small shop beside the exit of that room where visitors can buy postcards and other souvenirs."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "Jade Nobelston is a famous stage singer and performer.",
-        "Before becoming famous at a young age, he studied art and music at high school",
-        "During this education, he started to perform on stage",
-        "During his performances on stage, he likes to wear bright clothes and paint his face.",
-        "This strange ways of dressing and his songs attracted people's attention",
-        "They started to follow him on social media and he is now very famous."
+        "Those authors were Charlotte, Emily and Anne Brontë, living in a small house with a garden, in the 1890s.",
+        "Some rooms have been kept the same as when the sisters lived there, allowing visitors to learn about how the family lived.",
+        "The Three Sisters’ House is a small museum located in Ashford village.",
+        "There is a small shop beside the exit of that room where visitors can buy postcards and other souvenirs.",
+        "If you want to see these rooms, you should visit on Wednesday or Sunday because the house is only open on those days.",
+        "When you visit on either of these days, follow the path through the old kitchen to the the room where the tour ends."
       ],
-      "explanation": "<p><strong>A famous singer Jade Nobelston</strong> - Ca sĩ nổi tiếng&nbsp;</p><p>0. Jade Nobelston is a famous stage singer and performer. (câu cho sẵn)</p><p>&nbsp;</p><p>1.<strong>Before becoming famous</strong> at a young age, he studied art and music at high school</p><p><strong>Trước khi trở nên nổi tiếng,</strong> anh ấy học nghệ thuật và âm nhạc ở trường phổ thông&nbsp;</p><p>&nbsp;</p><p>2.During this education, <strong>he started to perform on stage</strong></p><p>Trong quá trình học tập, <strong>anh ấy bắt đầu biểu diễn</strong> trên sân khấu&nbsp;</p><p>&nbsp;</p><p>3.During his performances on stage, <strong>he likes to wear colorful clothes</strong> and paint his face.</p><p>Khi biểu diễn trên sân khấu<strong>, anh ấy thích mặc những bộ đồ sặc sỡ </strong>và vẽ mặt&nbsp;</p><p>&nbsp;</p><p>4.This strange ways of dressing and his songs <strong>attracted people's attention</strong></p><p>Phong cách ăn mặc khác biệt và các bài hát của anh<strong> ấy thu hút sự chú ý</strong> của mọi người</p><p>&nbsp;</p><p>5. They started to follow him on social media and <strong>he is now very famous</strong></p><p>Họ bắt đầu theo dõi anh ấy trên mạng xh <strong>và anh ấy nổi tiếng</strong></p>",
+      "explanation": "<p>&nbsp;</p><p>Those authors were Charlotte, Emily and Anne Brontë, living in a small house with a garden, in the 1890s.</p><p>&nbsp;</p><p>Some rooms have been kept the same as when the sisters lived there, allowing visitors to learn about how the family lived.</p><p>&nbsp;</p><p>If you want to see these rooms, you should visit on Wednesday or Sunday because the house is only open on those days.</p><p>&nbsp;</p><p>When you visit on either of these days, follow the path through the old kitchen to the the room where the tour ends.</p><p>&nbsp;</p><p>There is a small shop beside the exit of that room where visitors can buy postcards and other souvenirs.</p><p>&nbsp;</p><p>&nbsp;</p>",
       "correct_order": [
-        "Jade Nobelston is a famous stage singer and performer.",
-        "Before becoming famous at a young age, he studied art and music at high school",
-        "During this education, he started to perform on stage",
-        "During his performances on stage, he likes to wear bright clothes and paint his face.",
-        "This strange ways of dressing and his songs attracted people's attention",
-        "They started to follow him on social media and he is now very famous."
+        "The Three Sisters’ House is a small museum located in Ashford village.",
+        "Those authors were Charlotte, Emily and Anne Brontë, living in a small house with a garden, in the 1890s.",
+        "Some rooms have been kept the same as when the sisters lived there, allowing visitors to learn about how the family lived.",
+        "If you want to see these rooms, you should visit on Wednesday or Sunday because the house is only open on those days.",
+        "When you visit on either of these days, follow the path through the old kitchen to the the room where the tour ends.",
+        "There is a small shop beside the exit of that room where visitors can buy postcards and other souvenirs."
       ]
     },
-    "title": "A famous singer Jade Nobelston"
+    "title": "Visiting the Home of the Three Sisters"
   },
   {
-    "id": 49,
+    "id": 847,
     "number": 7,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "The Traditional Tea-making Process",
     "choices": [],
     "correct_answer": [
-      "All students will attend the welcoming day on Monday, the 19th.",
-      "The day will begin at 10 a.m. in the morning with a short presentation.",
-      "At the end of this talk, you will meet the heads of departments and teachers.",
-      "These staff members will give you a guided tour in the buildings and our sport facilities in small groups",
-      "During this visit, you will need to stay with these students until lunch break.",
-      "This meal will be provided on the second floor of the engineering building"
+      "In many countries, tea is more than just a drink; it is part of everyday life.",
+      "People prepare tea using two teapots, with one placed above the other.",
+      "The bottom pot contains hot water, while the upper pot contains strong tea.",
+      "When a guest arrives, the host pours a little tea from the top pot into a glass.",
+      "The host then adds hot water so that the guest can choose between light or dark tea.",
+      "Finally, the guest adds some sugar into the tea and enjoys it slowly with friends."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "All students will attend the welcoming day on Monday, the 19th.",
-        "The day will begin at 10 a.m. in the morning with a short presentation.",
-        "At the end of this talk, you will meet the heads of departments and teachers.",
-        "These staff members will give you a guided tour in the buildings and our sport facilities in small groups",
-        "During this visit, you will need to stay with these students until lunch break.",
-        "This meal will be provided on the second floor of the engineering building"
+        "The host then adds hot water so that the guest can choose between light or dark tea.",
+        "The bottom pot contains hot water, while the upper pot contains strong tea.",
+        "People prepare tea using two teapots, with one placed above the other.",
+        "When a guest arrives, the host pours a little tea from the top pot into a glass.",
+        "In many countries, tea is more than just a drink; it is part of everyday life.",
+        "Finally, the guest adds some sugar into the tea and enjoys it slowly with friends."
       ],
-      "explanation": "<p><strong>University Welcome Day</strong> - Ngày chào đón tân sinh viên</p><p>&nbsp;</p><p>0. All students will attend the welcoming day on Monday, the 19th.&nbsp;</p><p>&nbsp;</p><p>1.The day will <strong>begin at 10 a.m </strong>in the morning with a short presentation.</p><p>Chương trình sẽ <strong>bắt đầu lúc 10 giờ</strong> sáng, với phần thuyết trình ngắn về trường đại học.&nbsp;</p><p>&nbsp;</p><p>2.<strong>At the end of this talk</strong>, you will meet the heads of departments and teachers.<br><strong>Cuối phần nói chuyện</strong>, các bạn sẽ gặp gỡ các trưởng khoa và giáo viên</p><p>&nbsp;</p><p>&nbsp;3<strong>.These staff members</strong> will give you a guided tour in the buildings and our sport facilities in small groups<br><strong>Các nhân viên </strong>sẽ dẫn bạn đi tham quan tòa nhà và cơ sở vật chất theo từng nhóm nhỏ&nbsp;</p><p>&nbsp;</p><p>4. During this visit, you will need to stay with these students <strong>until lunch break.</strong><br>Trong buổi tham quan, các bạn sẽ ở lại <strong>tới giờ ăn trưa&nbsp;</strong></p><p>&nbsp;</p><p>5, This meal will be provided <strong>on the second floor of the engineering building</strong></p><p>Bữa ăn sẽ được cung cấp <strong>trên tầng 2 của tòa nhà kĩ thuật</strong></p>",
+      "explanation": "<p>0.In many countries, tea is more than just a drink; it is part of everyday life.</p><p>&nbsp;</p><p>1.People prepare tea using two teapots, with one placed above the other.</p><p>&nbsp;</p><p>2.The bottom pot contains hot water, while the upper pot contains strong tea.</p><p>&nbsp;</p><p>3.When a guest arrives, the host pours a little tea from the top pot into a glass.</p><p>&nbsp;</p><p>4.The host then adds hot water so that the guest can choose between light or dark tea.</p><p>&nbsp;</p><p>5.Finally, the guest adds some sugar into the tea and enjoys it slowly with friends.</p>",
       "correct_order": [
-        "All students will attend the welcoming day on Monday, the 19th.",
-        "The day will begin at 10 a.m. in the morning with a short presentation.",
-        "At the end of this talk, you will meet the heads of departments and teachers.",
-        "These staff members will give you a guided tour in the buildings and our sport facilities in small groups",
-        "During this visit, you will need to stay with these students until lunch break.",
-        "This meal will be provided on the second floor of the engineering building"
+        "In many countries, tea is more than just a drink; it is part of everyday life.",
+        "People prepare tea using two teapots, with one placed above the other.",
+        "The bottom pot contains hot water, while the upper pot contains strong tea.",
+        "When a guest arrives, the host pours a little tea from the top pot into a glass.",
+        "The host then adds hot water so that the guest can choose between light or dark tea.",
+        "Finally, the guest adds some sugar into the tea and enjoys it slowly with friends."
       ]
     },
-    "title": "University Welcome Day"
+    "title": "The Traditional Tea-making Process"
   },
   {
-    "id": 607,
+    "id": 848,
     "number": 8,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Music festivals",
+    "stem": "Joining Football Team",
     "choices": [],
     "correct_answer": [
-      "Last Saturday, a live music show was held in town park",
-      "The local authority planned, sponsored, and paid for everything.",
-      "Because it was free, more than 5,000 people attended",
-      "Many of them arrived early and visited nearby shops while they were waiting for it to begin.",
-      "The staff there had a busy day, but they were able to close early and\r\n watch the famous singer perform.",
-      "He performed for two hours and everyone had great fun."
+      "If you are interested in joining, please contact a member of the club's staff.",
+      "They will give you an application and information on fees for the term.",
+      "To ensure your place on the team, you should send this document to the front desk on 1 September.",
+      "Please also make sure we receive the payment before this date.",
+      "We will then accept your application and send you a membership card."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "Last Saturday, a live music show was held in town park",
-        "The local authority planned, sponsored, and paid for everything.",
-        "Because it was free, more than 5,000 people attended",
-        "Many of them arrived early and visited nearby shops while they were waiting for it to begin.",
-        "The staff there had a busy day, but they were able to close early and\r\n watch the famous singer perform.",
-        "He performed for two hours and everyone had great fun."
+        "To ensure your place on the team, you should send this document to the front desk on 1 September.",
+        "Please also make sure we receive the payment before this date.",
+        "They will give you an application and information on fees for the term.",
+        "We will then accept your application and send you a membership card.",
+        "If you are interested in joining, please contact a member of the club's staff."
       ],
-      "explanation": "<p><strong>Music festivals</strong> - Lễ hội âm nhạc</p><p>&nbsp;</p><p>0. Last Saturday, a live music show was held in town park</p><p>&nbsp;</p><p>1.<strong>The local authority</strong> planned, sponsored, and paid for everything.</p><p><strong>Chính quyền địa phương </strong>đã lên kế hoạch, tài trợ và chi trả toàn bộ chi phí.</p><p>&nbsp;</p><p>2. Because <strong>it was free</strong>, more than 5,000 people attended</p><p>Vì buổi diễn <strong>miễn phí</strong>, nên hơn 5.000 người đã tham dự.</p><p>&nbsp;</p><p>3.Many of them <strong>arrived early</strong> and visited nearby shops while they were waiting for it to begin.&nbsp;</p><p>Mọi người <strong>đến sớm </strong>và ngồi trong các quán gần đó chờ đến</p><p>&nbsp;</p><p>4. <strong>The staff there had a busy day</strong>, but they were able to close early and<br>watch the famous singer perform.</p><p><strong>Nhân viên đã rất bận rộn,</strong> nhưng họ vẫn kịp đóng cửa sớm để xem ca sĩ biểu diễn.</p><p>&nbsp;</p><p>5.<strong>He performed for two hours</strong> and everyone had great fun.</p><p><strong>Ca sĩ đã biểu diễn trong 2 giờ</strong>, và mọi người đều rất vui vẻ.</p>",
+      "explanation": "<p>1.If you are interested in joining, please contact a member of the club's staff.</p><p>Nếu bạn quan tâm đến việc này, vui lòng trao đổi với <strong>nhân viên</strong> của chúng tôi.</p><p>&nbsp;</p><p>2.They will give you an application and information on <strong>fees</strong> for the term.</p><p>Họ sẽ cung cấp cho bạn đơn đăng ký và thông tin về <strong>lệ phí</strong> của kỳ này.</p><p>&nbsp;</p><p>3.To ensure your place on the team, you should send this document to the front desk on <strong>1 September</strong>.</p><p>Để đảm bảo bạn có một suất trong đội bóng, bạn nên nộp đơn này tại quầy lễ tân vào <strong>ngày 1 tháng 9</strong>.</p><p>&nbsp;</p><p>4. Please also make sure we receive the <strong>payment</strong> before this date.</p><p>Vui lòng đảm bảo rằng chúng tôi nhận được <strong>khoản thanh toán</strong> trước ngày này.</p><p>&nbsp;</p><p>5.Once we have processed your application, we will send you a <strong>membership</strong> card.</p><p>Sau khi xử lý đơn đăng ký của bạn, chúng tôi sẽ gửi cho bạn <strong>thẻ thành viên</strong>.</p><p>&nbsp;</p><p><strong>Staff → Fees → 1 September → Payment → Membership</strong></p><p>Nhân viên → Lệ phí → Ngày 1 tháng 9 → Thanh toán → Thẻ thành viên.</p>",
       "correct_order": [
-        "Last Saturday, a live music show was held in town park",
-        "The local authority planned, sponsored, and paid for everything.",
-        "Because it was free, more than 5,000 people attended",
-        "Many of them arrived early and visited nearby shops while they were waiting for it to begin.",
-        "The staff there had a busy day, but they were able to close early and\r\n watch the famous singer perform.",
-        "He performed for two hours and everyone had great fun."
+        "If you are interested in joining, please contact a member of the club's staff.",
+        "They will give you an application and information on fees for the term.",
+        "To ensure your place on the team, you should send this document to the front desk on 1 September.",
+        "Please also make sure we receive the payment before this date.",
+        "We will then accept your application and send you a membership card."
       ]
     },
-    "title": "Music festivals"
+    "title": "Joining Football Team"
   },
   {
-    "id": 39,
+    "id": 841,
     "number": 9,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "Rescheduling an Appointment with a Teacher",
     "choices": [],
     "correct_answer": [
-      "Her father was a skilled worker and her mother was a teacher",
-      "With the support from parents, Mae went to university to study Science",
-      "Her degree allows her to get a seat on the training course in the USA.",
-      "This is about space and it helps her to become a member of a research team.",
-      "As a part of this group, she traveled in space and did a lot of experiments there",
-      "Some of those were about growing plants and some animals in a spaceship."
+      "As your teacher needs to visit the hospital, so she wants you to arrange another time for your meeting by using the link below.",
+      "Use the link to open the school's booking page and select your teacher's name to check when she is available.",
+      "Choose a date and time that suits your schedule from the options displayed.",
+      "Next, send your teacher an email telling her the date and time you have selected.",
+      "In the same email, tell your teacher why you want to meet her and give a short description of your situation to help her prepare."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "Her father was a skilled worker and her mother was a teacher",
-        "With the support from parents, Mae went to university to study Science",
-        "Her degree allows her to get a seat on the training course in the USA.",
-        "This is about space and it helps her to become a member of a research team.",
-        "As a part of this group, she traveled in space and did a lot of experiments there",
-        "Some of those were about growing plants and some animals in a spaceship."
+        "Choose a date and time that suits your schedule from the options displayed.",
+        "Use the link to open the school's booking page and select your teacher's name to check when she is available.",
+        "Next, send your teacher an email telling her the date and time you have selected.",
+        "As your teacher needs to visit the hospital, so she wants you to arrange another time for your meeting by using the link below.",
+        "In the same email, tell your teacher why you want to meet her and give a short description of your situation to help her prepare."
       ],
-      "explanation": "<p><strong>The first American woman in space</strong> Người phụ nữ Mỹ đầu tiên bay vào vũ trụ&nbsp;</p><p>&nbsp;</p><p><strong>0.Her father was a skilled worker and her mother was a teacher</strong></p><p>&nbsp;</p><p>1.<strong>With the support from parents</strong>, Mae went to university to study Science</p><p><strong>Với sự ủng hộ từ cha mẹ,</strong> Mae đã vào đại học để học ngành Khoa học.&nbsp;</p><p>&nbsp;</p><p>2. Her degree allows her to get a seat on the <strong>training course </strong>in the USA.</p><p>Tấm bằng đại học giúp cô được nhận vào <strong>khóa huấn luyện</strong> tại Hoa Kỳ.</p><p>&nbsp;</p><p>&nbsp;3. This is about space and it helps her to become a member of <strong>a research team.</strong></p><p>Khóa học này liên quan đến không gian, và giúp cô trở thành thành viên của một <strong>nhóm nghiên cứu</strong>.</p><p>&nbsp;</p><p>&nbsp;4. As a part of this group, she traveled in space and <strong>did a lot of experiments</strong> there</p><p>Là một phần của nhóm này,<strong> </strong>cô đã du hành vào vũ trụ và <strong>thực hiện nhiều thí nghiệm tại đó.&nbsp;</strong></p><p>&nbsp;</p><p>5. Some of those were about <strong>growing plants and some animals</strong> in a spaceship.</p><p>Một số thí nghiệm trong số đó liên quan đến<strong> việc trồng cây và nuôi động vật</strong> trong tàu vũ trụ.</p>",
+      "explanation": "<p>1.As your teacher needs to visit the hospital, so she wants you to arrange another time for your meeting by using the link below.</p><p>&nbsp;</p><p>2.Use the link to open the school's booking page and select your teacher's name to check when she is available.&nbsp;</p><p>&nbsp;</p><p>3.Choose a date and time that suits your schedule from the options displayed.</p><p>&nbsp;</p><p>4.Next, send your teacher an email telling her the date and time you have selected.</p><p>&nbsp;</p><p>5. In the same email, tell your teacher why you want to meet her and give a short description of your situation to help her prepare.</p>",
       "correct_order": [
-        "Her father was a skilled worker and her mother was a teacher",
-        "With the support from parents, Mae went to university to study Science",
-        "Her degree allows her to get a seat on the training course in the USA.",
-        "This is about space and it helps her to become a member of a research team.",
-        "As a part of this group, she traveled in space and did a lot of experiments there",
-        "Some of those were about growing plants and some animals in a spaceship."
+        "As your teacher needs to visit the hospital, so she wants you to arrange another time for your meeting by using the link below.",
+        "Use the link to open the school's booking page and select your teacher's name to check when she is available.",
+        "Choose a date and time that suits your schedule from the options displayed.",
+        "Next, send your teacher an email telling her the date and time you have selected.",
+        "In the same email, tell your teacher why you want to meet her and give a short description of your situation to help her prepare."
       ]
     },
-    "title": "The first American woman in space"
+    "title": "Making an Appointment with a Teacher"
   },
   {
-    "id": 46,
+    "id": 845,
     "number": 10,
     "skill": "reading",
     "part": 2,
     "type": "sentence_ordering",
-    "stem": "Write a short text (20-30 words).",
+    "stem": "The Famous Stone Tower",
     "choices": [],
     "correct_answer": [
-      "0. This semester we have studied several chapters about local history in the class",
-      "For end of term project, you need to choose at least 2 of these",
-      "It needs to include relevant images and your own text about the topic",
-      "Then you need to use images and written work to create a presentation",
-      "Your presentation offer your key points and you have around 5 minutes to talk",
-      "After this time, other students are able to ask questions and you need to answer them"
+      "At that time, there were many stones all over the island.",
+      "The settlers used these stones to build the famous tower you see today on the top of a hill.",
+      "The view from this high ground meant they could see boats far out to sea.",
+      "This was a big advantage because nobody could make a surprise attack by ships.",
+      "As a result, the island was safe for hundreds of years."
     ],
     "has_audio": false,
     "audio_file": null,
     "description": "",
     "raw_metadata": {
       "sentences": [
-        "0. This semester we have studied several chapters about local history in the class",
-        "For end of term project, you need to choose at least 2 of these",
-        "It needs to include relevant images and your own text about the topic",
-        "Then you need to use images and written work to create a presentation",
-        "Your presentation offer your key points and you have around 5 minutes to talk",
-        "After this time, other students are able to ask questions and you need to answer them"
+        "At that time, there were many stones all over the island.",
+        "As a result, the island was safe for hundreds of years.",
+        "The settlers used these stones to build the famous tower you see today on the top of a hill.",
+        "The view from this high ground meant they could see boats far out to sea.",
+        "This was a big advantage because nobody could make a surprise attack by ships."
       ],
-      "explanation": "<p><strong>End of term project -</strong> Bài tập cuối kỳ&nbsp;</p><p>&nbsp;</p><p>0. This semester we have studied several chapters about local history in the class&nbsp;</p><p>&nbsp;</p><p>1.For end of term project, you need to <strong>choose at least 2 of these</strong></p><p>1. Bài tập cuối kỳ bạn cần <strong>chọn ít nhất hai trong số</strong> các phần này.</p><p>&nbsp;</p><p>2. It needs to include r<strong>elevant images</strong> and<strong> your own text </strong>about the topic</p><p>Bài làm cần có<strong> hình ảnh liên quan và phần viết</strong> của chính bạn về chủ đề đó.</p><p>&nbsp;</p><p>3.Then you need to use images and written work to <strong>create a presentation</strong></p><p>Sau đó, bạn sẽ sử dụng những hình ảnh và bài viết này để<strong> tạo một bài thuyết trình</strong> trước lớp.</p><p>&nbsp;</p><p>4. Your presentation offer your key points and you have around 5<strong> minutes to talk</strong><br>Bài thuyết trình cần nêu bật những điểm chính và <strong>kéo dài khoảng 5 phút.</strong></p><p>&nbsp;</p><p><strong>5. </strong>After this time, other students are able to <strong>ask questions</strong> and <strong>you need to answer them</strong><br>Sau phần trình bày, <strong>các bạn khác sẽ đặt câu hỏi</strong> và <strong>bạn cần trả lời</strong> chúng.<br>&nbsp;</p>",
+      "explanation": "<p>1.<strong>At that time</strong>, there were many stones all over the island.</p><p><strong>Vào thời điểm đó</strong>, có rất nhiều đá nằm rải rác khắp hòn đảo.</p><p>&nbsp;</p><p>2.The settlers used <strong>these stones</strong> to build the famous tower you see today on the top of a hill.</p><p>Những người định cư đã sử dụng <strong>những viên đá này</strong> để xây dựng tòa tháp nổi tiếng trên đỉnh đồi mà bạn nhìn thấy ngày nay.</p><p>&nbsp;</p><p>3.The view from <strong>this high ground</strong> meant they could see boats far out to sea.</p><p>Tầm nhìn từ <strong>vị trí cao này</strong> giúp họ có thể nhìn thấy những con thuyền ở ngoài khơi xa.</p><p>&nbsp;</p><p>4.<strong>This was a big advantage</strong> because nobody could make a surprise attack by ships.</p><p><strong>Đây là một lợi thế lớn</strong> vì không ai có thể bất ngờ tấn công bằng tàu thuyền.</p><p>&nbsp;</p><p>5.<strong>As a result</strong>, the island was safe for hundreds of years.</p><p><strong>Kết quả là</strong>, hòn đảo được an toàn trong hàng trăm năm.</p><p>&nbsp;</p><p><strong>At that time → These stones → This high ground → This was a big advantage → As a result</strong></p><p>Có nhiều đá → Xây tháp trên đồi → Quan sát tàu từ xa → Ngăn chặn tấn công bất ngờ → Hòn đảo được an toàn.</p>",
       "correct_order": [
-        "0. This semester we have studied several chapters about local history in the class",
-        "For end of term project, you need to choose at least 2 of these",
-        "It needs to include relevant images and your own text about the topic",
-        "Then you need to use images and written work to create a presentation",
-        "Your presentation offer your key points and you have around 5 minutes to talk",
-        "After this time, other students are able to ask questions and you need to answer them"
+        "At that time, there were many stones all over the island.",
+        "The settlers used these stones to build the famous tower you see today on the top of a hill.",
+        "The view from this high ground meant they could see boats far out to sea.",
+        "This was a big advantage because nobody could make a surprise attack by ships.",
+        "As a result, the island was safe for hundreds of years."
       ]
     },
-    "title": "End of term project"
+    "title": "The Famous Stone Tower"
+  },
+  {
+    "id": 851,
+    "number": 11,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "Charlie Chaplin",
+    "choices": [],
+    "correct_answer": [
+      "He first performed at one of the city's theaters at the age of 5.",
+      "Although he was very young, he was very popular on the stage.",
+      "His popularity grew, and he soon appeared in all the theaters of the country.",
+      "After becoming famous at home, he moved to America and joined a traveling theater group.",
+      "He traveled widely with this group, then decided to make America his home."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "Although he was very young, he was very popular on the stage.",
+        "He first performed at one of the city's theaters at the age of 5.",
+        "His popularity grew, and he soon appeared in all the theaters of the country.",
+        "After becoming famous at home, he moved to America and joined a traveling theater group.",
+        "He traveled widely with this group, then decided to make America his home."
+      ],
+      "explanation": "<p>1.<strong>He first performed at one of the city's theaters at the age of 5.</strong></p><p><i>Ông biểu diễn lần đầu tiên tại một trong những nhà hát của thành phố khi mới 5 tuổi.</i></p><p>&nbsp;</p><p>2.<strong>Although he was very young, he was very popular on the stage.</strong></p><p><i>Mặc dù còn rất nhỏ tuổi, ông đã rất được yêu thích trên sân khấu.</i></p><p>&nbsp;</p><p><i>3. </i><strong>His popularity grew, and he soon appeared in all the theaters of the country.</strong></p><p><i>Danh tiếng của ông ngày càng tăng và chẳng bao lâu sau, ông đã biểu diễn tại các nhà hát trên khắp đất nước.</i></p><p>&nbsp;</p><p>4.<strong>After becoming famous at home, he moved to America and joined a traveling theater group.</strong></p><p><i>Sau khi trở nên nổi tiếng ở quê nhà, ông chuyển đến Mỹ và tham gia một đoàn kịch lưu diễn.</i></p><ol><li><p>&nbsp;</p><p><i>5.</i><strong>He traveled widely with this group, then decided to make America his home.</strong></p><p><i>Ông đi lưu diễn nhiều nơi cùng đoàn kịch này, sau đó quyết định chọn Mỹ làm nơi định cư.</i></p></li></ol>",
+      "correct_order": [
+        "He first performed at one of the city's theaters at the age of 5.",
+        "Although he was very young, he was very popular on the stage.",
+        "His popularity grew, and he soon appeared in all the theaters of the country.",
+        "After becoming famous at home, he moved to America and joined a traveling theater group.",
+        "He traveled widely with this group, then decided to make America his home."
+      ]
+    },
+    "title": "Charlie Chaplin"
+  },
+  {
+    "id": 852,
+    "number": 12,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "Arma Kapoor shares his success",
+    "choices": [],
+    "correct_answer": [
+      "Arma Kapoor was a famous actor who enjoyed a successful career in the film industry.",
+      "Because of his success, he earns more money than most, but he doesn’t keep this money to himself.",
+      "He gives it away because he believes people should not hold onto more money than they need.",
+      "His wife Asmira feels the same way and completely supports him in this way of living.",
+      "Together they have started a charity for children and families in need.",
+      "It has helped to feed, protect and support hundreds of individuals over the years."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "Together they have started a charity for children and families in need.",
+        "He gives it away because he believes people should not hold onto more money than they need.",
+        "His wife Asmira feels the same way and completely supports him in this way of living.",
+        "It has helped to feed, protect and support hundreds of individuals over the years.",
+        "Because of his success, he earns more money than most, but he doesn’t keep this money to himself.",
+        "Arma Kapoor was a famous actor who enjoyed a successful career in the film industry."
+      ],
+      "explanation": "<p>0.Arma Kapoor was a famous actor who enjoyed a successful career in the film industry.</p><p>1.. Because of his <strong>success</strong>, he earns more money than most, but he doesn’t keep this money to himself.</p><p><i>Nhờ sự <strong>thành công</strong> của mình, anh kiếm được nhiều tiền hơn hầu hết mọi người, nhưng anh không giữ số tiền này cho riêng mình.</i></p><p>&nbsp;</p><p>2.He <strong>gives it away</strong> because he believes people should not hold onto more money than they need.</p><p><i>Anh <strong>đem số tiền đó cho đi</strong> vì anh tin rằng mọi người không nên giữ nhiều tiền hơn mức họ cần.</i></p><p>&nbsp;</p><p>3.His <strong>wife</strong> Asmira feels the same way and completely supports him in this way of living.</p><p><i><strong>Vợ</strong> anh, Asmira, cũng có cùng quan điểm và hoàn toàn ủng hộ anh với lối sống này.</i></p><p>&nbsp;</p><p>4.Together they have started a <strong>charity</strong> for children and families in need.</p><p><i>Họ đã cùng nhau thành lập một <strong>tổ chức từ thiện</strong> dành cho trẻ em và những gia đình có hoàn cảnh khó khăn.</i></p><p>&nbsp;</p><p>5.It has helped to feed, protect and support <strong>hundreds</strong> of individuals over the years.</p><p>Trong nhiều năm qua, tổ chức này đã giúp cung cấp thực phẩm, bảo vệ và hỗ trợ <strong>hàng trăm</strong> người.</p>",
+      "correct_order": [
+        "Arma Kapoor was a famous actor who enjoyed a successful career in the film industry.",
+        "Because of his success, he earns more money than most, but he doesn’t keep this money to himself.",
+        "He gives it away because he believes people should not hold onto more money than they need.",
+        "His wife Asmira feels the same way and completely supports him in this way of living.",
+        "Together they have started a charity for children and families in need.",
+        "It has helped to feed, protect and support hundreds of individuals over the years."
+      ]
+    },
+    "title": "Arma Kapoor shares his success"
+  },
+  {
+    "id": 853,
+    "number": 13,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "Cycling Tour on Hill Farm",
+    "choices": [],
+    "correct_answer": [
+      "This is a beautiful area, so the leader of the club set up a tour here.",
+      "She organized the route, then the first group set off at 9 o’clock.",
+      "15 minutes later, the second group cycled in the same direction.",
+      "They caught up and arrived at the farm to enjoy some sandwiches together.",
+      "These gave them enough energy to cycle back."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "15 minutes later, the second group cycled in the same direction.",
+        "These gave them enough energy to cycle back.",
+        "This is a beautiful area, so the leader of the club set up a tour here.",
+        "She organized the route, then the first group set off at 9 o’clock.",
+        "They caught up and arrived at the farm to enjoy some sandwiches together."
+      ],
+      "explanation": "<p><strong>Cycling Tour on Hill Farm</strong></p><p><strong>1.</strong>This is a <strong>beautiful area</strong>, so the leader of the club set up a tour here.</p><p>Đây là một <strong>khu vực tuyệt đẹp</strong>, vì vậy người đứng đầu câu lạc bộ đã tổ chức một chuyến tham quan tại đây.</p><p>&nbsp;</p><p>2. <strong>She organized the route</strong>, then the first group set off at 9 o’clock.</p><p><strong>Cô ấy đã lên kế hoạch cho tuyến đường</strong>, sau đó nhóm đầu tiên khởi hành lúc 9 giờ.</p><p>&nbsp;</p><p>3.<strong>15 minutes later</strong>, the second group cycled in the same direction.</p><p><strong>15 phút sau</strong>, nhóm thứ hai đạp xe theo cùng hướng.</p><p>&nbsp;</p><p>4.<strong>They caught up</strong> and arrived at the farm to enjoy some sandwiches together.</p><p><strong>Họ đã đuổi kịp nhóm đầu tiên</strong> và đến trang trại để cùng nhau thưởng thức bánh mì kẹp.</p><p>&nbsp;</p><p>5.<strong>These</strong> gave them enough energy to cycle back.</p><p><strong>Những chiếc bánh mì này</strong> cung cấp cho họ đủ năng lượng để đạp xe quay trở về.</p><p>&nbsp;</p><p><strong>Beautiful area → She organized → 15 minutes later → They caught up → These</strong></p><p>Địa điểm đẹp → Tổ chức chuyến đi → Hai nhóm khởi hành → Gặp nhau và ăn bánh mì → Có đủ năng lượng đạp xe trở về.</p>",
+      "correct_order": [
+        "This is a beautiful area, so the leader of the club set up a tour here.",
+        "She organized the route, then the first group set off at 9 o’clock.",
+        "15 minutes later, the second group cycled in the same direction.",
+        "They caught up and arrived at the farm to enjoy some sandwiches together.",
+        "These gave them enough energy to cycle back."
+      ]
+    },
+    "title": "Cycling Tour on Hill Farm"
+  },
+  {
+    "id": 860,
+    "number": 14,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "A Chocolate Factory",
+    "choices": [],
+    "correct_answer": [
+      "0. There is a small town in Switzerland that is well known to many people.",
+      "This place is famous because it is home to a large chocolate factory.",
+      "The owner of the factory chose this town because it was near a major highway.",
+      "Because of the benefits of this transport system, many people chose to live in the area.",
+      "This location was therefore a convenient place for people to live and work.",
+      "These favorable conditions made it an ideal place to build a factory."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "This place is famous because it is home to a large chocolate factory.",
+        "0. There is a small town in Switzerland that is well known to many people.",
+        "Because of the benefits of this transport system, many people chose to live in the area.",
+        "This location was therefore a convenient place for people to live and work.",
+        "These favorable conditions made it an ideal place to build a factory.",
+        "The owner of the factory chose this town because it was near a major highway."
+      ],
+      "explanation": "<p><strong>A Chocolate Factory</strong></p><p>0. There is a small town in Switzerland that is well known to many people.</p><p>&nbsp;</p><p>1.This place is famous because it is home to a large chocolate factory.</p><p>&nbsp;</p><p>2.The owner of the factory chose this town because it was near a major highway.</p><p>&nbsp;</p><p>3.Because of the benefits of this transport system, many people chose to live in the area.</p><p>&nbsp;</p><p>4. This location was therefore a convenient place for people to live and work.</p><p>&nbsp;</p><p>5. These favorable conditions made it an ideal place to build a factory.</p><p>&nbsp;</p><p>&nbsp;</p>",
+      "correct_order": [
+        "0. There is a small town in Switzerland that is well known to many people.",
+        "This place is famous because it is home to a large chocolate factory.",
+        "The owner of the factory chose this town because it was near a major highway.",
+        "Because of the benefits of this transport system, many people chose to live in the area.",
+        "This location was therefore a convenient place for people to live and work.",
+        "These favorable conditions made it an ideal place to build a factory."
+      ]
+    },
+    "title": "A Chocolate Factory"
+  },
+  {
+    "id": 861,
+    "number": 15,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "Our language school",
+    "choices": [],
+    "correct_answer": [
+      "Our teachers for the courses are all well-qualified.",
+      "As well as good instructors, we also have modern and comfortable classrooms.",
+      "They are spacious and have technology like fast computers and smart boards.",
+      "We use these modern tools to create interesting lessons for our students.",
+      "They enjoy their learning here and make good progress in their new language."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "Our teachers for the courses are all well-qualified.",
+        "They are spacious and have technology like fast computers and smart boards.",
+        "They enjoy their learning here and make good progress in their new language.",
+        "As well as good instructors, we also have modern and comfortable classrooms.",
+        "We use these modern tools to create interesting lessons for our students."
+      ],
+      "explanation": "<p>1.Our <strong>teachers</strong> for the courses are all well-qualified.</p><p>2.As well as good instructors, we also have modern and comfortable <strong>classrooms</strong>.</p><p>3.They are spacious and have technology like fast <strong>computers</strong> and smart boards.</p><p>4.We use these modern tools to create interesting lessons for our <strong>students</strong>.</p><p>5.They <strong>enjoy</strong> their learning here and make good progress in their new language.</p>",
+      "correct_order": [
+        "Our teachers for the courses are all well-qualified.",
+        "As well as good instructors, we also have modern and comfortable classrooms.",
+        "They are spacious and have technology like fast computers and smart boards.",
+        "We use these modern tools to create interesting lessons for our students.",
+        "They enjoy their learning here and make good progress in their new language."
+      ]
+    },
+    "title": "Our language school"
+  },
+  {
+    "id": 874,
+    "number": 16,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "New local library opens in town center",
+    "choices": [],
+    "correct_answer": [
+      "The event began at 10 o’clock in the morning and the mayor officially opened it.",
+      "She made a short speech and invited the community to come and discover its many excellent facilities.",
+      "Some of these are computers, quiet reading rooms, newspapers and a huge selection of books.",
+      "An experienced team of library staff chose this varied collection of books carefully.",
+      "They decided to include books by local writers as well as popular international text."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "The event began at 10 o’clock in the morning and the mayor officially opened it.",
+        "Some of these are computers, quiet reading rooms, newspapers and a huge selection of books.",
+        "An experienced team of library staff chose this varied collection of books carefully.",
+        "She made a short speech and invited the community to come and discover its many excellent facilities.",
+        "They decided to include books by local writers as well as popular international text."
+      ],
+      "explanation": "<p>1.The event began at <strong>10 o’clock</strong> in the morning and the<strong> mayor</strong> officially opened it.</p><p><i>Sự kiện bắt đầu lúc <strong>10 giờ sáng</strong> và thị trưởng đã chính thức khai trương thư viện.</i></p><p>&nbsp;</p><p>2<strong>.She</strong> made a short <strong>speech</strong> and invited the community to come and discover its many excellent facilities.</p><p><i>Bà đã có một <strong>bài phát biểu</strong> ngắn và mời người dân đến khám phá nhiều tiện ích tuyệt vời của thư viện.</i></p><p>&nbsp;</p><p><i>3. </i>Some of these are <strong>computers</strong>, quiet reading rooms, newspapers and a huge selection of books.</p><p><i>Một số tiện ích này bao gồm <strong>máy tính</strong>, phòng đọc sách yên tĩnh, báo chí và một kho sách phong phú.</i></p><p>&nbsp;</p><p><i>4.</i>An experienced team of library <strong>staff</strong> chose this varied collection of books carefully.</p><p><i>Đội ngũ <strong>nhân viên</strong> thư viện giàu kinh nghiệm đã lựa chọn cẩn thận bộ sưu tập sách đa dạng này.</i></p><p>&nbsp;</p><p><i>5.</i><strong>They</strong> decided to include books by <strong>local writers</strong> as well as popular international text.</p><p>Họ quyết định đưa vào những cuốn sách của <strong>các tác giả địa phương</strong> cũng như các tác phẩm quốc tế nổi tiếng.</p><p>&nbsp;</p><p>&nbsp;</p>",
+      "correct_order": [
+        "The event began at 10 o’clock in the morning and the mayor officially opened it.",
+        "She made a short speech and invited the community to come and discover its many excellent facilities.",
+        "Some of these are computers, quiet reading rooms, newspapers and a huge selection of books.",
+        "An experienced team of library staff chose this varied collection of books carefully.",
+        "They decided to include books by local writers as well as popular international text."
+      ]
+    },
+    "title": "New local library opens in town center"
+  },
+  {
+    "id": 871,
+    "number": 17,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "Applying for a Visitor's Permit",
+    "choices": [],
+    "correct_answer": [
+      "To get this, it is necessary to complete the process at your regional office.",
+      "You can find the location of one of these by checking on our website or by calling us.",
+      "Either way, you can obtain information about necessary documents to prepare.",
+      "These include legal papers and forms, and you need to bring these to your appointment.",
+      "During this appointment, we will also take your photo and ask you a few questions."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "These include legal papers and forms, and you need to bring these to your appointment.",
+        "You can find the location of one of these by checking on our website or by calling us.",
+        "Either way, you can obtain information about necessary documents to prepare.",
+        "To get this, it is necessary to complete the process at your regional office.",
+        "During this appointment, we will also take your photo and ask you a few questions."
+      ],
+      "explanation": "<p><strong>1.To get this, it is necessary to complete the process at your regional office.</strong></p><p><i>Để có được giấy phép này, bạn cần hoàn tất thủ tục tại văn phòng khu vực của mình.</i></p><p>&nbsp;</p><p><strong>2.You can find the location of one of these by checking on our website or by calling us.</strong></p><p><i>Bạn có thể tìm địa chỉ của một trong những văn phòng này bằng cách truy cập trang web hoặc gọi điện cho chúng tôi.</i></p><p>&nbsp;</p><p><strong>3.Either way, you can obtain information about necessary documents to prepare.</strong></p><p><i>Bằng một trong hai cách trên, bạn có thể tìm hiểu thông tin về những giấy tờ cần chuẩn bị.</i></p><p>&nbsp;</p><p><strong>4. These include legal papers and forms, and you need to bring these to your appointment.</strong></p><p><i>Những giấy tờ này bao gồm các giấy tờ pháp lý và biểu mẫu, và bạn cần mang chúng đến buổi hẹn.</i></p><p>&nbsp;</p><p><strong>5.During this appointment, we will also take your photo and ask you a few questions.</strong></p><p><i>Trong buổi hẹn này, chúng tôi cũng sẽ chụp ảnh bạn và hỏi bạn một vài câu hỏi.</i></p>",
+      "correct_order": [
+        "To get this, it is necessary to complete the process at your regional office.",
+        "You can find the location of one of these by checking on our website or by calling us.",
+        "Either way, you can obtain information about necessary documents to prepare.",
+        "These include legal papers and forms, and you need to bring these to your appointment.",
+        "During this appointment, we will also take your photo and ask you a few questions."
+      ]
+    },
+    "title": "Applying for a Visitor's Permit"
+  },
+  {
+    "id": 872,
+    "number": 18,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "The Early Life of Jay Mist",
+    "choices": [],
+    "correct_answer": [
+      "They left their home country when Jay was young and took him to the United States.",
+      "He went to high school in this new country and in his free time he did strength training.",
+      "He was very good at this, and he entered some bodybuilding competitions.",
+      "At one of these events, an acting agent saw him and gave him a starring role.",
+      "It was a major action film and then Jay became a very famous actor."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "They left their home country when Jay was young and took him to the United States.",
+        "It was a major action film and then Jay became a very famous actor.",
+        "He was very good at this, and he entered some bodybuilding competitions.",
+        "He went to high school in this new country and in his free time he did strength training.",
+        "At one of these events, an acting agent saw him and gave him a starring role."
+      ],
+      "explanation": "<p>1.<strong>They left their home country when Jay was young and took him to the United States.</strong></p><p><i>Họ rời quê hương khi Jay còn nhỏ và đưa anh đến Hoa Kỳ.</i></p><p>&nbsp;</p><p><strong>2. He went to high school in this new country and in his free time he did strength training.</strong></p><p><i>Anh học trung học tại đất nước mới này và tập luyện sức thể hình vào thời gian rảnh.</i></p><p>&nbsp;</p><p><strong>3. He was very good at this, and he entered some bodybuilding competitions.</strong></p><p><i>Anh rất giỏi việc này và đã tham gia một số cuộc thi thể hình.</i></p><p>&nbsp;</p><p><strong>4. At one of these events, an acting agent saw him and gave him a starring role.</strong></p><p><i>Tại một trong những sự kiện này, một người đại diện diễn viên đã phát hiện ra anh và giao cho anh một vai chính.</i></p><p>&nbsp;</p><p><strong>5. It was a major action film and then Jay became a very famous actor.</strong></p><p><i>Đó là một bộ phim hành động lớn, và sau đó Jay trở thành một diễn viên rất nổi tiếng.</i></p>",
+      "correct_order": [
+        "They left their home country when Jay was young and took him to the United States.",
+        "He went to high school in this new country and in his free time he did strength training.",
+        "He was very good at this, and he entered some bodybuilding competitions.",
+        "At one of these events, an acting agent saw him and gave him a starring role.",
+        "It was a major action film and then Jay became a very famous actor."
+      ]
+    },
+    "title": "The Early Life of Jay Mist"
+  },
+  {
+    "id": 867,
+    "number": 19,
+    "skill": "reading",
+    "part": 2,
+    "type": "sentence_ordering",
+    "stem": "Traffic Light Problems",
+    "choices": [],
+    "correct_answer": [
+      "They were out of order for several hours, and the traffic was moving very slowly.",
+      "This caused long delays on the roads.",
+      "As a result of the delays, many people were not able to get to work on time.",
+      "Fortunately, by the evening, the traffic lights worked again.",
+      "Therefore, there was no further delay, and people could get home after work."
+    ],
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "sentences": [
+        "Therefore, there was no further delay, and people could get home after work.",
+        "This caused long delays on the roads.",
+        "They were out of order for several hours, and the traffic was moving very slowly.",
+        "Fortunately, by the evening, the traffic lights worked again.",
+        "As a result of the delays, many people were not able to get to work on time."
+      ],
+      "explanation": "<p><strong>They were out of order for several hours, and the traffic was moving very slowly.</strong></p><p><i>Đèn giao thông bị hỏng trong vài giờ và các phương tiện di chuyển rất chậm.</i></p><p>&nbsp;</p><p><strong>This caused long delays on the roads.</strong></p><p><i>Điều này gây ra tình trạng ùn tắc kéo dài trên các tuyến đường.</i></p><p>&nbsp;</p><p><strong>As a result of the delays, many people were not able to get to work on time.</strong></p><p><i>Do tình trạng ùn tắc, nhiều người không thể đến nơi làm việc đúng giờ.</i></p><p>&nbsp;</p><p><strong>Fortunately, by the evening, the traffic lights worked again.</strong></p><p><i>May mắn thay, đến buổi tối, đèn giao thông đã hoạt động trở lại.</i></p><p>&nbsp;</p><p><strong>Therefore, there was no further delay, and people could get home after work.</strong></p><p><i>Vì vậy, không còn tình trạng ùn tắc nữa và mọi người có thể về nhà sau khi tan làm.</i></p>",
+      "correct_order": [
+        "They were out of order for several hours, and the traffic was moving very slowly.",
+        "This caused long delays on the roads.",
+        "As a result of the delays, many people were not able to get to work on time.",
+        "Fortunately, by the evening, the traffic lights worked again.",
+        "Therefore, there was no further delay, and people could get home after work."
+      ]
+    },
+    "title": "Traffic Light Problems"
   }
 ]

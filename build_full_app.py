@@ -231,7 +231,7 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
           <span class="block mt-4 text-base font-semibold text-gray-900">Listening</span>
           <span class="block text-xs text-gray-500">Kỹ năng nghe</span>
           <span class="block mt-3 pt-3 border-t border-gray-100 text-xs font-medium text-gray-400" id="dash-lis-status">
-            4 Part · 238 Câu
+            4 Part · 256 Câu
           </span>
         </a>
 
@@ -257,7 +257,7 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
           <span class="block mt-4 text-base font-semibold text-gray-900">Reading</span>
           <span class="block text-xs text-gray-500">Kỹ năng đọc hiểu</span>
           <span class="block mt-3 pt-3 border-t border-gray-100 text-xs font-medium text-gray-400" id="dash-rea-status">
-            4 Part · 74 Bài
+            4 Part · 48 Bộ Đề
           </span>
         </a>
 
@@ -2991,7 +2991,7 @@ HTML_TEMPLATE = r'''<!DOCTYPE html>
       const item = instructionsDatabase[idx];
       if (!item) return;
       document.getElementById('modal-instr-title').innerText = item.title;
-      document.getElementById('modal-instr-body').innerHTML = item.html || `<div class="whitespace-pre-wrap">${item.content || item.summary}</div>`;
+      document.getElementById('modal-instr-body').innerHTML = item.html || item.content_html || `<div class="whitespace-pre-wrap">${item.content || item.summary || ''}</div>`;
       document.getElementById('instruction-modal').classList.remove('hidden');
     }
 

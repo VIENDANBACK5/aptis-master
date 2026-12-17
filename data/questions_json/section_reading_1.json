@@ -1,36 +1,36 @@
 [
   {
-    "id": 31,
+    "id": 855,
     "number": 1,
     "skill": "reading",
     "part": 1,
     "type": "fill_in_blanks_mc",
-    "stem": "Choose the word that fits in the gap 01",
+    "stem": "Choose the word that fits in the gap",
     "choices": [
       [
-        "market",
-        "morning",
-        "sun"
+        "listen to",
+        "learn",
+        "hear"
       ],
       [
-        "friends",
-        "house",
-        "car"
+        "long",
+        "tall",
+        "high"
       ],
       [
-        "stay",
-        "burn",
-        "leave"
+        "tell",
+        "listen",
+        "discuss"
       ],
       [
+        "teacher",
+        "driver",
+        "customer"
+      ],
+      [
+        "busy",
         "big",
-        "good",
-        "beautiful"
-      ],
-      [
-        "sugar",
-        "beer",
-        "food"
+        "expensive"
       ]
     ],
     "correct_answer": null,
@@ -39,82 +39,82 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "In the [BLANK] , I cycle to work.",
-        "My [BLANK] cycle to work with me.",
-        "Therefore, I [BLANK] my car at my house.",
-        "I feel  [BLANK] after cycling to work.",
-        "Then, I drink water and eat healthy [BLANK]"
+        "I am taking a course to [BLANK] English.",
+        "The lessons are quite [BLANK]",
+        "We often [BLANK] different topics in class.",
+        "Our [BLANK] is very helpful",
+        "However, the course is quite [BLANK]"
       ],
       "choices": [
         [
-          "market",
-          "morning",
-          "sun"
+          "listen to",
+          "learn",
+          "hear"
         ],
         [
-          "friends",
-          "house",
-          "car"
+          "long",
+          "tall",
+          "high"
         ],
         [
-          "stay",
-          "burn",
-          "leave"
+          "tell",
+          "listen",
+          "discuss"
         ],
         [
+          "teacher",
+          "driver",
+          "customer"
+        ],
+        [
+          "busy",
           "big",
-          "good",
-          "beautiful"
-        ],
-        [
-          "sugar",
-          "beer",
-          "food"
+          "expensive"
         ]
       ],
       "correct_answers": [
         "1",
         "0",
         "2",
-        "1",
+        "0",
         "2"
       ],
-      "explanation": "<p>Dear Jane,</p><p>1. In the (sun/<strong>morning</strong>/ market), I cycle to work.</p><p>Vào<strong> buổi sáng</strong> , tớ đạp xe đi làm</p><p>&nbsp;</p><p>2. My (<strong>friends</strong>/house/car) cycle to work with me.</p><p><strong>Bạn tớ</strong> đạp xe đi làm cùng tớ</p><p>&nbsp;</p><p>3. Therefore, I (stay/burn/<strong>leave</strong> ) my car at my house.</p><p>Do vậy, tớ<i> </i><strong>để</strong> ô tô ở nhà</p><p>&nbsp;</p><p>4. I feel (big/<strong>good</strong>/beautiful) after cycling to work.</p><p>Tớ cảm thấy <strong>khỏe</strong> sau khi đạp xe đi làm</p><p>&nbsp;</p><p>5. Then, I drink water and eat healthy (sugar/ beer/<strong>food</strong>)&nbsp;</p><p>Sau đó, tớ uống nước và ăn <strong>thức ăn</strong><i> </i>tốt cho sức khỏe</p><p>&nbsp;</p>"
+      "explanation": "<p>I am taking a course to<strong> learn </strong>English.</p><p>The lessons are quite <strong>long</strong></p><p>We often<strong> discuss </strong>different topics in class.</p><p>Our <strong>teacher </strong>is very helpful</p><p>However, the course is quite <strong>expensive</strong></p>"
     },
-    "title": "Choose the word that fits in the gap 01"
+    "title": "An English course"
   },
   {
-    "id": 32,
+    "id": 856,
     "number": 2,
     "skill": "reading",
     "part": 1,
     "type": "fill_in_blanks_mc",
-    "stem": "Choose the word that fits in the gap 01",
+    "stem": "Choose the word that fits in the gap",
     "choices": [
       [
-        "school",
-        "station",
-        "river"
+        "city",
+        "museum",
+        "market"
       ],
       [
-        "towns",
-        "stops",
-        "places"
+        "hobby",
+        "sandwich",
+        "job"
       ],
       [
-        "tired",
-        "color",
-        "green"
+        "hot",
+        "kind",
+        "angry"
       ],
       [
-        "dinner",
-        "food",
-        "eat"
+        "want",
+        "drink",
+        "enjoy"
       ],
       [
-        "animals",
-        "bread",
-        "films"
+        "visit",
+        "watch",
+        "look"
       ]
     ],
     "correct_answer": null,
@@ -123,52 +123,52 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "When you are at the train [BLANK] go to the main gate.",
-        "The bus [BLANK] are near.",
-        "My house is on Parkon Street. It's [BLANK], , so you can not miss it.",
-        "After you come, we will have [BLANK].",
-        "In the evening, we can watch some [BLANK] together."
+        "I am living in a new [BLANK]",
+        "I have found a good [BLANK] here",
+        "The people at work are very [BLANK]",
+        "I really [BLANK] living here",
+        "I hope you can come and [BLANK] me soon"
       ],
       "choices": [
         [
-          "school",
-          "station",
-          "river"
+          "city",
+          "museum",
+          "market"
         ],
         [
-          "towns",
-          "stops",
-          "places"
+          "hobby",
+          "sandwich",
+          "job"
         ],
         [
-          "tired",
-          "color",
-          "green"
+          "hot",
+          "kind",
+          "angry"
         ],
         [
-          "dinner",
-          "food",
-          "eat"
+          "want",
+          "drink",
+          "enjoy"
         ],
         [
-          "animals",
-          "bread",
-          "films"
+          "visit",
+          "watch",
+          "look"
         ]
       ],
       "correct_answers": [
-        "1",
+        "0",
+        "2",
         "1",
         "2",
-        "0",
-        "2"
+        "0"
       ],
-      "explanation": "<p>Dear Tom,</p><p>1.When you are at the train (school/<strong>station</strong>/river), go to the main gate.</p><p>Khi bạn đến <strong>nhà ga</strong><i><strong> </strong></i>xe lửa, đi đến chỗ cổng chính</p><p>&nbsp;</p><p>2. The bus (<strong>stops</strong>/towns/places) are near&nbsp;</p><p><strong>Điểm dừng</strong> xe bus ở gần đó</p><p>&nbsp;</p><p>3. My house is on Parkon Street. It's (tired/color/<strong>green</strong>), so you can not miss it.</p><p>Nhà của mình ở trên phố Parkon. Nó có <strong>màu xanh</strong>, vì vậy bạn<br>dễ nhận ra nó</p><p>&nbsp;</p><p>4.After you come, we will have (<strong>dinner</strong>/food/eat)</p><p>Sau khi bạn đến, chúng ta sẽ ăn <strong>bữa tối</strong></p><p>&nbsp;</p><p>5.<strong> </strong>In the evening, we can watch some (animals/<strong>films</strong>/ bread) together.<br>Vào buổi tối chúng ta sẽ xem<strong> phim</strong> cùng nhau<br>&nbsp;</p><p>Talk to you soon!<br>Anna.<br><br>&nbsp;</p><p>&nbsp;</p><p><br>&nbsp;</p>"
+      "explanation": "<p>I am living in a new<strong> city</strong></p><p>I have found a good<strong> job </strong>here</p><p>The people at work are very <strong>kind</strong></p><p>I really enjoy <strong>living</strong> here</p><p>I hope you can come and <strong>visit</strong> me soon</p>"
     },
-    "title": "Choose the word that fits in the gap. (02)"
+    "title": "A new city"
   },
   {
-    "id": 33,
+    "id": 857,
     "number": 3,
     "skill": "reading",
     "part": 1,
@@ -176,29 +176,29 @@
     "stem": "Choose the word that fits in the gap 01",
     "choices": [
       [
-        "running",
-        "staying",
-        "seeing"
+        "holiday",
+        "sea",
+        "job"
       ],
       [
-        "garden",
-        "room",
-        "kitchen"
+        "students",
+        "doctors",
+        "customers"
       ],
       [
-        "forest",
-        "park",
-        "children"
+        "bring",
+        "come",
+        "take"
       ],
       [
-        "river",
-        "visit",
-        "house"
+        "enjoy",
+        "hope",
+        "spend"
       ],
       [
-        "old",
-        "slow",
-        "fast"
+        "arrive",
+        "pick",
+        "prepare"
       ]
     ],
     "correct_answer": null,
@@ -207,81 +207,249 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "We are [BLANK] in a small house in the village.",
-        "There are a lot of trees in the [BLANK] .",
-        "We go fishing with our [BLANK].",
-        "Today, we are going to [BLANK] the town by bus.",
-        "There are some [BLANK]  buildings there"
+        "I have started my new [BLANK] at a local school",
+        "There are twenty [BLANK] in my class",
+        "They [BLANK] to school every morning.",
+        "I really [BLANK] teaching them",
+        "Every evening I [BLANK] my lessons for the next day."
       ],
       "choices": [
         [
-          "running",
-          "staying",
-          "seeing"
+          "holiday",
+          "sea",
+          "job"
         ],
         [
-          "garden",
-          "room",
-          "kitchen"
+          "students",
+          "doctors",
+          "customers"
         ],
         [
-          "forest",
-          "park",
-          "children"
+          "bring",
+          "come",
+          "take"
         ],
         [
-          "river",
-          "visit",
-          "house"
+          "enjoy",
+          "hope",
+          "spend"
         ],
         [
-          "old",
-          "slow",
-          "fast"
+          "arrive",
+          "pick",
+          "prepare"
         ]
       ],
       "correct_answers": [
+        "2",
+        "0",
         "1",
         "0",
-        "2",
-        "1",
-        "0"
+        "2"
       ],
-      "explanation": "<p>Hi Alex,</p><p>Our family is going on a vacation.</p><p>1.We are [<strong>staying</strong>] in a small house in the village.</p><p>Chúng tôi <strong>ở</strong> trong một ngôi nhà nhỏ trong làng.</p><p>&nbsp;</p><p>2.There are a lot of trees in the (<strong>garden</strong>).</p><p>Có rất nhiều cây ở trong <strong>vườn</strong></p><p>&nbsp;</p><p>3.We go fishing with our (<strong>children</strong>)</p><p>Chúng tôi đi câu cá cùng <strong>các con</strong></p><p>&nbsp;</p><p>4.Today, we are going to (<strong>visit</strong>) the town by bus</p><p>Hôm nay, chúng mình sẽ <strong>đi thăm</strong> thị trấn bằng xe bus</p><p>&nbsp;</p><p>5. There are some (<strong>old</strong>) buidings there</p><p>Có một số tòa nhà <strong>cổ </strong>ở đó</p><p>Love,</p><p>Anna</p><p>&nbsp;</p>"
+      "explanation": "<p>Dear Mary,</p><p>I have started my new<strong> job</strong> at a local school.</p><p>There are twenty <strong>students</strong> in my class.</p><p>They <strong>come</strong> to school every morning.</p><p>I really <strong>enjoy</strong> teaching them.</p><p>Every evening, I<strong> prepare </strong>my lessons for the next day.</p><p>Best wishes,<br>Susan</p>"
     },
-    "title": "Choose the word that fits in the gap 03"
+    "title": "A teaching job"
   },
   {
-    "id": 34,
+    "id": 858,
     "number": 4,
+    "skill": "reading",
+    "part": 1,
+    "type": "fill_in_blanks_mc",
+    "stem": "Choose the word that fits in the gap",
+    "choices": [
+      [
+        "love",
+        "hope",
+        "wish"
+      ],
+      [
+        "garden",
+        "flat",
+        "kitchen"
+      ],
+      [
+        "spoke",
+        "talked",
+        "saw"
+      ],
+      [
+        "cheap",
+        "rich",
+        "poor"
+      ],
+      [
+        "station",
+        "village",
+        "library"
+      ]
+    ],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "I really [BLANK] my new house",
+        "It is a small  [BLANK] with two bedrooms.",
+        "I first [BLANK] it last month.",
+        "The rent is quite [BLANK] so I can save some money.",
+        "It is in a quiet [BLANK]  in the countryside."
+      ],
+      "choices": [
+        [
+          "love",
+          "hope",
+          "wish"
+        ],
+        [
+          "garden",
+          "flat",
+          "kitchen"
+        ],
+        [
+          "spoke",
+          "talked",
+          "saw"
+        ],
+        [
+          "cheap",
+          "rich",
+          "poor"
+        ],
+        [
+          "station",
+          "village",
+          "library"
+        ]
+      ],
+      "correct_answers": [
+        "0",
+        "1",
+        "2",
+        "0",
+        "1"
+      ],
+      "explanation": "<p>I really<strong> love</strong> my new home.</p><p>It is a small <strong>flat </strong>with two bedrooms.</p><p>I first <strong>saw</strong> it last month.</p><p>The rent is quite<strong> cheap </strong>so I can save some money.</p><p>It is in a quiet<strong> village</strong> in the countryside.</p>"
+    },
+    "title": "A new flat"
+  },
+  {
+    "id": 838,
+    "number": 5,
     "skill": "reading",
     "part": 1,
     "type": "fill_in_blanks_mc",
     "stem": "Choose the word that fits in the gap 01",
     "choices": [
       [
-        "love",
-        "run",
-        "should"
+        "soft",
+        "warm",
+        "heavy"
       ],
       [
-        "tall",
-        "small",
-        "short"
+        "staying",
+        "standing",
+        "sitting"
       ],
       [
-        "car",
-        "window",
-        "shop"
+        "tired",
+        "quiet",
+        "friendly"
       ],
       [
-        "people",
-        "animals",
-        "trees"
+        "walking",
+        "reading",
+        "sleeping"
       ],
       [
-        "show",
-        "play",
+        "useful",
+        "beautiful",
+        "careful"
+      ]
+    ],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "The weather here is lovely and  [BLANK]",
+        "We are [BLANK] in a small hotel near the sea.",
+        "The local people are very[BLANK]",
+        "We go [BLANK] along the beach every morning.",
+        "The views here are really [BLANK] ."
+      ],
+      "choices": [
+        [
+          "soft",
+          "warm",
+          "heavy"
+        ],
+        [
+          "staying",
+          "standing",
+          "sitting"
+        ],
+        [
+          "tired",
+          "quiet",
+          "friendly"
+        ],
+        [
+          "walking",
+          "reading",
+          "sleeping"
+        ],
+        [
+          "useful",
+          "beautiful",
+          "careful"
+        ]
+      ],
+      "correct_answers": [
+        "1",
+        "0",
+        "2",
+        "0",
+        "1"
+      ],
+      "explanation": "<p>The weather here is lovely and <strong>warm.</strong></p><p>We are<strong> staying </strong>in a small hotel near the sea.</p><p>The local people are very <strong>friendly.</strong></p><p>We go <strong>walking</strong> along the beach every morning.</p><p>The views here are really <strong>beautiful.</strong></p><p>&nbsp;</p>"
+    },
+    "title": "Holiday"
+  },
+  {
+    "id": 859,
+    "number": 6,
+    "skill": "reading",
+    "part": 1,
+    "type": "fill_in_blanks_mc",
+    "stem": "Choose the word that fits in the gap",
+    "choices": [
+      [
+        "yesterday",
+        "ago",
+        "days"
+      ],
+      [
+        "kind",
+        "blue",
+        "things"
+      ],
+      [
+        "stay",
+        "study",
+        "live"
+      ],
+      [
+        "easy",
+        "hard",
+        "friend"
+      ],
+      [
+        "send",
+        "cook",
         "visit"
       ]
     ],
@@ -291,48 +459,216 @@
     "description": "",
     "raw_metadata": {
       "paragraphs": [
-        "I [BLANK] the area where I live now.",
-        "My house has a kitchen but it is very [BLANK]",
-        "I work at a [BLANK] and I sell clothes.",
-        "Everyday I talk to many [BLANK]",
-        "I am on my holiday and I'm excited that I can [BLANK] you soon."
+        "I have been in London for five [BLANK]",
+        "The people here are very [BLANK] and friendly.",
+        "I usually go to the library to [BLANK] English.",
+        "Yesterday, I met a new [BLANK] at school.",
+        "We are planning to [BLANK] a museum this weekend."
       ],
       "choices": [
         [
-          "love",
-          "run",
-          "should"
+          "yesterday",
+          "ago",
+          "days"
         ],
         [
-          "tall",
-          "small",
-          "short"
+          "kind",
+          "blue",
+          "things"
         ],
         [
-          "car",
-          "window",
-          "shop"
+          "stay",
+          "study",
+          "live"
         ],
         [
-          "people",
-          "animals",
-          "trees"
+          "easy",
+          "hard",
+          "friend"
         ],
         [
-          "show",
-          "play",
+          "send",
+          "cook",
           "visit"
         ]
       ],
       "correct_answers": [
+        "2",
         "0",
         "1",
         "2",
+        "2"
+      ],
+      "explanation": "<p>I have been in London for five <strong>days</strong></p><p>The people here are very <strong>kind</strong> and friendly.</p><p>I usually go to the library to <strong>study</strong> English.</p><p>Yesterday, I met a new <strong>friend </strong>at school.</p><p>We are planning to <strong>visit</strong> a museum this weekend.</p><p>&nbsp;</p><p>&nbsp;</p>"
+    },
+    "title": "days"
+  },
+  {
+    "id": 866,
+    "number": 7,
+    "skill": "reading",
+    "part": 1,
+    "type": "fill_in_blanks_mc",
+    "stem": "subject",
+    "choices": [
+      [
+        "place",
+        "sport",
+        "subject"
+      ],
+      [
+        "expensive",
+        "busy",
+        "friendly"
+      ],
+      [
+        "lessons",
+        "Students",
+        "players"
+      ],
+      [
+        "difficult",
+        "comfortable",
+        "cheap"
+      ],
+      [
+        "visit",
+        "meet",
+        "help"
+      ]
+    ],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "My favorite [BLANK] is photography",
+        "However, the equipment we need for this course is quite [BLANK]",
+        "There are twenty [BLANK] in my class",
+        "Some of the lessons are quite [BLANK] to understand",
+        "Fortunately, our teacher is always willing to [BLANK] us when we have problems."
+      ],
+      "choices": [
+        [
+          "place",
+          "sport",
+          "subject"
+        ],
+        [
+          "expensive",
+          "busy",
+          "friendly"
+        ],
+        [
+          "lessons",
+          "Students",
+          "players"
+        ],
+        [
+          "difficult",
+          "comfortable",
+          "cheap"
+        ],
+        [
+          "visit",
+          "meet",
+          "help"
+        ]
+      ],
+      "correct_answers": [
+        "2",
+        "0",
+        "1",
         "0",
         "2"
       ],
-      "explanation": "<p>Hi James,&nbsp;</p><p>1.I (<strong>love</strong>/run/should) the area where I live now.&nbsp;</p><p>Tớ rất <strong>yêu</strong> nơi tớ sống</p><p>&nbsp;</p><p>2.My house has a kitchen but it is very (<strong>small</strong>/tall/short)</p><p>Nhà tớ có một căn bếp nhưng nó rất <strong>nhỏ</strong></p><p>&nbsp;</p><p>3. I work at a (car/<strong>shop</strong>/window) and I sell clothes.</p><p>Tớ làm việc ở một <strong>cửa hàng</strong>. Tớ bán quần áo.</p><p>&nbsp;</p><p>4. Everyday I talk to many (animals/trees/<strong>people</strong>)</p><p>Hàng ngày, tớ nói chuyện với nhiều <strong>người</strong></p><p>&nbsp;</p><p>5. I am on my holiday and I'm excited that I can (show/<strong>visit</strong>/play) you soon.</p><p>Tớ đang trong kì nghỉ và tớ rất háo hức được sớm <strong>đến thăm</strong> bạn</p><p>Write soon,</p><p>Lisa</p>"
+      "explanation": "<p>My favorite <strong>subject</strong> is photography</p><p>However, the equipment we need for this course is quite <strong>expensive</strong></p><p>There are twenty <strong>students</strong> in my class</p><p>Some of the lessons are quite <strong>difficult </strong>to understand</p><p>Fortunately, our teacher is always willing to <strong>help </strong>us when we have problems.</p>"
     },
-    "title": "Choose the word that fits in the gap. (04)"
+    "title": "subject"
+  },
+  {
+    "id": 873,
+    "number": 8,
+    "skill": "reading",
+    "part": 1,
+    "type": "fill_in_blanks_mc",
+    "stem": "Morning",
+    "choices": [
+      [
+        "night",
+        "week",
+        "morning"
+      ],
+      [
+        "walk",
+        "work",
+        "sleep"
+      ],
+      [
+        "lessons",
+        "teachers",
+        "books"
+      ],
+      [
+        "make",
+        "do",
+        "play"
+      ],
+      [
+        "fun",
+        "jobs",
+        "news"
+      ]
+    ],
+    "correct_answer": null,
+    "has_audio": false,
+    "audio_file": null,
+    "description": "",
+    "raw_metadata": {
+      "paragraphs": [
+        "We left school in the [BLANK]",
+        "We went for a [BLANK]",
+        "Our [BLANK] told us about the plants.",
+        "We had time to [BLANK] games",
+        "We had a lot of [BLANK]."
+      ],
+      "choices": [
+        [
+          "night",
+          "week",
+          "morning"
+        ],
+        [
+          "walk",
+          "work",
+          "sleep"
+        ],
+        [
+          "lessons",
+          "teachers",
+          "books"
+        ],
+        [
+          "make",
+          "do",
+          "play"
+        ],
+        [
+          "fun",
+          "jobs",
+          "news"
+        ]
+      ],
+      "correct_answers": [
+        "2",
+        "0",
+        "1",
+        "2",
+        "0"
+      ],
+      "explanation": "<p>Hi Anna,</p><p>We left school in the (1) <strong>morning.</strong></p><p>We went for a (2)<strong> walk</strong> in<strong> </strong>the park.</p><p>Our (3) <strong>teachers </strong>told us about the plants.</p><p>We had time to (4) <strong>play</strong> games.</p><p>We had a lot of (5)<strong> fun</strong>.</p><p>See you soon,<br>Lucy</p>"
+    },
+    "title": "Morning"
   }
 ]

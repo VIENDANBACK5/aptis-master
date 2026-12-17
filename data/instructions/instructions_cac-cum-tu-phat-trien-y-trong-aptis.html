@@ -1,0 +1,149 @@
+<!DOCTYPE html><html lang="vi"><head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CÁC CỤM TỪ PHÁT TRIỂN Ý TRONG APTIS - Hướng dẫn</title>
+    <meta name="csrf-token" content="3KR4vmXu5rUCRmwMrNhVPWGCPs7wAkupbN6MoJ2O">
+        <link rel="preload" as="style" href="https://milaedu.com/build/assets/app-BJzhjW0K.css"><link rel="modulepreload" as="script" href="https://milaedu.com/build/assets/app-DDRM6NOy.js"><link rel="stylesheet" href="https://milaedu.com/build/assets/app-BJzhjW0K.css"><script type="module" src="https://milaedu.com/build/assets/app-DDRM6NOy.js"></script>    <style>
+        /* Restore Tailwind's reset styles for CKEditor content */
+        .ck-content strong { font-weight: bold; }
+        .ck-content em { font-style: italic; }
+        .ck-content u { text-decoration: underline; }
+        .ck-content s { text-decoration: line-through; }
+        .ck-content ul { list-style-type: disc; padding-left: 1.5rem; margin-top: 0.5rem; margin-bottom: 0.5rem; }
+        .ck-content ol { list-style-type: decimal; padding-left: 1.5rem; margin-top: 0.5rem; margin-bottom: 0.5rem; }
+        .ck-content h1 { font-size: 2em; font-weight: bold; margin-top: 0.67em; margin-bottom: 0.67em; }
+        .ck-content h2 { font-size: 1.5em; font-weight: bold; margin-top: 0.83em; margin-bottom: 0.83em; }
+        .ck-content h3 { font-size: 1.17em; font-weight: bold; margin-top: 1em; margin-bottom: 1em; }
+        .ck-content p { margin-bottom: 0.5em; }
+    </style>
+</head>
+<body class="bg-slate-50 text-gray-900 antialiased">
+        
+    <nav x-data="{ mobile: false }" class="relative z-40 bg-white border-b border-gray-200">
+        <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center h-16 gap-4">
+                <a href="https://milaedu.com/dashboard" class="flex items-center gap-2 shrink-0">
+    <span class="w-8 h-8 rounded-lg bg-blue-600 text-white font-bold flex items-center justify-center shrink-0">M</span>
+    <span class="text-lg font-bold text-gray-900 whitespace-nowrap">Mila<span class="text-blue-600">edu</span></span>
+    </a>
+
+                
+                <div class="hidden md:flex items-center gap-1 ml-4">
+                                            <a href="https://milaedu.com/dashboard" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors
+                                  text-gray-600 hover:text-gray-900 hover:bg-gray-50">
+                            Luyện tập
+                                                    </a>
+                                            <a href="https://milaedu.com/tu-vung" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors
+                                  text-gray-600 hover:text-gray-900 hover:bg-gray-50">
+                            Từ vựng
+                                                    </a>
+                                            <a href="https://milaedu.com/instructions" class="relative inline-flex items-center gap-1.5 px-3 py-2 rounded-lg text-sm font-medium transition-colors
+                                  bg-blue-50 text-blue-700">
+                            Hướng dẫn
+                                                    </a>
+                                    </div>
+
+                <div class="ml-auto flex items-center gap-2">
+                    
+                    
+                    <div x-data="{ open: false }" class="relative" @click.outside="open = false" @keydown.escape.window="open = false">
+                        <button type="button" @click="open = !open" aria-label="Thông báo" class="relative w-10 h-10 rounded-full flex items-center justify-center text-gray-500 hover:text-gray-800 hover:bg-gray-100 transition-colors">
+                            <svg class="w-5 h-5" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"></path></svg>
+                                                    </button>
+                        <div x-show="open" x-transition.origin.top.right="" class="absolute right-0 mt-2 w-80 max-w-[calc(100vw-2rem)] bg-white rounded-xl border border-gray-200 shadow-lg overflow-hidden" style="display: none;">
+                            <div class="px-4 py-3 border-b border-gray-100 text-sm font-semibold text-gray-900">Thông báo</div>
+                                                            <div class="px-4 py-6 text-center text-sm text-gray-500">Bạn đã xem hết thông báo.</div>
+                                                    </div>
+                    </div>
+
+                    
+                    <div x-data="{ open: false }" class="relative" @click.outside="open = false" @keydown.escape.window="open = false">
+    <button type="button" @click="open = !open" :aria-expanded="open" class="flex items-center gap-2 pl-1 pr-2 sm:pr-3 py-1 rounded-full border border-gray-200 hover:bg-gray-50 transition-colors" aria-expanded="false">
+        <span class="w-8 h-8 text-xs rounded-full bg-blue-50 text-blue-700 font-bold flex items-center justify-center shrink-0">M</span>
+        <span class="hidden sm:inline max-w-[10rem] truncate text-sm font-medium text-gray-700">Minh</span>
+        <svg class="w-5 h-5 w-4 h-4 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
+    </button>
+    <div x-show="open" x-transition.origin.top.right="" class="absolute right-0 mt-2 w-60 bg-white rounded-xl border border-gray-200 shadow-lg overflow-hidden py-1 z-50" style="display: none;">
+        <div class="px-4 py-3 border-b border-gray-100">
+            <div class="text-sm font-semibold text-gray-900 truncate">Minh</div>
+            <div class="text-xs text-gray-500 truncate">minhtuantran210305@gmail.com</div>
+        </div>
+        <div class="py-1 [&amp;_a]:block [&amp;_a]:px-4 [&amp;_a]:py-2 [&amp;_a]:text-sm [&amp;_a]:text-gray-700 [&amp;_a:hover]:bg-gray-50">
+            <a href="https://milaedu.com/history">Lịch sử làm bài</a>
+                            <a href="https://milaedu.com/thiet-bi">Thiết bị của tôi</a>
+                        <a href="https://milaedu.com/doi-mat-khau">Đổi mật khẩu</a>
+        </div>
+        <form method="POST" action="https://milaedu.com/logout" class="border-t border-gray-100 pt-1">
+            <input type="hidden" name="_token" value="3KR4vmXu5rUCRmwMrNhVPWGCPs7wAkupbN6MoJ2O" autocomplete="off">            <button type="submit" class="w-full text-left px-4 py-2 text-sm text-red-600 hover:bg-red-50">Đăng xuất</button>
+        </form>
+    </div>
+</div>
+
+                    
+                    <button type="button" @click="mobile = !mobile" aria-label="Mở menu" class="md:hidden w-10 h-10 rounded-lg flex items-center justify-center text-gray-600 hover:bg-gray-100">
+                        <svg class="w-5 h-5 w-6 h-6" x-show="!mobile" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path></svg>
+                        <svg class="w-5 h-5 w-6 h-6" x-show="mobile" fill="none" viewBox="0 0 24 24" stroke="currentColor" aria-hidden="true" style="display: none;"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        
+        <div x-show="mobile" x-transition="" class="md:hidden border-t border-gray-100 bg-white px-4 py-2" style="display: none;">
+                            <a href="https://milaedu.com/dashboard" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-50">
+                    Luyện tập
+                                    </a>
+                            <a href="https://milaedu.com/tu-vung" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium text-gray-700 hover:bg-gray-50">
+                    Từ vựng
+                                    </a>
+                            <a href="https://milaedu.com/instructions" class="flex items-center justify-between px-3 py-2.5 rounded-lg text-sm font-medium bg-blue-50 text-blue-700">
+                    Hướng dẫn
+                                    </a>
+                    </div>
+    </nav>
+
+    <main class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 py-8">
+                
+        
+        
+        
+        <div class="select-none" oncopy="return false" oncut="return false" oncontextmenu="return false" onselectstart="return false">
+<div class="max-w-5xl mx-auto">
+<nav class="flex flex-wrap items-center gap-1.5 text-sm text-gray-500 mb-4" aria-label="Breadcrumb">
+                                                <a href="https://milaedu.com/instructions" class="hover:text-blue-600">Hướng dẫn</a>
+                                <span class="text-gray-300">/</span>                            <span class="text-gray-900 font-medium">CÁC CỤM TỪ PHÁT TRIỂN Ý TRONG APTIS</span>
+                        </nav>
+<div class="flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4 mb-6">
+    <div class="flex items-center gap-4 min-w-0">
+                <div class="min-w-0">
+            <h1 class="text-2xl sm:text-3xl font-bold text-gray-900">CÁC CỤM TỪ PHÁT TRIỂN Ý TRONG APTIS</h1>
+                            <p class="mt-0.5 text-gray-500">Cập nhật lúc 11:59 - 10/12/2026</p>
+                    </div>
+    </div>
+    </div>
+<div>
+    
+            <div class="bg-white rounded-2xl border border-gray-200 overflow-hidden prose max-w-none [&amp;&gt;div]:p-6 sm:[&amp;&gt;div]:p-8">
+        <div class="p-5"><p><strong>CÁC CỤM TỪ PHÁT TRIỂN Ý TRONG APTIS</strong></p><p><strong>Cách học</strong></p><p>Khi gặp một chủ đề, hãy chọn <strong>1 vài cụm từ phù hợp</strong> để phát triển theo hướng&nbsp;<strong>lợi ích hoặc bất lợi</strong>.&nbsp;</p><p>Cách đọc một số cụm từ lợi ích:</p><p>&nbsp;</p><h2><strong>01. FEELING – CẢM XÚC</strong></h2><figure class="table"><table><thead><tr><th><strong>LỢI ÍCH</strong></th><th><strong>BẤT LỢI</strong></th></tr></thead><tbody><tr><td><strong>reduce stress</strong> * /rɪˈdjuːs stres/ * → giảm căng thẳng</td><td><strong>feel stressed</strong> * /fiːl strest/ * → cảm thấy căng thẳng</td></tr><tr><td><strong>boost my mood</strong> * /buːst maɪ muːd/ * → cải thiện tâm trạng</td><td><strong>feel tired</strong> * /fiːl taɪəd/ * → cảm thấy mệt</td></tr><tr><td><strong>recharge my batteries</strong> * /ˌriːˈtʃɑːdʒ maɪ ˈbætəriz/ * → nạp lại năng lượng</td><td><strong>feel bored</strong> * /fiːl bɔːd/ * → cảm thấy chán</td></tr><tr><td><strong>refresh my mind</strong> * /rɪˈfreʃ maɪ maɪnd/ * → làm đầu óc tỉnh táo</td><td><strong>lose focus</strong> * /luːz ˈfəʊkəs/ * → mất tập trung</td></tr></tbody></table></figure><h3><strong>Ví dụ</strong></h3><blockquote><p><i><strong>Having a hobby can reduce stress and boost my mood. However, spending too much time on it can make me lose focus on my studies.</strong></i></p></blockquote><h2><strong>02. KNOWLEDGE – KIẾN THỨC</strong></h2><figure class="table"><table><thead><tr><th><strong>LỢI ÍCH</strong></th><th><strong>BẤT LỢI</strong></th></tr></thead><tbody><tr><td><strong>learn new things</strong> * /lɜːn njuː θɪŋz/ * → học những điều mới</td><td><strong>waste time</strong> * /weɪst taɪm/ * → lãng phí thời gian</td></tr><tr><td><strong>improve my knowledge</strong> * /ɪmˈpruːv maɪ ˈnɒlɪdʒ/ * → nâng cao kiến thức</td><td><strong>reduce learning time</strong> * /rɪˈdjuːs ˈlɜːnɪŋ taɪm/ * → giảm thời gian học</td></tr><tr><td><strong>improve soft skills</strong> * /ɪmˈpruːv sɒft skɪlz/ * → cải thiện kỹ năng mềm</td><td><strong>rely too much on it</strong> * /rɪˈlaɪ tuː mʌtʃ ɒn ɪt/ * → phụ thuộc quá nhiều vào nó</td></tr><tr><td><strong>improve communication skills</strong> * /ɪmˈpruːv kəˌmjuːnɪˈkeɪʃən skɪlz/ * → cải thiện kỹ năng giao tiếp</td><td><strong>have less time to study</strong> * /hæv les taɪm tə ˈstʌdi/ * → có ít thời gian học hơn</td></tr></tbody></table></figure><h3><strong>Ví dụ</strong></h3><blockquote><p><i><strong>Learning in a group can help students learn new things and improve their communication skills.</strong></i></p></blockquote><h2><strong>03. RELATIONSHIP – MỐI QUAN HỆ</strong></h2><figure class="table"><table><thead><tr><th><strong>LỢI ÍCH</strong></th><th><strong>BẤT LỢI</strong></th></tr></thead><tbody><tr><td><strong>make new friends</strong> * /meɪk njuː frendz/ * → kết bạn mới</td><td><strong>have less face-to-face communication</strong> * /hæv les ˌfeɪs tə ˈfeɪs kəˌmjuːnɪˈkeɪʃən/ * → ít giao tiếp trực tiếp</td></tr><tr><td><strong>build relationships</strong> * /bɪld rɪˈleɪʃənʃɪps/ * → xây dựng mối quan hệ</td><td><strong>spend less time with family and friends</strong> * /spend les taɪm wɪð ˈfæməli ənd frendz/ * → dành ít thời gian hơn cho gia đình và bạn bè</td></tr><tr><td><strong>connect with other people</strong> * /kəˈnekt wɪð ˈʌðə ˈpiːpl/ * → kết nối với người khác</td><td><strong>lose touch with friends</strong> * /luːz tʌtʃ wɪð frendz/ * → mất liên lạc với bạn bè</td></tr><tr><td><strong>stay in touch with friends</strong> * /steɪ ɪn tʌtʃ wɪð frendz/ * → giữ liên lạc với bạn bè</td><td><strong>feel isolated</strong> * /fiːl ˈaɪsəleɪtɪd/ * → cảm thấy cô lập</td></tr></tbody></table></figure><h3><strong>Ví dụ</strong></h3><blockquote><p><i><strong>Social media helps people stay in touch with friends and make new friends. However, it may lead to less face-to-face communication.</strong></i></p></blockquote><h2><strong>04. HEALTH – SỨC KHỎE</strong></h2><figure class="table"><table><thead><tr><th><strong>LỢI ÍCH</strong></th><th><strong>BẤT LỢI</strong></th></tr></thead><tbody><tr><td><strong>stay healthy</strong> * /steɪ ˈhelθi/ * → sống khỏe mạnh</td><td><strong>damage my eyesight</strong> * /ˈdæmɪdʒ maɪ ˈaɪsaɪt/ * → hại mắt</td></tr><tr><td><strong>keep my body fit</strong> * /kiːp maɪ ˈbɒdi fɪt/ * → giữ dáng</td><td><strong>cause lack of sleep</strong> * /kɔːz læk əv sliːp/ * → gây thiếu ngủ</td></tr><tr><td><strong>improve my health</strong> * /ɪmˈpruːv maɪ helθ/ * → cải thiện sức khỏe</td><td><strong>affect mental health</strong> * /əˈfekt ˈmentl helθ/ * → ảnh hưởng sức khỏe tinh thần</td></tr><tr><td><strong>sleep better</strong> * /sliːp ˈbetə/ * → ngủ ngon hơn</td><td><strong>become inactive</strong> * /bɪˈkʌm ɪnˈæktɪv/ * → trở nên ít vận động</td></tr><tr><td><strong>live longer</strong> * /lɪv ˈlɒŋɡə/ * → sống lâu hơn</td><td><strong>cause health problems</strong> * /kɔːz helθ ˈprɒbləmz/ * → gây vấn đề sức khỏe</td></tr></tbody></table></figure><h3><strong>Ví dụ</strong></h3><blockquote><p><i><strong>Doing exercise regularly can help us stay healthy and keep our bodies fit.</strong></i></p></blockquote><h2><strong>05. ECONOMY – KINH TẾ</strong></h2><figure class="table"><table><thead><tr><th><strong>LỢI ÍCH</strong></th><th><strong>BẤT LỢI</strong></th></tr></thead><tbody><tr><td><strong>save money</strong> * /seɪv ˈmʌni/ * → tiết kiệm tiền</td><td><strong>cost a lot of money</strong> * /kɒst ə lɒt əv ˈmʌni/ * → tốn nhiều tiền</td></tr><tr><td><strong>make money</strong> * /meɪk ˈmʌni/ * → kiếm tiền</td><td><strong>be expensive</strong> * /bi ɪkˈspensɪv/ * → đắt</td></tr><tr><td><strong>get a better job</strong> * /ɡet ə ˈbetə dʒɒb/ * → có công việc tốt hơn</td><td><strong>spend too much money</strong> * /spend tuː mʌtʃ ˈmʌni/ * → tiêu quá nhiều tiền</td></tr><tr><td><strong>earn more money</strong> * /ɜːn mɔː ˈmʌni/ * → kiếm được nhiều tiền hơn</td><td><strong>lose money</strong> * /luːz ˈmʌni/ * → mất tiền</td></tr><tr><td><strong>create more jobs</strong> * /kriˈeɪt mɔː dʒɒbz/ * → tạo thêm việc làm</td><td><strong>have money problems</strong> * /hæv ˈmʌni ˈprɒbləmz/ * → gặp vấn đề về tiền bạc</td></tr><tr><td><strong>help local businesses</strong> * /help ˈləʊkl ˈbɪznəsɪz/ * → giúp các doanh nghiệp địa phương</td><td><strong>pay more for things</strong> * /peɪ mɔː fə θɪŋz/ * → phải trả nhiều tiền hơn cho mọi thứ</td></tr></tbody></table></figure><h3><strong>Ví dụ</strong></h3><blockquote><p><i><strong>Online shopping can save money, but sometimes people spend too much money because it is so convenient.</strong></i></p></blockquote><h2><strong>06. CULTURE – VĂN HÓA</strong></h2><figure class="table"><table><thead><tr><th><strong>LỢI ÍCH</strong></th><th><strong>BẤT LỢI</strong></th></tr></thead><tbody><tr><td><strong>learn about other cultures</strong> * /lɜːn əˈbaʊt ˈʌðə ˈkʌltʃəz/ * → tìm hiểu các nền văn hóa khác</td><td><strong>forget old traditions</strong> * /fəˈɡet əʊld trəˈdɪʃənz/ * → quên những truyền thống cũ</td></tr><tr><td><strong>learn about local culture</strong> * /lɜːn əˈbaʊt ˈləʊkl ˈkʌltʃə/ * → tìm hiểu văn hóa địa phương</td><td><strong>lose traditional culture</strong> * /luːz trəˈdɪʃənl ˈkʌltʃə/ * → mất văn hóa truyền thống</td></tr><tr><td><strong>learn about traditions</strong> * /lɜːn əˈbaʊt trəˈdɪʃənz/ * → tìm hiểu về các truyền thống</td><td><strong>change our traditions</strong> * /tʃeɪndʒ aʊə trəˈdɪʃənz/ * → thay đổi truyền thống</td></tr><tr><td><strong>understand other people</strong> * /ˌʌndəˈstænd ˈʌðə ˈpiːpl/ * → hiểu người khác hơn</td><td><strong>forget our culture</strong> * /fəˈɡet aʊə ˈkʌltʃə/ * → quên văn hóa của mình</td></tr><tr><td><strong>meet people from different cultures</strong> * /miːt ˈpiːpl frəm ˈdɪfrənt ˈkʌltʃəz/ * → gặp gỡ người từ các nền văn hóa khác</td><td><strong>copy other cultures</strong> * /ˈkɒpi ˈʌðə ˈkʌltʃəz/ * → bắt chước các nền văn hóa khác</td></tr><tr><td><strong>share our culture</strong> * /ʃeə aʊə ˈkʌltʃə/ * → chia sẻ văn hóa của chúng ta</td><td><strong>spend less time on traditional activities</strong> * /spend les taɪm ɒn trəˈdɪʃənl ækˈtɪvətiz/ * → dành ít thời gian hơn cho các hoạt động truyền thống</td></tr></tbody></table></figure><h3><strong>Ví dụ</strong></h3><blockquote><p><i><strong>Travelling is a good way to learn about other cultures and meet people from different cultures.</strong></i></p></blockquote><p>Hoặc:</p><blockquote><p><i><strong>Young people spend a lot of time online, so they may forget old traditions.</strong></i></p></blockquote><p>CÁCH HỌC NHANH</p><p>Thay vì học từng từ riêng lẻ, hãy nhớ theo <strong>“cụm ý tưởng”</strong>:</p><p><strong>Feeling</strong> → <strong>reduce stress / boost my mood</strong></p><p><strong>Knowledge</strong> → <strong>learn new things / improve my knowledge</strong></p><p><strong>Relationship</strong> → <strong>make new friends / build relationships</strong></p><p><strong>Health</strong> → <strong>stay healthy / keep my body fit</strong></p><p><strong>Economy</strong> → <strong>save money / create more jobs</strong></p><p><strong>Culture</strong> → <strong>learn about other cultures / learn about traditions</strong></p><p>CÔNG THỨC NÓI</p><p><strong>Topic → Benefit/Problem → Explain → Example</strong></p><blockquote><p><i><strong>I think exercise is beneficial because it can help us stay healthy. It also reduces stress. For example, I usually go for a walk after work.</strong></i></p></blockquote></div>
+    </div>
+    </div>
+
+<script>
+    document.addEventListener('keydown', function(e) {
+        // Chặn F12, Ctrl+C, Ctrl+X, Ctrl+U, Ctrl+S, Ctrl+P
+        if (e.ctrlKey && (e.key === 'c' || e.key === 'C' || e.key === 'x' || e.key === 'X' || e.key === 'u' || e.key === 'U' || e.key === 's' || e.key === 'S' || e.key === 'p' || e.key === 'P')) {
+            e.preventDefault();
+        }
+        if (e.key === 'F12') {
+            e.preventDefault();
+        }
+    });
+</script>
+</div>
+</div>
+    </main>
+
+    
+    
+
+</body></html>
